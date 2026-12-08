@@ -271,3 +271,7 @@ python scripts/phase01.py report
 | 校验失败或出现 `.invalid` | 先查看清单和日志中的具体错误。`.invalid` 是被隔离的无效下载片段。如果正式文件经重验确认损坏，先将该文件移到 `raw/` 之外留档，再执行 `resume` 从锁定来源补齐。 |
 | 跨文件状态为 `review` | 对照 `cross_file_consistency.tsv` 和 `genome_statistics.tsv` 查看组装、坐标、ID 或翻译差异。修正来源或补齐文件后重新验证。 |
 | 命令提示已有 Phase 01 任务在运行 | 检查是否有其他进程正在使用同一项目目录。等待该任务结束后再继续。 |
+
+## Phase 02B SDR 方法完善
+
+Phase 02B 在独立目录保留参考扩充、逐成员审计、局部争议分析与方法比较。状态为 **PARTIAL**。本地复现和阶段验收见 [Phase 02B 交接](projects/SDR/phase02b/reports/Phase02B_Handoff.md)。
