@@ -2,7 +2,16 @@
 
 WheatFamily-Agent 为麦族比较基因组研究准备可复核的参考数据。Phase 01 将 **7 种麦族植物、拟南芥和水稻**的参考组装与配套注释放入统一目录，记录来源、版本和校验结果，并生成供下游读取的基因组目录与 ID 映射。
 
-Phase 01 的工作包括环境检查、官方数据发现、下载与续传、单文件校验、跨文件质控和目录构建。SDR 鉴定、HMMER 搜索、系统发育分析和论文工作属于后续阶段。项目约定见 [AGENTS.md](AGENTS.md)。
+Phase 01 的工作包括环境检查、官方数据发现、下载与续传、单文件校验、跨文件质控和目录构建。Phase 02 增加植物 SDR 参考库及拟南芥、水稻鉴定方法基准。项目约定见 [AGENTS.md](AGENTS.md)。
+
+## Phase 02 植物 SDR
+
+当前为 **PARTIAL**。Phase 02 已建立历史清单、实验与阴性对照、Pfam 模型及按物种留出重建的探索性家族模型。正式规则冻结仍需补齐历史模型和独立验证。正式方法测试仅接受 At 和 Os，均使用本地 Release 63 数据。
+
+- [结果与差异](projects/SDR/reports/Phase02_SDR_Reference_Report.md)
+- [环境与复现](workflows/sdr_reference/README.md)
+- [鉴定规程](projects/SDR/reports/SDR_Identification_Protocol.md)
+- [阶段交接](projects/SDR/reports/Phase02_Handoff.md)
 
 - [数据来源与物种](#数据来源与物种)
 - [环境准备](#环境准备)

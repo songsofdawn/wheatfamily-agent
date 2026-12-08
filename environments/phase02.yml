@@ -1,0 +1,13 @@
+name: wheatfamily-phase02
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13.13
+  - curl
+  - pip
+  - pip:
+      - PyYAML==6.0.4
+      - pyhmmer==0.12.3
+      - biopython==1.88
+      - xlrd==2.0.2
+      - psutil==7.2.2

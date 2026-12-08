@@ -28,3 +28,14 @@ __pycache__/
 /config/*secrets*
 *.pem
 *.key
+
+# Phase 02 来源快照、大型模型与逐次运行产物
+/projects/SDR/reference/raw/
+/projects/SDR/reference/hmm/*.hmm
+/projects/SDR/reference/hmm/rebuilt/
+/projects/SDR/benchmark/At/runs/
+/projects/SDR/benchmark/Os/runs/
+/projects/SDR/benchmark/At/sdr_benchmark_At.tsv
+/projects/SDR/benchmark/Os/sdr_benchmark_Os.tsv
+/projects/SDR/benchmark/*/latest.json
+/projects/SDR/results/environment.json

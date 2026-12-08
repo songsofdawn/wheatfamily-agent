@@ -1,0 +1,21 @@
+status: provisional
+benchmark_species: [At, Os]
+threads: 4
+pfam_baseline: PF00106
+hmm_reporting_evalue: 10
+blast_reporting_evalue: 0.001
+# 2012 年论文对截短序列补筛的局部条件，用于试验，不是正式阈值。
+blast_min_length: 60
+blast_min_identity_exclusive: 50
+# 重建每个家族需要至少三个不同基因座且互异的种子；阈值按家族在训练集估计。
+family_min_seeds: 3
+family_training_separation_bits: 5
+representative_translation_states:
+  - exact
+  - terminal_stop_only
+  - alternative_start
+  - terminal_incomplete_codon
+  - alternative_start_and_terminal_incomplete_codon
+classical_motifs:
+  cofactor: 'TG...G.G'
+  catalytic: 'Y...K'

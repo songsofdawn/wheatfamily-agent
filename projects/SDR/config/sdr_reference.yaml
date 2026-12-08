@@ -1,0 +1,28 @@
+pfam_release: '39.0'
+interpro_release: '111.0'
+uniprot_release: '2026_04'
+literature_date: '2026-12-09'
+assets:
+  moummou.xml: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3541173/fullTextXML
+  moummou_supplement.zip: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3541173/supplementaryFiles?includeInlineImage=false
+  yu_supplement.zip: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8430790/supplementaryFiles?includeInlineImage=false
+  RAP-MSU_2026-02-05.txt.gz: https://rapdb.dna.naro.go.jp/download/archive/RAP-MSU_2026-02-05.txt.gz
+  MSU6.1.all.pep.gz: https://rice.uga.edu/pub/data/Eukaryotic_Projects/o_sativa/annotation_dbs/pseudomolecules/version_6.1/all.dir/all.pep.gz
+  interpro_api.json: https://www.ebi.ac.uk/interpro/api/
+  IPR002347.json: https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR002347/
+  IPR036291.json: https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR036291/
+  IPR001509.json: https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR001509/
+  IPR008030.json: https://www.ebi.ac.uk/interpro/api/entry/interpro/IPR008030/
+models:
+  PF00106: {role: core, note: 'IPR002347，经典 SDR 主入口，也包含其他类型'}
+  PF13561: {role: core, note: 'IPR002347，覆盖 ENR、ABA2 等 PF00106 可能漏掉的分支'}
+  PF01370: {role: broad, note: 'IPR001509，延伸型重要入口，功能和结构家族较宽'}
+  PF01073: {role: broad, note: 'IPR002225，3β-HSD，可覆盖部分延伸型；家族归类需额外证据'}
+  PF05368: {role: broad, note: 'IPR008030，覆盖植物 PLR/IFR 与其他 NmrA-like，只作为广义候选证据'}
+  PF08659: {role: out_of_scope, note: 'IPR013968，原核 PKS KR 结构域，与本阶段植物 SDR 目标不同'}
+  PF00107: {role: confounder, note: 'IPR013149，含锌 MDR 的对照域'}
+  PF00248: {role: confounder, note: 'IPR023210，AKR TIM 桶对照'}
+  PF00056: {role: confounder, note: '乳酸或苹果酸脱氢酶 NAD 结合域对照'}
+  PF03446: {role: confounder, note: 'IPR006115，6-磷酸葡萄糖酸脱氢酶 Rossmann 域对照'}
+  PF13460: {role: out_of_scope, note: 'IPR016040，通用 NAD(P)H 结合域'}
+structure_accessions: [7CS9, 7CSG, 7JK9]
