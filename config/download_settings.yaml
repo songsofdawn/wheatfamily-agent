@@ -1,0 +1,14 @@
+release: 63
+base_url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/release-63/plants
+species_index: species_EnsemblPlants.txt
+archive_url: https://jun2026-plants.ensembl.org
+parallel_downloads: 3
+connect_timeout_seconds: 15
+request_timeout_seconds: 30
+transfer_timeout_seconds: 7200
+idle_timeout_seconds: 40
+attempts: 5
+metadata_attempts: 3
+minimum_free_bytes: 1073741824
+curl: curl
+no_proxy_hosts: ftp.ebi.ac.uk

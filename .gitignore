@@ -1,0 +1,30 @@
+# 基因组原始数据与派生产物
+/database/genomes/**/raw/
+/database/genomes/**/processed/
+
+# 体积较大的 ENA 序列报告，来源与校验值见 assembly_reports.tsv
+/database/genomes/Aet/metadata/sequence_report.txt
+/database/genomes/Ta/metadata/sequence_report.txt
+/database/genomes/Tdic/metadata/sequence_report.txt
+
+# 本机运行信息与生成报告
+/logs/
+/database/metadata/environment.json
+/reports/Phase01_Genome_Data_Report.md
+*.log
+*.part
+*.tmp
+*.invalid
+
+# Python 环境与缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 本地配置与凭据
+.env
+.env.*
+/config/*secrets*
+*.pem
+*.key

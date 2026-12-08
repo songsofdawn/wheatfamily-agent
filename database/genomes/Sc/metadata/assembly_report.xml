@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ASSEMBLY_SET>
+<ASSEMBLY accession="GCA_902687465.1" alias="Rye_Lo7_2018_v1p1p1" center_name="Leibniz Institute of Plant Genetics and Crop Plant Research">
+  <IDENTIFIERS>
+    <PRIMARY_ID>GCA_902687465.1</PRIMARY_ID>
+    <SUBMITTER_ID namespace="Leibniz Institute of Plant Genetics and Crop Plant Research">Rye_Lo7_2018_v1p1p1</SUBMITTER_ID>
+  </IDENTIFIERS>
+  <TITLE>Rye_Lo7_2018_v1p1p1 assembly for Secale cereale</TITLE>
+  <DESCRIPTION>The data were used in the 2019 assembly of domesticated rye (Secale cereale), variety Lo7, described in Rabanus-Wallace et al. (2019). A detailed description of the assembly process is given in the Supplementary Materials. The basic assembly scaffolds were constructed from mate-paired, paired-end, and 10X Chromium linked read data, using the NRGene DeNovoMagic 3 pipeline. Scaffolds were then curated and arranged into pseudomolecules with the use of 10X Chromium data, BioNano Optical map alignments, Chromosome Sorted Shotgun data, genetic map positions lifted from the previous assembly of Bauer et al. (2017), and Hi-C conformation capture data. Raw read data of chromosome capture rye Lo7 study. Data was provided by the University of Saskatchewan, Crop Development Centre. Funding was provided by Genome Canada and Genome Prairie. Publication: https://doi.org/10.1038/s41588-021-00807-0</DESCRIPTION>
+  <NAME>Rye_Lo7_2018_v1p1p1</NAME>
+  <ASSEMBLY_LEVEL>chromosome</ASSEMBLY_LEVEL>
+  <ASSEMBLY_TYPE>clone or isolate</ASSEMBLY_TYPE>
+  <PLATFORM>Illumina NovaSeq, Illumina HiSeq2000, Illumina HiSeq2500, Illumina HiSeqX, Illumina HiSeq4000</PLATFORM>
+  <PROGRAM>SOAPdenovo version 2.01, minia3</PROGRAM>
+  <COVERAGE>500</COVERAGE>
+  <GENOME_REPRESENTATION>full</GENOME_REPRESENTATION>
+  <TAXON>
+    <TAXON_ID>4550</TAXON_ID>
+    <SCIENTIFIC_NAME>Secale cereale</SCIENTIFIC_NAME>
+  </TAXON>
+  <SAMPLE_REF>
+    <IDENTIFIERS>
+      <PRIMARY_ID>SAMEA6169866</PRIMARY_ID>
+    </IDENTIFIERS>
+  </SAMPLE_REF>
+  <STUDY_REF>
+    <IDENTIFIERS>
+      <PRIMARY_ID>PRJEB35356</PRIMARY_ID>
+    </IDENTIFIERS>
+  </STUDY_REF>
+  <CHROMOSOMES>
+    <CHROMOSOME accession="LR738716.1">
+      <NAME>0R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738709.1">
+      <NAME>1R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738710.1">
+      <NAME>2R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738711.1">
+      <NAME>3R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738712.1">
+      <NAME>4R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738713.1">
+      <NAME>5R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738714.1">
+      <NAME>6R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+    <CHROMOSOME accession="LR738715.1">
+      <NAME>7R</NAME>
+      <TYPE>Chromosome</TYPE>
+    </CHROMOSOME>
+  </CHROMOSOMES>
+  <ASSEMBLY_ATTRIBUTES>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>total-length</TAG>
+      <VALUE>6735227109</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>ungapped-length</TAG>
+      <VALUE>6579480575</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>n50</TAG>
+      <VALUE>899925126</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>spanned-gaps</TAG>
+      <VALUE>314625</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>unspanned-gaps</TAG>
+      <VALUE>0</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>scaffold-count</TAG>
+      <VALUE>8</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>count-contig</TAG>
+      <VALUE>314632</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>contig-n50</TAG>
+      <VALUE>72371</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>contig-L50</TAG>
+      <VALUE>26207</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>contig-n75</TAG>
+      <VALUE>35023</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>contig-n90</TAG>
+      <VALUE>14335</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>scaf-L50</TAG>
+      <VALUE>4</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>scaf-n75</TAG>
+      <VALUE>876148008</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>scaf-n90</TAG>
+      <VALUE>727344967</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>replicon-count</TAG>
+      <VALUE>8</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>count-non-chromosome-replicon</TAG>
+      <VALUE>0</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>count-alt-loci-units</TAG>
+      <VALUE>0</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>count-regions</TAG>
+      <VALUE>0</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>count-patches</TAG>
+      <VALUE>0</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+    <ASSEMBLY_ATTRIBUTE>
+      <TAG>ENA-LAST-UPDATED</TAG>
+      <VALUE>2023-05-03</VALUE>
+    </ASSEMBLY_ATTRIBUTE>
+  </ASSEMBLY_ATTRIBUTES>
+</ASSEMBLY>
+</ASSEMBLY_SET>
