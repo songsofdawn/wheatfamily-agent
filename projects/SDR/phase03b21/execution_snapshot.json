@@ -1,0 +1,33 @@
+{
+  "source_snapshot": "projects/SDR/phase03b2/config/v03_execution_snapshot.yaml",
+  "source_snapshot_sha256": "cd0bfb0c88c1bef51baaf6b920fa11dcba747192ba162063ed0c5f0b61738540",
+  "rules": {
+    "threads": 4,
+    "cluster_identity": 70,
+    "cluster_reciprocal_coverage": 0.75,
+    "min_seed_species": 2,
+    "min_seed_clusters": 2,
+    "max_seeds": 32,
+    "min_calibration_gap_bits": 5,
+    "hmm_reporting_evalue": 10,
+    "blast_reporting_evalue": 0.001,
+    "blast_min_length": 60,
+    "blast_min_identity_exclusive": 50,
+    "homology_identity": 40,
+    "homology_reciprocal_coverage": 0.6,
+    "homology_score_margin": 12,
+    "competing_hmm_coverage": 0.55,
+    "core_hmm_coverage": 0.6,
+    "phylogeny_min_support": 0.7,
+    "phylogeny_max_targets_per_family": 4
+  },
+  "versions": {
+    "blastp": "blastp: 2.17.0+",
+    "mafft": "v7.526 (2024/Apr/26)"
+  },
+  "reviewed_commit": "3d8fec72e32f094ec4b54ceb68040f1764a812ad",
+  "frozen_parent_phase": "v0.3_provisional",
+  "latest_scope": "existing_candidate_loci_only",
+  "confirmed_panel": "projects/SDR/phase03b21/reference_panel/sha256_manifest.tsv",
+  "historical_inputs": 347
+}

@@ -1,0 +1,277 @@
+{
+  "target_scope": "Ta_historical_candidate_isoforms_only",
+  "target_species": [
+    "Ta"
+  ],
+  "target_loci": 1406,
+  "physical_targets": 1846,
+  "candidate_fasta_sha256": "e3a8d982d725dfede336676ba4a431fe4f72d24d3018ed9f6dd4c26aa7fbe10b",
+  "full_stat_alias_sha256": "5c85d2ff9519d6a5156f6cf23e8f79bbaecc55fb52fb4bb8e31380088619e2d0",
+  "candidate_build": [
+    "makeblastdb.exe",
+    "-in",
+    "candidate_targets.fasta",
+    "-dbtype",
+    "prot",
+    "-out",
+    "candidate"
+  ],
+  "statistical_alias": "TITLE Ta candidate targets with archived whole-proteome statistical totals\nDBLIST candidate\nNSEQ 131813\nLENGTH 58449726\n",
+  "runs": {
+    "positive_candidate_full_stats": {
+      "command": [
+        "blastp.exe",
+        "-task",
+        "blastp",
+        "-query",
+        "positive_candidate_full_stats.fasta",
+        "-db",
+        "full_stat_candidate",
+        "-evalue",
+        "0.001",
+        "-num_threads",
+        "4",
+        "-max_target_seqs",
+        "131813",
+        "-outfmt",
+        "11",
+        "-out",
+        "positive_candidate_full_stats.asnb"
+      ],
+      "format_commands": [
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "positive_candidate_full_stats.asnb",
+          "-outfmt",
+          "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+          "-out",
+          "positive_candidate_full_stats.raw.tsv"
+        ],
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "positive_candidate_full_stats.asnb",
+          "-outfmt",
+          "15",
+          "-out",
+          "positive_candidate_full_stats.json"
+        ]
+      ],
+      "query_count": 293,
+      "hit_count": 50909,
+      "query_fasta": "projects/SDR/phase03b21/runs/blast/positive_candidate_full_stats.fasta",
+      "query_fasta_sha256": "beaa0ad4e21061e4a247a56753a78551fe20e4d6307fadaa6ec3de4c1a653b81",
+      "physical_targets": 1846,
+      "physical_residues": 741237,
+      "statistical_sequences": 131813,
+      "statistical_residues": 58449726,
+      "elapsed_seconds": 16.37
+    },
+    "v03_negative_full_stats_control": {
+      "command": [
+        "blastp.exe",
+        "-task",
+        "blastp",
+        "-query",
+        "v03_negative_full_stats_control.fasta",
+        "-db",
+        "full_stat_candidate",
+        "-evalue",
+        "0.001",
+        "-num_threads",
+        "4",
+        "-max_target_seqs",
+        "131813",
+        "-outfmt",
+        "11",
+        "-out",
+        "v03_negative_full_stats_control.asnb"
+      ],
+      "format_commands": [
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "v03_negative_full_stats_control.asnb",
+          "-outfmt",
+          "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+          "-out",
+          "v03_negative_full_stats_control.raw.tsv"
+        ],
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "v03_negative_full_stats_control.asnb",
+          "-outfmt",
+          "15",
+          "-out",
+          "v03_negative_full_stats_control.json"
+        ]
+      ],
+      "query_count": 1,
+      "hit_count": 0,
+      "query_fasta": "projects/SDR/phase03b21/runs/blast/v03_negative_full_stats_control.fasta",
+      "query_fasta_sha256": "4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37",
+      "physical_targets": 1846,
+      "physical_residues": 741237,
+      "statistical_sequences": 131813,
+      "statistical_residues": 58449726,
+      "elapsed_seconds": 1.592
+    },
+    "supplemental_native_control": {
+      "command": [
+        "blastp.exe",
+        "-task",
+        "blastp",
+        "-query",
+        "supplemental_native_control.fasta",
+        "-db",
+        "candidate",
+        "-evalue",
+        "0.001",
+        "-num_threads",
+        "4",
+        "-max_target_seqs",
+        "1846",
+        "-outfmt",
+        "11",
+        "-out",
+        "supplemental_native_control.asnb"
+      ],
+      "format_commands": [
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "supplemental_native_control.asnb",
+          "-outfmt",
+          "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+          "-out",
+          "supplemental_native_control.raw.tsv"
+        ],
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "supplemental_native_control.asnb",
+          "-outfmt",
+          "15",
+          "-out",
+          "supplemental_native_control.json"
+        ]
+      ],
+      "query_count": 19,
+      "hit_count": 328,
+      "query_fasta": "projects/SDR/phase03b21/runs/blast/supplemental_native_control.fasta",
+      "query_fasta_sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9",
+      "physical_targets": 1846,
+      "physical_residues": 741237,
+      "statistical_sequences": 1846,
+      "statistical_residues": 741237,
+      "elapsed_seconds": 2.499
+    },
+    "supplemental_candidate_full_stats": {
+      "command": [
+        "blastp.exe",
+        "-task",
+        "blastp",
+        "-query",
+        "supplemental_candidate_full_stats.fasta",
+        "-db",
+        "full_stat_candidate",
+        "-evalue",
+        "0.001",
+        "-num_threads",
+        "4",
+        "-max_target_seqs",
+        "131813",
+        "-outfmt",
+        "11",
+        "-out",
+        "supplemental_candidate_full_stats.asnb"
+      ],
+      "format_commands": [
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "supplemental_candidate_full_stats.asnb",
+          "-outfmt",
+          "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+          "-out",
+          "supplemental_candidate_full_stats.raw.tsv"
+        ],
+        [
+          "blast_formatter.exe",
+          "-archive",
+          "supplemental_candidate_full_stats.asnb",
+          "-outfmt",
+          "15",
+          "-out",
+          "supplemental_candidate_full_stats.json"
+        ]
+      ],
+      "query_count": 19,
+      "hit_count": 289,
+      "query_fasta": "projects/SDR/phase03b21/runs/blast/supplemental_candidate_full_stats.fasta",
+      "query_fasta_sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9",
+      "physical_targets": 1846,
+      "physical_residues": 741237,
+      "statistical_sequences": 131813,
+      "statistical_residues": 58449726,
+      "elapsed_seconds": 2.556
+    }
+  },
+  "controls": [
+    {
+      "comparison": "old_positive_archived_vs_full_stats",
+      "a_hits": 50828,
+      "b_hits": 50828,
+      "aligned_hits": 50828,
+      "missing_hits": 0,
+      "new_hits": 0,
+      "evalue_different": 0,
+      "score_or_threshold_different": 0,
+      "exact": true
+    },
+    {
+      "comparison": "old_v03_negative_archived_vs_full_stats",
+      "a_hits": 0,
+      "b_hits": 0,
+      "aligned_hits": 0,
+      "missing_hits": 0,
+      "new_hits": 0,
+      "evalue_different": 0,
+      "score_or_threshold_different": 0,
+      "exact": true
+    },
+    {
+      "comparison": "old_supplemental_archived_vs_native_control",
+      "a_hits": 328,
+      "b_hits": 328,
+      "aligned_hits": 328,
+      "missing_hits": 0,
+      "new_hits": 0,
+      "evalue_different": 0,
+      "score_or_threshold_different": 0,
+      "exact": true
+    },
+    {
+      "comparison": "supplemental_old_native_vs_full_stats",
+      "a_hits": 328,
+      "b_hits": 289,
+      "aligned_hits": 289,
+      "missing_hits": 39,
+      "new_hits": 0,
+      "evalue_different": 269,
+      "score_or_threshold_different": 0,
+      "exact": false
+    }
+  ],
+  "controls_all_exact": true,
+  "shared_positive_ids_reused": 291,
+  "replay_input_sha256": {
+    "archived_v03_negative.tsv": "06ca43b3b79ec4a92dd599a0bab217c2f8c11e28bca8bb9ce0cf4b960d6269e6",
+    "historical_positive.tsv": "81d056484bd199679eeadc36d023235074607bb0f1e9aa4cb369cd928146fcc6",
+    "historical_supplemental.tsv": "59dc328cd3af51805b3fafa46b92b9e17f20899873ba1b35ccd6f92c31c18464",
+    "unified_positive.tsv": "fa04975d0b7fe8f66440c57e93c4d9f27aa0286f75ec2489fa5042eb7fa43ae7",
+    "unified_supplemental.tsv": "5bdf12c5506f5652466426716c91f49f6851885f148513aea3399708491b77c7"
+  }
+}
