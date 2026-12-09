@@ -1,17 +1,42 @@
 # WheatFamily-Agent
 
-WheatFamily-Agent 为麦族比较基因组研究准备可复核的参考数据。Phase 01 将 **7 种麦族植物、拟南芥和水稻**的参考组装与配套注释放入统一目录，记录来源、版本和校验结果，并生成供下游读取的基因组目录与 ID 映射。
+WheatFamily-Agent 为植物基因家族比较基因组学建立可复核的计算流程，以 SDR 为首个试点。Phase 01 将 **7 种麦族植物、拟南芥和水稻**的参考组装与配套注释放入统一目录，记录来源、版本和校验结果，并生成供下游读取的基因组目录与 ID 映射。
 
-Phase 01 的工作包括环境检查、官方数据发现、下载与续传、单文件校验、跨文件质控和目录构建。Phase 02 增加植物 SDR 参考库及拟南芥、水稻鉴定方法基准。项目约定见 [AGENTS.md](AGENTS.md)。
+Phase 01 为 **COMPLETE**，覆盖环境检查、官方数据发现、下载与续传、单文件校验、跨文件质控和目录构建。新任务先读 [项目上下文](PROJECT_CONTEXT.md) 与 [项目约定](AGENTS.md)。
 
 ## Phase 02 植物 SDR
 
-当前为 **PARTIAL**。Phase 02 已建立历史清单、实验与阴性对照、Pfam 模型及按物种留出重建的探索性家族模型。正式规则冻结仍需补齐历史模型和独立验证。正式方法测试仅接受 At 和 Os，均使用本地 Release 63 数据。
+当前为 **PARTIAL**。Phase 02 已建立历史清单、实验与阴性对照、Pfam 模型及按物种留出重建的探索性家族模型。v0.3 已冻结为后续计算口径，科研验证仍为暂定。正式开发基准使用本地 Release 63 的 At 和 Os。[v0.3 规程](projects/SDR/phase02c/reports/SDR_Identification_Protocol_v0.3.md)
 
 - [结果与差异](projects/SDR/reports/Phase02_SDR_Reference_Report.md)
 - [环境与复现](workflows/sdr_reference/README.md)
 - [鉴定规程](projects/SDR/reports/SDR_Identification_Protocol.md)
 - [阶段交接](projects/SDR/reports/Phase02_Handoff.md)
+
+## Phase 03 七种麦族材料的 SDR 名录与系统发育
+
+全异构体筛查与基因座整合已交付，科研验证为 **PARTIAL**。5,291 个候选座中 2,547 个暂定接纳，包含 316 个冻结严格座。严格集由 SDR114C、SDR117E、SDR119C、SDR368C 构成。03C 已完成 15 个可计算的系统发育场景，SDR460A 严格树因队列为空不可估计。[03B-2 报告](projects/SDR/phase03b2/reports/Phase03B2_Report.md) · [03C 报告](projects/SDR/phase03c/Phase03C_Report.md)
+
+## Phase 04A–04E 局部共线、复制与专项证据
+
+| 阶段 | 科研状态 | 进度 |
+| --- | --- | --- |
+| 04A | PARTIAL | 历史四家族双侧共线 2,459 对、严格正交候选 353 对、暂定 537 对；保留复制及缺位审核。[04A 报告](projects/SDR/phase04/04A/Report.md) |
+| 04B | PARTIAL | SDR460A 审计 122 个暂定座，冻结严格 0。[04B 报告](projects/SDR/phase04/04B/Report.md) |
+| 04C | PARTIAL | 扩展参考支持边界队列的 SDR73C 侧序列归属，局部剪接与完整异构体验证继续分层。[04C 报告](projects/SDR/phase04/04C/Report.md) |
+| 04D | PARTIAL | DIAMOND 补跑审计后对应计数为 2,487、350、533，另外完成缺注释窗口、片段关系、模型和 RNA 复核。[04D 报告](projects/SDR/phase04d/Phase04D_Report.md) |
+| 04E | PARTIAL | 核实 G04/G05 独立注释，G04/G07 有局部 RNA 支持；推进 4A／7A 和 SDR460A 架构偏差验证。断点、全长转录和预测功能仍有缺口。[04E 交接](projects/SDR/phase04e/Handoff.md) |
+
+## Phase 05 论文路线
+
+**05A 状态整合与规划已完成，项目科研状态为 PARTIAL。** 论文比较四个核心家族的组成、染色体与亚基因组分布、复制与进化分化。配对主结果使用 04D 重放，04A 用于敏感性对照。SDR460A、SDR73C／SDR7C 与 G04/G05/G07 作为独立专项证据。项目为纯计算研究。[状态审计](projects/SDR/phase05a/Phase05A_Project_State.md) · [详细路线](projects/SDR/phase05a/Phase05_Roadmap.md)
+
+- **05B** 核对基因结构、蛋白基序与染色体分布。
+- **05C** 比较复制、同源保留及质量合格的 Ks 和 Ka/Ks。
+- **05D** 核查公开输入后分析组织表达、启动子、GO/KEGG 和功能分化。
+- **05E** 整理论文图表、正文和可追溯补充材料。
+
+## 数据库操作目录
 
 - [数据来源与物种](#数据来源与物种)
 - [环境准备](#环境准备)
