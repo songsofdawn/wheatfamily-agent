@@ -1,0 +1,278 @@
+{
+  "status": "COMPLETE",
+  "scope": "evidence_package_for_manual_review",
+  "next_action": "awaiting_confirmation",
+  "generated_at": "2026-12-09T20:56:06+08:00",
+  "evidence": {
+    "queue_loci": 22,
+    "isoforms": 58,
+    "historical_loci": 17,
+    "historical_overlap": 6,
+    "archives_verified": 123,
+    "alignment": {
+      "command": [
+        "mafft",
+        "--quiet",
+        "--auto",
+        "--thread",
+        "1",
+        "--out",
+        "bounded_alignment.fasta",
+        "bounded_alignment_input.fasta"
+      ],
+      "version": "v7.526 (2024/Apr/26)",
+      "alignment_sequences": 66,
+      "alignment_columns": 542,
+      "tree_ready_sequences": 30,
+      "tree_ready_columns": 492,
+      "conserved_columns": 129,
+      "exact_Q42850_excluded": true
+    },
+    "stage": "manual_review_preparation",
+    "experimental_validation": "not_performed",
+    "search_or_hmm_training_performed": false,
+    "next_action": "awaiting_manual_review"
+  },
+  "tests_passed": 5,
+  "tests_failed": 0,
+  "test_log": "projects/SDR/phase03b22/manual_review/verification.log",
+  "input_manifest_sha256": "ca5dd09a608c0febbd8a935d49b73f678cfe372dc790689cdab350a738003963",
+  "artifacts": {
+    "projects/SDR/phase03b22/manual_review/alignment_pair_summary.tsv": {
+      "bytes": 49881,
+      "sha256": "116b3860e573f9cf3aed939596aab995180682ddaa4faf01c847f9939c9e748e"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/bounded_alignment.fasta": {
+      "bytes": 37546,
+      "sha256": "4691d790dc4ab29306391902abb9344e9bb4220f7e353e913e4744c47862062c"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/bounded_alignment.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/bounded_alignment_input.fasta": {
+      "bytes": 23328,
+      "sha256": "866d3202f824b423592b99078aabd54592b3e97fab4e990331d9723dcae21e24"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/phylogeny_alignment.fasta": {
+      "bytes": 15189,
+      "sha256": "6b713dafd40343809b2defee29dc02c47ba63bbc6673ed7b3463aa22c6d444f4"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/phylogeny_input_manifest.tsv": {
+      "bytes": 4915,
+      "sha256": "edf9156bb4dda5ef1e9f0fbfa5cd00dbded584d3d1c775d65b5abb48541c02ab"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/phylogeny_sequences.fasta": {
+      "bytes": 11562,
+      "sha256": "e93ad795ed91189902e3936d38ee434b3c6b14975d4a25241aaa8d3c986a523e"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/reference_anchor_manifest.tsv": {
+      "bytes": 2657,
+      "sha256": "2b08761a8245b7d1af1ea547fc7defec2827306fe9e90e0026071613927735cc"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/reference_sequences.fasta": {
+      "bytes": 3275,
+      "sha256": "d4aa5fcca411c60e29e6ded85f637512bf5efb8824da4d6d1ae83dcc921188da"
+    },
+    "projects/SDR/phase03b22/manual_review/alignments/review_proteins_official.fasta": {
+      "bytes": 21418,
+      "sha256": "d444692f81b23ddda5233a0286568f99a1eb82808e249d244a0927c48175213c"
+    },
+    "projects/SDR/phase03b22/manual_review/archived_local_tree_evidence.tsv": {
+      "bytes": 1371,
+      "sha256": "462f742f2fef1e7b185418ca2b73d1049bad0f7aa00c9629e486debdbdae8661"
+    },
+    "projects/SDR/phase03b22/manual_review/build_evidence.py": {
+      "bytes": 24223,
+      "sha256": "1a44ce059bd0c3578e62811b7cb4636888db95280fefb99feb4c82bfd64fd826"
+    },
+    "projects/SDR/phase03b22/manual_review/candidate_conserved_site_projection.tsv": {
+      "bytes": 818426,
+      "sha256": "d9223de7bdb79b67f72df8d0ca3813925cf812671322bd0a0b055e84cc4b508e"
+    },
+    "projects/SDR/phase03b22/manual_review/competing_blast_hsps.tsv": {
+      "bytes": 55,
+      "sha256": "ce8268902b64b2263d64bd364a046495ef689db9147f5475a1662a9859576743"
+    },
+    "projects/SDR/phase03b22/manual_review/evidence_receipt.json": {
+      "bytes": 761,
+      "sha256": "bfee6a60bb9e5bdda89ea08af2bac02806048c19ea5f8986420cb0ec30e12d45"
+    },
+    "projects/SDR/phase03b22/manual_review/family_hmm_hits.tsv": {
+      "bytes": 618767,
+      "sha256": "fa5c7368ce4f32a39268841d8771af9eb4206f17e9f565fe923a14a14ef89a06"
+    },
+    "projects/SDR/phase03b22/manual_review/historical_17_isoform_causes.tsv": {
+      "bytes": 5294,
+      "sha256": "c316af07c908d55db850bbb0928ed6e85700d85cad7c59738b0035ee04c20e4b"
+    },
+    "projects/SDR/phase03b22/manual_review/historical_17_locus_audit.tsv": {
+      "bytes": 8001,
+      "sha256": "92f6680f54bd44f46495b155cab3a6d02dbb113f2860545e331d6e5828718a23"
+    },
+    "projects/SDR/phase03b22/manual_review/Historical_17_Review.md": {
+      "bytes": 2226,
+      "sha256": "36f2010030a61aab7f8994afaef64e73cbd3bdd94ae2c37d9eacf9a751c98a6c"
+    },
+    "projects/SDR/phase03b22/manual_review/hv_exact_match_replay_check.tsv": {
+      "bytes": 1064,
+      "sha256": "ecfe66c011c68c3a8c0d0f69c4eef7ec6af0baed4b4292251d850ede266b058d"
+    },
+    "projects/SDR/phase03b22/manual_review/input_manifest.tsv": {
+      "bytes": 25585,
+      "sha256": "ca5dd09a608c0febbd8a935d49b73f678cfe372dc790689cdab350a738003963"
+    },
+    "projects/SDR/phase03b22/manual_review/isoform_inventory.tsv": {
+      "bytes": 31457,
+      "sha256": "d1ddca18478bc13d9fbc0964b4d36a2ad9ea402bf401aced26a6d8d71897b409"
+    },
+    "projects/SDR/phase03b22/manual_review/isoform_three_panel_results.tsv": {
+      "bytes": 41376,
+      "sha256": "e80ea84815617bba56fe5f31c2fcbfd323bd7d7e3a3ec0a2ec171603d09423b2"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Aet_AET1Gv20441900.md": {
+      "bytes": 3294,
+      "sha256": "a798a61aa7d0535f28a16176f11320bfd180698ae2ea100be6dd341634c1c458"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Aet_AET2Gv21233900.md": {
+      "bytes": 2759,
+      "sha256": "4af6135c5f129076c33ecf5abdc1da95bb113154b0dfd5c47ae2501c84fed73f"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Hv_HORVU.MOREX.r3.1HG0047060.md": {
+      "bytes": 2267,
+      "sha256": "e68f3610ae87ea82189d0ec2a2d2d90b0338e77a216dfcc093cbe10d7c1737c8"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Hv_HORVU.MOREX.r3.2HG0209470.md": {
+      "bytes": 2315,
+      "sha256": "5fc9440fbc93b0b623555cebd4909e9abc7d1d914bfd2f4cba3de0440856cab2"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Sc_SECCE1Rv1G0026830.md": {
+      "bytes": 2096,
+      "sha256": "21abf2049bf36ab35a727f79d126a0b008df1dbdca49be45c72e608d6becd9ff"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Sc_SECCE2Rv1G0137670.md": {
+      "bytes": 2095,
+      "sha256": "ce1b1cce7b8352914bb45eadef6ba046d0baab2c2df8a851bad6924336a0a83b"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Ta_TraesCS1A03G0461300.md": {
+      "bytes": 2301,
+      "sha256": "0651597f8ac79838fc960e41b5e5525bc8bde826d6a764094517585db0d82a2c"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Ta_TraesCS1B03G0549100.md": {
+      "bytes": 2161,
+      "sha256": "5996ccbdd7a8db0f02a86a384d0b91d30eda47eb0448bb7ca07e7f424ae0db10"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Ta_TraesCS1D03G0433300.md": {
+      "bytes": 2301,
+      "sha256": "ae5f100a7110486eb682d111550bbbfa930025c1c918b3441877896ce3cf5fd5"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Ta_TraesCS2A03G1294300.md": {
+      "bytes": 2160,
+      "sha256": "5914fb81df31faad8f963e918d66fa8680127d6206c2fba77b890e55ece9b87d"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Ta_TraesCS2B03G1485200.md": {
+      "bytes": 2294,
+      "sha256": "e50c4d3f31d3929ed146c878322324f7add12bd7a98ea7836539af09a52951ca"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Ta_TraesCS2D03G1257100.md": {
+      "bytes": 2160,
+      "sha256": "616de4ec1c1910e31162bc6ac3f323b5ca5c074dd03db7727d1ebd8e34270b13"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Td_TRITD1Av1G110120.md": {
+      "bytes": 2587,
+      "sha256": "77aa387561cd61e01bf6b7b52ce26f40056a0e96703e83ca0b6647fd0555a478"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Td_TRITD1Bv1G108510.md": {
+      "bytes": 2707,
+      "sha256": "a045a0e112e65b666374258f50fca2d36d10132664c1a4bdbc152bca832687b9"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Td_TRITD2Av1G287760.md": {
+      "bytes": 2557,
+      "sha256": "71ad478fc4a4f8a074779dd9392109f7e548e59e25060835c2c2ee684020f513"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Td_TRITD2Bv1G256590.md": {
+      "bytes": 2364,
+      "sha256": "d5f4c916632c5c7dce3063b52571e4cdbdba63b8cdb2a6bdf9730c2323308dd2"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Tdic_TRIDC1AG026050.md": {
+      "bytes": 2694,
+      "sha256": "e59be92b7a6170c65f039c738c3533527f832974639178b7d1ae9854076632f9"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Tdic_TRIDC1BG030950.md": {
+      "bytes": 2595,
+      "sha256": "6097202473640e1d4ada9133e4f815015b547948bb6844b944bf180537200c93"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Tdic_TRIDC2AG078130.md": {
+      "bytes": 2174,
+      "sha256": "8f85df6073f5a4944e1fe8aa04082f67c22fcc2bad20cb970bf7008b70ba6ba7"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Tdic_TRIDC2BG086030.md": {
+      "bytes": 2316,
+      "sha256": "19aaf64bc04884c94643683314c72403784d88db1ab7c9e9b22464832ab07a08"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Tu_TuG1812G0100001929.01.md": {
+      "bytes": 2601,
+      "sha256": "c3740c8e7970fd55afbdfca8bc49773bb58245ca44138748525d5122e28fd1d7"
+    },
+    "projects/SDR/phase03b22/manual_review/loci/Tu_TuG1812G0200005984.01.md": {
+      "bytes": 2143,
+      "sha256": "6b131940f688927e67cc8693285ad8679a47dc58b237616f09081ffd66dfeafd"
+    },
+    "projects/SDR/phase03b22/manual_review/locus_review_recommendations.tsv": {
+      "bytes": 30820,
+      "sha256": "7318745e8286eb2198808bcda58e9e27ee10bc7cf7d8c5d92e3852f5bad21c7d"
+    },
+    "projects/SDR/phase03b22/manual_review/locus_three_panel_results.tsv": {
+      "bytes": 37517,
+      "sha256": "070eed2dad8e0b3383b6b331369b3e18713085f216e5d2e108ca07beeba25311"
+    },
+    "projects/SDR/phase03b22/manual_review/motif_observations.tsv": {
+      "bytes": 14054,
+      "sha256": "efa7d84d7bca7d3e3bc45ed0ad17587e566d732d18d4480632cc99b506228de6"
+    },
+    "projects/SDR/phase03b22/manual_review/pfam_far_domain_hits.tsv": {
+      "bytes": 80384,
+      "sha256": "7f492d5566246c869c40273526c347ba41ed47166be86b4de5f7d956ec169253"
+    },
+    "projects/SDR/phase03b22/manual_review/Phase03B22_Manual_Review_Report.md": {
+      "bytes": 6291,
+      "sha256": "20c7c33454c7433c1190a7aaf013ac1b64561553719f2a959e97629716803cda"
+    },
+    "projects/SDR/phase03b22/manual_review/positive_blast_hsps.tsv": {
+      "bytes": 1036800,
+      "sha256": "344493bdb4f6c2e159a017f5bb2819e39be6ce176fec808bb87c275b6cec3af9"
+    },
+    "projects/SDR/phase03b22/manual_review/Priority_Three_Loci.md": {
+      "bytes": 6494,
+      "sha256": "2535cb90e06186735f408b37c9caa0ea7bc082e07d0c30dad270f30bfc1d9586"
+    },
+    "projects/SDR/phase03b22/manual_review/README.md": {
+      "bytes": 1977,
+      "sha256": "517e3058f11eeb166fc2f239d5e8dee2c5fabd8cf31dad40aefaafb867c0852d"
+    },
+    "projects/SDR/phase03b22/manual_review/reference_conserved_columns.tsv": {
+      "bytes": 7443,
+      "sha256": "7f8d58af44c872b50b9ae4e0ef8533281a7bd16ef9b5ed85e8ef0e3a77bbfb3a"
+    },
+    "projects/SDR/phase03b22/manual_review/review_report.py": {
+      "bytes": 21584,
+      "sha256": "e1546d264311a6b12651373e21236090aa4616c2fcdf244031a1a901e3a2db33"
+    },
+    "projects/SDR/phase03b22/manual_review/SDR73C_SDR7C_model_calibration.tsv": {
+      "bytes": 1047,
+      "sha256": "141e2e6cad3a6c160bdd63ca0ef8b02a288d359b5e3a7ccf45a1a5f16d07f879"
+    },
+    "projects/SDR/phase03b22/manual_review/three_unqualified_hits_review.tsv": {
+      "bytes": 1247,
+      "sha256": "898020c3d3b8f61e80f8aaecf74fd8f224904eef7bf22d3ac4d415b2b962cdf3"
+    },
+    "projects/SDR/phase03b22/manual_review/verification.log": {
+      "bytes": 764,
+      "sha256": "a274e83218d4632972b91afd5d0662723408e22781fbccd73ed1fe288b987843"
+    },
+    "projects/SDR/phase03b22/manual_review/verify_package.py": {
+      "bytes": 6662,
+      "sha256": "a37e4d12c883321578b3e5702a666f93374fdd241bcd9c125ce21268dd3367ae"
+    }
+  }
+}

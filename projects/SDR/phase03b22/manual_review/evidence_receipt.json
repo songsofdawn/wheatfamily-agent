@@ -1,0 +1,30 @@
+{
+  "queue_loci": 22,
+  "isoforms": 58,
+  "historical_loci": 17,
+  "historical_overlap": 6,
+  "archives_verified": 123,
+  "alignment": {
+    "command": [
+      "mafft",
+      "--quiet",
+      "--auto",
+      "--thread",
+      "1",
+      "--out",
+      "bounded_alignment.fasta",
+      "bounded_alignment_input.fasta"
+    ],
+    "version": "v7.526 (2024/Apr/26)",
+    "alignment_sequences": 66,
+    "alignment_columns": 542,
+    "tree_ready_sequences": 30,
+    "tree_ready_columns": 492,
+    "conserved_columns": 129,
+    "exact_Q42850_excluded": true
+  },
+  "stage": "manual_review_preparation",
+  "experimental_validation": "not_performed",
+  "search_or_hmm_training_performed": false,
+  "next_action": "awaiting_manual_review"
+}

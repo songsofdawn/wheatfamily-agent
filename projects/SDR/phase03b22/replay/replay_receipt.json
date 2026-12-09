@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "species": [
+    "Ta",
+    "Td",
+    "Tdic",
+    "Tu",
+    "Aet",
+    "Hv",
+    "Sc"
+  ],
+  "scope_loci": 216,
+  "cases": 648,
+  "isoform_cases": 1815,
+  "previous_input_count": 245,
+  "native_control_differences": 0,
+  "background_policy": "archived_species_wide_priority_context_with_shared291_hits_and_no_off_scope_tree_inference",
+  "audited_supplemental_policy": "Ta_phase03b21_full_stat_and_six_proteome_archives",
+  "hv_self_exact_used_for_identity": false,
+  "rules": {
+    "threads": 4,
+    "cluster_identity": 70,
+    "cluster_reciprocal_coverage": 0.75,
+    "min_seed_species": 2,
+    "min_seed_clusters": 2,
+    "max_seeds": 32,
+    "min_calibration_gap_bits": 5,
+    "hmm_reporting_evalue": 10,
+    "blast_reporting_evalue": 0.001,
+    "blast_min_length": 60,
+    "blast_min_identity_exclusive": 50,
+    "homology_identity": 40,
+    "homology_reciprocal_coverage": 0.6,
+    "homology_score_margin": 12,
+    "competing_hmm_coverage": 0.55,
+    "core_hmm_coverage": 0.6,
+    "phylogeny_min_support": 0.7,
+    "phylogeny_max_targets_per_family": 4
+  },
+  "next_action": "awaiting_user_review"
+}

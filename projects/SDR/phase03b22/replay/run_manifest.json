@@ -1,0 +1,223 @@
+{
+  "status": "COMPLETE",
+  "scope": "specified_216_loci",
+  "next_action": "awaiting_manual_review",
+  "official_database_update_authorized": false,
+  "generated_at": "2026-12-09T20:32:47+08:00",
+  "replay": {
+    "status": "complete",
+    "species": [
+      "Ta",
+      "Td",
+      "Tdic",
+      "Tu",
+      "Aet",
+      "Hv",
+      "Sc"
+    ],
+    "scope_loci": 216,
+    "cases": 648,
+    "isoform_cases": 1815,
+    "previous_input_count": 245,
+    "native_control_differences": 0,
+    "background_policy": "archived_species_wide_priority_context_with_shared291_hits_and_no_off_scope_tree_inference",
+    "audited_supplemental_policy": "Ta_phase03b21_full_stat_and_six_proteome_archives",
+    "hv_self_exact_used_for_identity": false,
+    "rules": {
+      "threads": 4,
+      "cluster_identity": 70,
+      "cluster_reciprocal_coverage": 0.75,
+      "min_seed_species": 2,
+      "min_seed_clusters": 2,
+      "max_seeds": 32,
+      "min_calibration_gap_bits": 5,
+      "hmm_reporting_evalue": 10,
+      "blast_reporting_evalue": 0.001,
+      "blast_min_length": 60,
+      "blast_min_identity_exclusive": 50,
+      "homology_identity": 40,
+      "homology_reciprocal_coverage": 0.6,
+      "homology_score_margin": 12,
+      "competing_hmm_coverage": 0.55,
+      "core_hmm_coverage": 0.6,
+      "phylogeny_min_support": 0.7,
+      "phylogeny_max_targets_per_family": 4
+    },
+    "next_action": "awaiting_user_review"
+  },
+  "comparison": {
+    "status": "complete",
+    "loci": 216,
+    "historical_cases": 17,
+    "historical_reproduced": 17,
+    "manual_review_loci": 22,
+    "pairs": [
+      {
+        "reference": "baseline",
+        "test": "primary",
+        "species": "all",
+        "loci": 216,
+        "candidate_changed": 0,
+        "raw_identity_changed": 19,
+        "audited_identity_changed": 19,
+        "admission_gain": 0,
+        "admission_loss": 0,
+        "raw_family_changed": 19,
+        "formal_family_changed": 19,
+        "identity_or_family_changed": 19,
+        "family_confidence_changed": 17,
+        "isoform_family_conflict_changed": 0,
+        "isoform_identity_changed": 21,
+        "isoform_family_changed": 21,
+        "family_competition_changed": 0,
+        "focal_best_positive_changed": 22,
+        "any_isoform_best_positive_changed": 22,
+        "any_isoform_qualified_positive_changed": 22,
+        "any_isoform_hard_negative_evidence_changed": 0,
+        "any_isoform_tree_evidence_changed": 4
+      },
+      {
+        "reference": "baseline",
+        "test": "control",
+        "species": "all",
+        "loci": 216,
+        "candidate_changed": 0,
+        "raw_identity_changed": 20,
+        "audited_identity_changed": 20,
+        "admission_gain": 0,
+        "admission_loss": 0,
+        "raw_family_changed": 20,
+        "formal_family_changed": 20,
+        "identity_or_family_changed": 20,
+        "family_confidence_changed": 18,
+        "isoform_family_conflict_changed": 0,
+        "isoform_identity_changed": 22,
+        "isoform_family_changed": 22,
+        "family_competition_changed": 0,
+        "focal_best_positive_changed": 23,
+        "any_isoform_best_positive_changed": 23,
+        "any_isoform_qualified_positive_changed": 23,
+        "any_isoform_hard_negative_evidence_changed": 0,
+        "any_isoform_tree_evidence_changed": 4
+      },
+      {
+        "reference": "primary",
+        "test": "control",
+        "species": "all",
+        "loci": 216,
+        "candidate_changed": 0,
+        "raw_identity_changed": 1,
+        "audited_identity_changed": 1,
+        "admission_gain": 0,
+        "admission_loss": 0,
+        "raw_family_changed": 1,
+        "formal_family_changed": 1,
+        "identity_or_family_changed": 1,
+        "family_confidence_changed": 1,
+        "isoform_family_conflict_changed": 0,
+        "isoform_identity_changed": 4,
+        "isoform_family_changed": 1,
+        "family_competition_changed": 0,
+        "focal_best_positive_changed": 23,
+        "any_isoform_best_positive_changed": 23,
+        "any_isoform_qualified_positive_changed": 23,
+        "any_isoform_hard_negative_evidence_changed": 0,
+        "any_isoform_tree_evidence_changed": 1
+      }
+    ]
+  },
+  "tests_passed": 6,
+  "tests_failed": 0,
+  "verified_input_files": 245,
+  "archived_input_sha256": "a9c90ff9828a3fdfbde99df9fa5d40fd08b4c07c40496859400b0e52a93b4cf6",
+  "artifacts": {
+    "projects/SDR/phase03b22/compare_panels.py": {
+      "bytes": 12738,
+      "sha256": "e5c3084ced2730fe4e2c1c160d99701b13b95f5b1117c837a324a22bed8c8d37"
+    },
+    "projects/SDR/phase03b22/publish_replay.py": {
+      "bytes": 9720,
+      "sha256": "404e089b924ca728d584f9dc12bd06c6d99050ae724e2628f07905c259e91c97"
+    },
+    "projects/SDR/phase03b22/replay/comparison/comparison_receipt.json": {
+      "bytes": 2649,
+      "sha256": "81006cc6255bacaef405a19171356bb5eb804204a9a730e5e5b6b867ca374745"
+    },
+    "projects/SDR/phase03b22/replay/comparison/historical_17_locus_review.tsv": {
+      "bytes": 6500,
+      "sha256": "aa25af066d2821f671296b3a9db06f874f6d6b505f5174b2de736a17180f2430"
+    },
+    "projects/SDR/phase03b22/replay/comparison/hv_exact_match_replay_check.tsv": {
+      "bytes": 1064,
+      "sha256": "ecfe66c011c68c3a8c0d0f69c4eef7ec6af0baed4b4292251d850ede266b058d"
+    },
+    "projects/SDR/phase03b22/replay/comparison/manual_review_queue.tsv": {
+      "bytes": 7014,
+      "sha256": "13281ddfef16195aa0be507511598024642eaee859be52a0a0d59b725632b499"
+    },
+    "projects/SDR/phase03b22/replay/comparison/panel_change_summary.tsv": {
+      "bytes": 1949,
+      "sha256": "e9182c668ce2ecd4b22ee1ed96af8e6a15f39bce75693d5210dc89d4671d552d"
+    },
+    "projects/SDR/phase03b22/replay/comparison/three_panel_isoform_changes.tsv": {
+      "bytes": 53112,
+      "sha256": "b1bcf579e1105ddcb7cb3346bed511dbe831fedf68d56b799cb944f4f51e517d"
+    },
+    "projects/SDR/phase03b22/replay/comparison/three_panel_locus_comparison.tsv": {
+      "bytes": 269850,
+      "sha256": "73456ecf06af483477d2d6529e0d259471ca92dff3c34ec9a5f558e445086fd4"
+    },
+    "projects/SDR/phase03b22/replay/comparison/three_unqualified_hits_review.tsv": {
+      "bytes": 1247,
+      "sha256": "898020c3d3b8f61e80f8aaecf74fd8f224904eef7bf22d3ac4d415b2b962cdf3"
+    },
+    "projects/SDR/phase03b22/replay/historical_native_control_discrepancies.tsv": {
+      "bytes": 60,
+      "sha256": "9b5cb9e7074a53ba6e27fb6366510c4b2397ab1788e8ba912b3eaf75e3b69b9b"
+    },
+    "projects/SDR/phase03b22/replay/input_manifest.tsv": {
+      "bytes": 54961,
+      "sha256": "a9c90ff9828a3fdfbde99df9fa5d40fd08b4c07c40496859400b0e52a93b4cf6"
+    },
+    "projects/SDR/phase03b22/replay/isoform_panel_evidence.tsv": {
+      "bytes": 434633,
+      "sha256": "31a4058287b1fd00cd088b411898f3e0347a0684f8f7e5653785d088e48b4e43"
+    },
+    "projects/SDR/phase03b22/replay/locus_panel_evidence.tsv": {
+      "bytes": 284154,
+      "sha256": "11582564b7d0a5392f216de940e97a3285a67990b10dde9c81df019f57abde29"
+    },
+    "projects/SDR/phase03b22/replay/replay_receipt.json": {
+      "bytes": 1174,
+      "sha256": "4a8f1960babe3be441a36c3cce8a8d2603c43bceed7e874d515ead6354c9fa83"
+    },
+    "projects/SDR/phase03b22/replay/review_scope.tsv": {
+      "bytes": 15568,
+      "sha256": "9574d016ad3f024061b6ef7f4be32d1e6c49e4d7a5cf7ab17e696ce1646be0b3"
+    },
+    "projects/SDR/phase03b22/replay/tree_scope_receipt.tsv": {
+      "bytes": 6298,
+      "sha256": "3f17905d4cc9fd08436e6e41ddb7ade50b5e42eb01101a6280ab8164d02e9d84"
+    },
+    "projects/SDR/phase03b22/replay_panels.py": {
+      "bytes": 23357,
+      "sha256": "08c688e440a9de5398a0aed7f786af074aebfdfe8085b4f4f40f489b8f6de4e1"
+    },
+    "projects/SDR/phase03b22/reports/Phase03B22_Evidence_Replay_Report.md": {
+      "bytes": 4099,
+      "sha256": "40d494a1c3c9897dd4b2ab557149dc4f3f9eaee27bfc096ab8a316476173681e"
+    },
+    "projects/SDR/phase03b22/reports/Phase03B22_Replay_Handoff.md": {
+      "bytes": 1560,
+      "sha256": "f90283b6b3107599faeff4067b3b4d682187289177fd1697df1385f16912e39f"
+    },
+    "projects/SDR/phase03b22/runs/panel_replay_tests.log": {
+      "bytes": 913,
+      "sha256": "6dc99e7cc0fc0303e4cc09d929183e3816f414e76e3c1aaf23e624b3d8cc7d68"
+    },
+    "projects/SDR/phase03b22/tests/test_panel_replay.py": {
+      "bytes": 6967,
+      "sha256": "a6b0de474bf4b37de8c5c6d395bfb3aaf2d5f1eefd785b3aaf35f7c1006115b7"
+    }
+  }
+}
