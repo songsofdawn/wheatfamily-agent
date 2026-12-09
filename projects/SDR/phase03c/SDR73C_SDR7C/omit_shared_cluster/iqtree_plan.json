@@ -1,0 +1,26 @@
+{
+  "command": [
+    "iqtree2",
+    "-s",
+    "alignment.fasta",
+    "-st",
+    "AA",
+    "-m",
+    "MFP",
+    "-mset",
+    "LG,WAG,JTT,VT,Dayhoff,PMB",
+    "-alrt",
+    "1000",
+    "-B",
+    "1000",
+    "-seed",
+    "31523",
+    "-T",
+    "2",
+    "--prefix",
+    "ml"
+  ],
+  "alignment_sha256": "2648d55c00e6dbd8991ee67ca27c33868137c496bbcfb0d10324782d1dc1e538",
+  "executable_sha256": "892923b3f7da427e65f796a0c31896aff457d9a2e9d5165e73db140dc8e5bb5a",
+  "version": "IQ-TREE multicore version 2.4.0 for Windows 64-bit built Feb  7 2025"
+}

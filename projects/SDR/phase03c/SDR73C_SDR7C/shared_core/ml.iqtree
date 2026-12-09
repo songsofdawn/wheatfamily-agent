@@ -1,0 +1,305 @@
+IQ-TREE 2.4.0 built Feb  7 2025
+
+Input file name: alignment.fasta
+Type of analysis: ModelFinder + tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 31523
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 42 sequences with 251 amino-acid sites
+Number of constant sites: 16 (= 6.3745% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 16 (= 6.3745% of all sites)
+Number of parsimony informative sites: 203
+Number of distinct site patterns: 245
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: LG+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+LG+G4             -5654.734   11413.468 +    0.626   11441.306 +    0.784   11596.792 +    0.923
+LG+I+G4           -5654.459   11414.919 +    0.303   11443.975 +    0.206   11601.768 +   0.0767
+LG+R3             -5654.552   11419.103 -   0.0374   11450.693 -  0.00717   11613.003 - 0.000279
+LG+I+R3           -5654.011   11420.023 -   0.0236   11452.930 -  0.00234   11617.448 - 3.02e-005
+WAG+G4            -5665.683   11435.366 - 1.1e-005   11463.204 - 1.38e-005   11618.690 - 1.62e-005
+LG+I+R2           -5660.888   11429.777 -  0.00018   11460.083 - 6.56e-005   11620.151 - 7.81e-006
+VT+G4             -5666.618   11437.236 - 4.32e-006   11465.074 - 5.41e-006   11620.559 - 6.37e-006
+WAG+I+G4          -5664.579   11435.158 - 1.22e-005   11464.214 - 8.31e-006   11622.007 - 3.09e-006
+LG+R4             -5654.214   11422.427 -  0.00709   11456.686 - 0.000358   11623.378 - 1.56e-006
+VT+I+G4           -5666.132   11438.265 - 2.58e-006   11467.321 - 1.76e-006   11625.114 - 6.53e-007
+LG+R2             -5666.409   11438.818 - 1.96e-006   11467.873 - 1.33e-006   11625.667 - 4.95e-007
+LG+I+R4           -5653.989   11423.978 -  0.00327   11459.624 - 8.25e-005   11628.454 - 1.23e-007
+PMB+G4            -5680.183   11464.365 - 5.55e-012   11492.204 - 6.95e-012   11647.689 - 8.18e-012
+PMB+I+G4          -5679.730   11465.461 - 3.21e-012   11494.516 - 2.19e-012   11652.310 - 8.12e-013
+JTT+G4            -5698.549   11501.098 - 5.86e-020   11528.937 - 7.33e-020   11684.422 - 8.64e-020
+JTT+I+G4          -5698.134   11502.268 - 3.26e-020   11531.324 - 2.22e-020   11689.117 - 8.26e-021
+LG+F+G4           -5653.375   11448.749 - 1.36e-008   11505.867 - 7.5e-015   11699.056 - 5.74e-023
+LG+F+I+G4         -5653.003   11450.006 - 7.28e-009   11509.062 - 1.52e-015   11703.838 - 5.25e-024
+WAG+F+G4          -5659.170   11460.340 - 4.15e-011   11517.458 - 2.28e-017   11710.647 - 1.74e-025
+VT+F+G4           -5660.408   11462.816 - 1.2e-011   11519.934 - 6.61e-018   11713.124 - 5.06e-026
+WAG+F+I+G4        -5658.336   11460.673 - 3.52e-011   11519.729 - 7.33e-018   11714.505 - 2.54e-026
+VT+F+I+G4         -5659.942   11463.884 - 7.06e-012   11522.940 - 1.47e-018   11717.717 - 5.09e-027
+PMB+F+G4          -5680.919   11503.838 - 1.49e-020   11560.955 - 8.18e-027   11754.145 - 6.26e-035
+PMB+F+I+G4        -5680.481   11504.961 - 8.49e-021   11564.017 - 1.77e-027   11758.794 - 6.12e-036
+JTT+F+G4          -5693.882   11529.765 - 3.49e-026   11586.882 - 1.92e-032   11780.072 - 1.47e-040
+JTT+F+I+G4        -5693.534   11531.067 - 1.82e-026   11590.124 - 3.79e-033   11784.900 - 1.31e-041
+LG+I              -5754.149   11612.298 - 4.18e-044   11640.136 - 5.23e-044   11795.621 - 6.16e-044
+Dayhoff+G4        -5755.670   11615.340 - 9.13e-045   11643.178 - 1.14e-044   11798.663 - 1.35e-044
+Dayhoff+I+G4      -5754.177   11614.354 - 1.49e-044   11643.410 - 1.02e-044   11801.203 - 3.78e-045
+LG                -5788.993   11679.986 - 8.37e-059   11706.640 - 1.9e-058   11859.784 - 7.19e-058
+Dayhoff+F+G4      -5746.036   11634.072 - 7.81e-049   11691.190 - 4.29e-055   11884.380 - 3.28e-063
+Dayhoff+F+I+G4    -5744.971   11633.943 - 8.33e-049   11692.999 - 1.74e-055   11887.775 - 6.01e-064
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: LG+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 1.3503
+
+ Category  Relative_rate  Proportion
+  1         0.2012         0.2500
+  2         0.5616         0.2500
+  3         1.0403         0.2500
+  4         2.1969         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -5654.7340 (s.e. 154.3114)
+Unconstrained log-likelihood (without tree): -1377.5244
+Number of free parameters (#branches + #model parameters): 52
+Akaike information criterion (AIC) score: 11413.4680
+Corrected Akaike information criterion (AICc) score: 11441.3063
+Bayesian information criterion (BIC) score: 11596.7915
+
+Total tree length (sum of branch lengths): 7.8253
+Sum of internal branch lengths: 3.5623 (45.5227% of tree length)
+
+WARNING: 7 near-zero internal branches (<0.0040) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'L001' is drawn at root
+Numbers in parentheses are SH-aLRT support (%) / ultrafast bootstrap support (%)
+
++**L001
+|
++**L002
+|
+|     +---L006
+|  +--| (45.9/87)
+|  |  |  +**L007
+|  |  +**| (0/68)
+|  |     +**L008
++**| (0/72)
+   |           +**L011
+   |        +**| (0/37)
+   |        |  |              +**L012
+   |        |  |           +**| (0/67)
+   |        |  |           |  +**L019
+   |        |  |        +**| (0/54)
+   |        |  |        |  +--L014
+   |        |  |     +--| (82.4/71)
+   |        |  |     |  +--L022
+   |        |  |  +--| (85.6/76)
+   |        |  |  |  |  +**L018
+   |        |  |  |  +**| (0/71)
+   |        |  |  |     +**L027
+   |        |  +**| (0/33)
+   |        |     +--L026
+   |     +--| (100/100)
+   |     |  +--L020
+   |  +--| (96/99)
+   |  |  |     +--R030
+   |  |  |  +--| (82.8/90)
+   |  |  |  |  |                                   +--R034
+   |  |  |  |  |                                +--| (62.1/82)
+   |  |  |  |  |                                |  +------R041
+   |  |  |  |  +--------------------------------| (100/100)
+   |  |  |  |                                   |           +--R035
+   |  |  |  |                                   |        +--| (97/92)
+   |  |  |  |                                   |        |  +----R042
+   |  |  |  |                                   |     +--| (95.1/81)
+   |  |  |  |                                   |     |  +--R036
+   |  |  |  |                                   |  +--| (98.3/79)
+   |  |  |  |                                   |  |  |  +------R038
+   |  |  |  |                                   |  |  +--| (66.6/54)
+   |  |  |  |                                   |  |     |       +--------R039
+   |  |  |  |                                   |  |     +-------| (99.7/99)
+   |  |  |  |                                   |  |             +--------R040
+   |  |  |  |                                   +--| (66.1/62)
+   |  |  |  |                                      +-----R037
+   |  |  +--| (97/95)
+   |  |     |  +**R032
+   |  |     +--| (99.2/100)
+   |  |        +---------R033
+   +--| (99/100)
+      +--R031
+
+Tree in newick format:
+
+(L001:0.0000010000,L002:0.0000010000,((L006:0.2437718066,(L007:0.0000010000,L008:0.0000010000)0/68:0.0000027295)45.9/87:0.0082160090,((((L011:0.0000010000,(((((L012:0.0000010000,L019:0.0000010000)0/67:0.0000010000,L014:0.0081084349)0/54:0.0000010000,L022:0.0561185941)82.4/71:0.0040300072,(L018:0.0000010000,L027:0.0000010000)0/71:0.0000010000)85.6/76:0.0040273418,L026:0.0040262307)0/33:0.0000010000)0/37:0.0000010000,L020:0.0040372872)100/100:0.1271707292,((R030:0.0134117961,((R034:0.1545633988,R041:0.4623103369)62.1/82:0.1040539068,((((R035:0.2253514602,R042:0.3122172112)97/92:0.1268452445,R036:0.2155338995)95.1/81:0.1205007032,(R038:0.4372126963,(R039:0.5464497120,R040:0.5298020278)99.7/99:0.4778624090)66.6/54:0.0859995049)98.3/79:0.1969193511,R037:0.3836553603)66.1/62:0.0375548301)100/100:1.9735999140)82.8/90:0.0357914450,(R032:0.0000029596,R033:0.6172703308)99.2/100:0.0851946317)97/95:0.0632068259)96/99:0.0539458652,R031:0.0491337053)99/100:0.0573498568)0/72:0.0000010000);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -5654.740464
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++**L001
+|
+|                          +--L002
+|                       +--|
+|                       |  |     +---L006
+|                       |  |  +--| (87)
+|                       |  |  |  |              +**L007
+|                       |  |  |  |           +**|
+|                       |  |  |  |           |  +**L015
+|                       |  |  |  |        +**|
+|                       |  |  |  |        |  +**L009
+|                       |  |  |  |     +**|
+|                       |  |  |  |     |  +**L023
+|                       |  |  |  |  +--|
+|                       |  |  |  |  |  +**L028
+|                       |  |  |  +--| (68)
+|                       |  |  |     +--L008
+|                       |  +--| (72)
+|                       |     |           +--L011
+|                       |     |        +--| (37)
+|                       |     |        |  |                    +**L012
+|                       |     |        |  |                 +**|
+|                       |     |        |  |                 |  +**L021
+|                       |     |        |  |              +--|
+|                       |     |        |  |              |  +**L025
+|                       |     |        |  |           +--| (67)
+|                       |     |        |  |           |  +--L019
+|                       |     |        |  |        +--| (54)
+|                       |     |        |  |        |  +--L014
+|                       |     |        |  |     +--| (71)
+|                       |     |        |  |     |  +--L022
+|                       |     |        |  |  +--| (76)
+|                       |     |        |  |  |  |  +--L018
+|                       |     |        |  |  |  +--| (71)
+|                       |     |        |  |  |     +--L027
+|                       |     |        |  +--| (33)
+|                       |     |        |     +--L026
+|                       |     |     +--| (100)
+|                       |     |     |  +--L020
+|                       |     |  +--| (99)
+|                       |     |  |  |     +--R030
+|                       |     |  |  |  +--| (90)
+|                       |     |  |  |  |  |                                   +--R034
+|                       |     |  |  |  |  |                                +--| (82)
+|                       |     |  |  |  |  |                                |  +------R041
+|                       |     |  |  |  |  +--------------------------------| (100)
+|                       |     |  |  |  |                                   |           +--R035
+|                       |     |  |  |  |                                   |        +--| (92)
+|                       |     |  |  |  |                                   |        |  +----R042
+|                       |     |  |  |  |                                   |     +--| (81)
+|                       |     |  |  |  |                                   |     |  +--R036
+|                       |     |  |  |  |                                   |  +--| (79)
+|                       |     |  |  |  |                                   |  |  |  +------R038
+|                       |     |  |  |  |                                   |  |  +--| (54)
+|                       |     |  |  |  |                                   |  |     |       +--------R039
+|                       |     |  |  |  |                                   |  |     +-------| (99)
+|                       |     |  |  |  |                                   |  |             +--------R040
+|                       |     |  |  |  |                                   +--| (62)
+|                       |     |  |  |  |                                      +-----R037
+|                       |     |  |  +--| (95)
+|                       |     |  |     |  +--R032
+|                       |     |  |     +--| (100)
+|                       |     |  |        +---------R033
+|                       |     +--| (100)
+|                       |        +--R031
+|                    +**|
+|                    |  +**L004
+|                 +**|
+|                 |  +**L029
+|              +**|
+|              |  +**L005
+|           +**|
+|           |  +**L010
+|        +**|
+|        |  +**L003
+|     +**|
+|     |  +**L017
+|  +**|
+|  |  +**L016
++**|
+|  +**L024
+|
++**L013
+
+
+Consensus tree in newick format: 
+
+(L001:0.0000000000,(((((((((L002:0.0000029521,((L006:0.2437318827,(((((L007:0.0000000000,L015:0.0000000000):0.0000000000,L009:0.0000000000):0.0000000000,L023:0.0000000000):0.0000000000,L028:0.0000000000):0.0000029521,L008:0.0000029521)68:0.0000028500)87:0.0082135201,((((L011:0.0000029521,(((((((L012:0.0000000000,L021:0.0000000000):0.0000000000,L025:0.0000000000):0.0000029521,L019:0.0000029521)67:0.0000029521,L014:0.0081077424)54:0.0000029521,L022:0.0561108787)71:0.0040294487,(L018:0.0000029521,L027:0.0000029521)71:0.0000029521)76:0.0040269535,L026:0.0040258385)33:0.0000029521)37:0.0000021835,L020:0.0040358356)100:0.1271459982,((R030:0.0133594198,((R034:0.1544965834,R041:0.4623011065)82:0.1032745555,((((R035:0.2253299461,R042:0.3121908737)92:0.1268490067,R036:0.2155024549)81:0.1205165046,(R038:0.4371757538,(R039:0.5463940379,R040:0.5297449697)99:0.4778188335)54:0.0859617235)79:0.1969353700,R037:0.3836895510)62:0.0380072558)100:1.9734619069)90:0.0358556786,(R032:0.0000024920,R033:0.6171651862)100:0.0851761066)95:0.0632016489)99:0.0539396397,R031:0.0491267733)100:0.0573419718)72:0.0000029521):0.0000029521,L004:0.0000000000):0.0000000000,L029:0.0000000000):0.0000000000,L005:0.0000000000):0.0000000000,L010:0.0000000000):0.0000000000,L003:0.0000000000):0.0000000000,L017:0.0000000000):0.0000000000,L016:0.0000000000):0.0000000000,L024:0.0000000000):0.0000000000,L013:0.0000000000);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t ml.treefile -m "LG+G4{1.35026}" --length 251
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s alignment.fasta --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s alignment.fasta --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Wed Dec 09 21:14:41 2026
+Total CPU time used: 36.6875 seconds (0h:0m:36s)
+Total wall-clock time used: 19.689972 seconds (0h:0m:19s)
+
