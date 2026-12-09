@@ -1,0 +1,27 @@
+##gff-version 3
+##sequence-region   G03 1 239419
+G03	gth	gene	19293	20767	.	+	.	ID=gene1
+G03	gth	mRNA	19293	20767	.	+	.	ID=mRNA1;Parent=gene1;Target=P03 1 313 +,P02 1 311 +,P04 1 222 +,P01 1 222 +
+G03	gth	exon	19293	19327	1	+	.	Parent=mRNA1
+G03	gth	CDS	19293	19327	.	+	0	ID=CDS1;Parent=mRNA1
+G03	gth	five_prime_cis_splice_site	19328	19329	0.981	+	.	Parent=mRNA1
+G03	gth	three_prime_cis_splice_site	19414	19415	5e-005	+	.	Parent=mRNA1
+G03	gth	exon	19416	19668	1	+	.	Parent=mRNA1
+G03	gth	CDS	19416	19668	.	+	1	ID=CDS1;Parent=mRNA1
+G03	gth	five_prime_cis_splice_site	19669	19670	1	+	.	Parent=mRNA1
+G03	gth	three_prime_cis_splice_site	19770	19771	0.925	+	.	Parent=mRNA1
+G03	gth	exon	19772	19794	1	+	.	Parent=mRNA1
+G03	gth	CDS	19772	19794	.	+	0	ID=CDS1;Parent=mRNA1
+G03	gth	five_prime_cis_splice_site	19795	19796	0.692	+	.	Parent=mRNA1
+G03	gth	three_prime_cis_splice_site	19972	19973	1e-006	+	.	Parent=mRNA1
+G03	gth	exon	19974	20013	1	+	.	Parent=mRNA1
+G03	gth	CDS	19974	20013	.	+	1	ID=CDS1;Parent=mRNA1
+G03	gth	five_prime_cis_splice_site	20014	20015	0.775	+	.	Parent=mRNA1
+G03	gth	three_prime_cis_splice_site	20082	20083	0.99	+	.	Parent=mRNA1
+G03	gth	exon	20084	20288	0.973	+	.	Parent=mRNA1
+G03	gth	CDS	20084	20288	.	+	0	ID=CDS1;Parent=mRNA1
+G03	gth	five_prime_cis_splice_site	20289	20290	0.999	+	.	Parent=mRNA1
+G03	gth	three_prime_cis_splice_site	20382	20383	5e-005	+	.	Parent=mRNA1
+G03	gth	CDS	20384	20766	.	+	2	ID=CDS1;Parent=mRNA1
+G03	gth	exon	20384	20767	1	+	.	Parent=mRNA1
+###

@@ -1,0 +1,25 @@
+test_corrupt_gzip_rejected (test_phase01.Phase01Test.test_corrupt_gzip_rejected) ... ok
+test_duplicate_ids (test_phase01.Phase01Test.test_duplicate_ids) ... ok
+test_explain_observed_translation_patterns (test_phase01.Phase01Test.test_explain_observed_translation_patterns) ... ok
+test_failed_download_does_not_publish (test_phase01.Phase01Test.test_failed_download_does_not_publish) ... WARNING:root:Test genome 第 1 次下载尝试：timeout，临时文件 0 字节
+ok
+test_gff_unknown_chromosome_and_discontinuous_id (test_phase01.Phase01Test.test_gff_unknown_chromosome_and_discontinuous_id) ... ok
+test_html_rejected (test_phase01.Phase01Test.test_html_rejected) ... ok
+test_https_range_resume_requires_exact_content_range (test_phase01.Phase01Test.test_https_range_resume_requires_exact_content_range) ... ok
+test_reference_chromosome_lengths (test_phase01.Phase01Test.test_reference_chromosome_lengths) ... ok
+test_segmented_resume_appends_bytes_in_order (test_phase01.Phase01Test.test_segmented_resume_appends_bytes_in_order) ... ok
+test_space_in_assembly_name (test_phase01.Phase01Test.test_space_in_assembly_name) ... ok
+test_high_confidence_needs_overlapping_support_and_nonclassical_motif_is_optional (test_phase02.Phase02Test.test_high_confidence_needs_overlapping_support_and_nonclassical_motif_is_optional) ... ok
+test_isoforms_rank_within_gene_and_identical_sequences_do_not_merge_genes (test_phase02.Phase02Test.test_isoforms_rank_within_gene_and_identical_sequences_do_not_merge_genes) ... ok
+test_pyhmmer_real_search_ga_score_requirements (test_phase02.Phase02Test.test_pyhmmer_real_search_ga_score_requirements) ... ok
+test_sequence_mapping_has_precedence_over_one_to_many_cross_reference (test_phase02.Phase02Test.test_sequence_mapping_has_precedence_over_one_to_many_cross_reference) ... ok
+test_training_excludes_target_sequence_and_known_control_locus (test_phase02.Phase02Test.test_training_excludes_target_sequence_and_known_control_locus) ... ok
+test_history_and_control_denominators_do_not_count_unhit_genes (test_phase02b.Phase02BComparisonTest.test_history_and_control_denominators_do_not_count_unhit_genes) ... ok
+test_competing_domain_and_negative_homology_reject_wide_domain_only (test_phase02b.Phase02BTest.test_competing_domain_and_negative_homology_reject_wide_domain_only) ... ok
+test_far_architecture_requires_both_non_overlapping_domains (test_phase02b.Phase02BTest.test_far_architecture_requires_both_non_overlapping_domains) ... ok
+test_genomic_hsp_union_does_not_double_count_overlap (test_phase02b.Phase02BTest.test_genomic_hsp_union_does_not_double_count_overlap) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.068s
+
+OK

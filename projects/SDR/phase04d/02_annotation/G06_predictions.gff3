@@ -1,0 +1,27 @@
+##gff-version 3
+##sequence-region   G06 1 222988
+G06	gth	gene	18539	20023	.	+	.	ID=gene1
+G06	gth	mRNA	18539	20023	.	+	.	ID=mRNA1;Parent=gene1;Target=P03 1 313 +,P02 1 311 +,P04 1 222 +,P01 1 222 +
+G06	gth	exon	18539	18573	1	+	.	Parent=mRNA1
+G06	gth	CDS	18539	18573	.	+	0	ID=CDS1;Parent=mRNA1
+G06	gth	five_prime_cis_splice_site	18574	18575	0.981	+	.	Parent=mRNA1
+G06	gth	three_prime_cis_splice_site	18660	18661	5e-005	+	.	Parent=mRNA1
+G06	gth	exon	18662	18914	1	+	.	Parent=mRNA1
+G06	gth	CDS	18662	18914	.	+	1	ID=CDS1;Parent=mRNA1
+G06	gth	five_prime_cis_splice_site	18915	18916	1	+	.	Parent=mRNA1
+G06	gth	three_prime_cis_splice_site	19016	19017	0.97	+	.	Parent=mRNA1
+G06	gth	exon	19018	19040	1	+	.	Parent=mRNA1
+G06	gth	CDS	19018	19040	.	+	0	ID=CDS1;Parent=mRNA1
+G06	gth	five_prime_cis_splice_site	19041	19042	5e-005	+	.	Parent=mRNA1
+G06	gth	three_prime_cis_splice_site	19228	19229	1e-006	+	.	Parent=mRNA1
+G06	gth	exon	19230	19269	1	+	.	Parent=mRNA1
+G06	gth	CDS	19230	19269	.	+	1	ID=CDS1;Parent=mRNA1
+G06	gth	five_prime_cis_splice_site	19270	19271	0.775	+	.	Parent=mRNA1
+G06	gth	three_prime_cis_splice_site	19338	19339	0.99	+	.	Parent=mRNA1
+G06	gth	exon	19340	19544	0.973	+	.	Parent=mRNA1
+G06	gth	CDS	19340	19544	.	+	0	ID=CDS1;Parent=mRNA1
+G06	gth	five_prime_cis_splice_site	19545	19546	0.999	+	.	Parent=mRNA1
+G06	gth	three_prime_cis_splice_site	19638	19639	5e-005	+	.	Parent=mRNA1
+G06	gth	CDS	19640	20022	.	+	2	ID=CDS1;Parent=mRNA1
+G06	gth	exon	19640	20023	1	+	.	Parent=mRNA1
+###

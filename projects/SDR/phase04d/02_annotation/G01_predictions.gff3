@@ -1,0 +1,7 @@
+##gff-version 3
+##sequence-region   G01 1 601845
+G01	gth	gene	508968	509485	.	-	.	ID=gene1
+G01	gth	mRNA	508968	509485	.	-	.	ID=mRNA1;Parent=gene1;Target=P01 1 177 +
+G01	gth	exon	508968	509485	0.868	-	.	Parent=mRNA1
+G01	gth	CDS	509048	509485	.	-	0	ID=CDS1;Parent=mRNA1
+###

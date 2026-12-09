@@ -1,0 +1,56 @@
+[
+  {
+    "name": "GA_original_test",
+    "status": "exited",
+    "exit_code": 0,
+    "wall_seconds": 0.29,
+    "sampled_cpu_seconds": 0.234,
+    "sampled_peak_rss_bytes": 59621376,
+    "timeout_seconds": 45,
+    "stdout_sha256": "8025b0c8afbba3078e0487f238e43b845306e79dd8c48af3d23024e22fcb73df",
+    "command": [
+      "-B",
+      "-X",
+      "utf8",
+      "-u",
+      "-c",
+      "import faulthandler,sys,unittest; faulthandler.dump_traceback_later(20); sys.path.insert(0,'tests'); r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromName('test_phase02.Phase02Test.test_pyhmmer_real_search_ga_score_requirements')); raise SystemExit(not r.wasSuccessful())"
+    ]
+  },
+  {
+    "name": "GA_native_probe",
+    "status": "exited",
+    "exit_code": 0,
+    "wall_seconds": 0.15,
+    "sampled_cpu_seconds": 0.047,
+    "sampled_peak_rss_bytes": 25591808,
+    "timeout_seconds": 35,
+    "stdout_sha256": "ce4906cd2345ca776971dec580a0f1f3a4620bbd83f5825d162e9062fd348f12",
+    "command": [
+      "-B",
+      "-X",
+      "utf8",
+      "-u",
+      "-c",
+      "import faulthandler,random,pyhmmer; faulthandler.dump_traceback_later(15); from pyhmmer.easel import Alphabet,TextSequence,DigitalSequenceBlock; from pyhmmer.plan7 import Builder,Background; s=''.join(random.Random(42).choices('ACDEFGHIKLMNPQRSTVWY',k=180)); a=Alphabet.amino(); q=TextSequence(name='p',sequence=s).digitize(a); print('build',flush=True); m,_,_=Builder(a).build(q,Background(a)); t=DigitalSequenceBlock(a,[q]); print('reported',flush=True); print([len(h) for h in pyhmmer.hmmsearch([m],t,cpus=1,E=10,domE=10)],flush=True); print('loose',flush=True); m.cutoffs.gathering=(1,1); print([len(h) for h in pyhmmer.hmmsearch([m],t,cpus=1,bit_cutoffs='gathering')],flush=True); print('strict',flush=True); m.cutoffs.gathering=(1,10000); print([len(h) for h in pyhmmer.hmmsearch([m],t,cpus=1,bit_cutoffs='gathering')],flush=True)"
+    ]
+  },
+  {
+    "name": "GA_base_suite",
+    "status": "exited",
+    "exit_code": 0,
+    "wall_seconds": 0.44,
+    "sampled_cpu_seconds": 0.312,
+    "sampled_peak_rss_bytes": 69083136,
+    "timeout_seconds": 45,
+    "stdout_sha256": "bb5d52cf38d3a41488cea99195468403b4141cfe6e25c0e5720c97f10b5feacd",
+    "command": [
+      "-B",
+      "-X",
+      "utf8",
+      "-u",
+      "-c",
+      "import faulthandler,unittest; faulthandler.dump_traceback_later(20); r=unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.discover('tests')); raise SystemExit(not r.wasSuccessful())"
+    ]
+  }
+]

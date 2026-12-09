@@ -1,0 +1,30 @@
+##gff-version 3
+##sequence-region   G07 1 420665
+G07	gth	gene	399265	400787	.	-	.	ID=gene1
+G07	gth	mRNA	399265	400787	.	-	.	ID=mRNA1;Parent=gene1;Target=P04 1 317 +
+G07	gth	exon	399265	399300	1	-	.	Parent=mRNA1
+G07	gth	CDS	399265	399300	.	-	0	ID=CDS1;Parent=mRNA1
+G07	gth	three_prime_cis_splice_site	399300	399301	1e-006	-	.	Parent=mRNA1
+G07	gth	five_prime_cis_splice_site	399466	399467	2e-005	-	.	Parent=mRNA1
+G07	gth	exon	399467	399811	0.991	-	.	Parent=mRNA1
+G07	gth	CDS	399467	399811	.	-	0	ID=CDS1;Parent=mRNA1
+G07	gth	three_prime_cis_splice_site	399811	399812	0.965	-	.	Parent=mRNA1
+G07	gth	five_prime_cis_splice_site	399897	399898	0.999	-	.	Parent=mRNA1
+G07	gth	exon	399898	400092	0.974	-	.	Parent=mRNA1
+G07	gth	CDS	399898	400092	.	-	0	ID=CDS1;Parent=mRNA1
+G07	gth	three_prime_cis_splice_site	400092	400093	0.663	-	.	Parent=mRNA1
+G07	gth	five_prime_cis_splice_site	400415	400416	5e-005	-	.	Parent=mRNA1
+G07	gth	exon	400416	400787	0.895	-	.	Parent=mRNA1
+G07	gth	CDS	400416	400787	.	-	0	ID=CDS1;Parent=mRNA1
+G07	gth	mRNA	399416	400787	.	-	.	ID=mRNA2;Parent=gene1;Target=P05 1 321 +,P01 1 322 +,P02 1 321 +,P03 1 322 +
+G07	gth	exon	399416	399811	1	-	.	Parent=mRNA2
+G07	gth	CDS	399416	399811	.	-	0	ID=CDS2;Parent=mRNA2
+G07	gth	three_prime_cis_splice_site	399811	399812	0.965	-	.	Parent=mRNA2
+G07	gth	five_prime_cis_splice_site	399897	399898	0.999	-	.	Parent=mRNA2
+G07	gth	exon	399898	400092	0.986	-	.	Parent=mRNA2
+G07	gth	CDS	399898	400092	.	-	0	ID=CDS2;Parent=mRNA2
+G07	gth	three_prime_cis_splice_site	400092	400093	0.663	-	.	Parent=mRNA2
+G07	gth	five_prime_cis_splice_site	400415	400416	5e-005	-	.	Parent=mRNA2
+G07	gth	exon	400416	400787	0.962	-	.	Parent=mRNA2
+G07	gth	CDS	400416	400787	.	-	0	ID=CDS2;Parent=mRNA2
+###

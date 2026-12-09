@@ -1,0 +1,38 @@
+##gff-version 3
+##sequence-region   G04 1 64404
+G04	gth	gene	49196	50695	.	+	.	ID=gene1
+G04	gth	mRNA	49196	50695	.	+	.	ID=mRNA1;Parent=gene1;Target=P07 1 417 +,P04 1 387 +,P01 1 385 +,P05 1 387 +,P03 1 389 +,P02 1 377 +
+G04	gth	exon	49196	49474	0.721	+	.	Parent=mRNA1
+G04	gth	CDS	49196	49474	.	+	0	ID=CDS1;Parent=mRNA1
+G04	gth	five_prime_cis_splice_site	49475	49476	5e-005	+	.	Parent=mRNA1
+G04	gth	three_prime_cis_splice_site	49556	49557	5e-005	+	.	Parent=mRNA1
+G04	gth	exon	49558	49750	1	+	.	Parent=mRNA1
+G04	gth	CDS	49558	49750	.	+	0	ID=CDS1;Parent=mRNA1
+G04	gth	five_prime_cis_splice_site	49751	49752	0.93	+	.	Parent=mRNA1
+G04	gth	three_prime_cis_splice_site	49826	49827	0.427	+	.	Parent=mRNA1
+G04	gth	exon	49828	50045	1	+	.	Parent=mRNA1
+G04	gth	CDS	49828	50045	.	+	2	ID=CDS1;Parent=mRNA1
+G04	gth	five_prime_cis_splice_site	50046	50047	5e-005	+	.	Parent=mRNA1
+G04	gth	three_prime_cis_splice_site	50124	50125	5e-005	+	.	Parent=mRNA1
+G04	gth	exon	50126	50695	1	+	.	Parent=mRNA1
+G04	gth	CDS	50126	50695	.	+	0	ID=CDS1;Parent=mRNA1
+G04	gth	mRNA	49289	50695	.	+	.	ID=mRNA2;Parent=gene1;Target=P06 1 370 +
+G04	gth	exon	49289	49474	0.987	+	.	Parent=mRNA2
+G04	gth	CDS	49289	49474	.	+	0	ID=CDS2;Parent=mRNA2
+G04	gth	five_prime_cis_splice_site	49475	49476	5e-005	+	.	Parent=mRNA2
+G04	gth	three_prime_cis_splice_site	49556	49557	5e-005	+	.	Parent=mRNA2
+G04	gth	exon	49558	49750	1	+	.	Parent=mRNA2
+G04	gth	CDS	49558	49750	.	+	0	ID=CDS2;Parent=mRNA2
+G04	gth	five_prime_cis_splice_site	49751	49752	0.93	+	.	Parent=mRNA2
+G04	gth	three_prime_cis_splice_site	49826	49827	0.427	+	.	Parent=mRNA2
+G04	gth	exon	49828	50045	1	+	.	Parent=mRNA2
+G04	gth	CDS	49828	50045	.	+	2	ID=CDS2;Parent=mRNA2
+G04	gth	five_prime_cis_splice_site	50046	50047	5e-005	+	.	Parent=mRNA2
+G04	gth	three_prime_cis_splice_site	50124	50125	5e-005	+	.	Parent=mRNA2
+G04	gth	exon	50126	50245	1	+	.	Parent=mRNA2
+G04	gth	CDS	50126	50245	.	+	0	ID=CDS2;Parent=mRNA2
+G04	gth	five_prime_cis_splice_site	50246	50247	2e-005	+	.	Parent=mRNA2
+G04	gth	three_prime_cis_splice_site	50301	50302	5e-005	+	.	Parent=mRNA2
+G04	gth	exon	50303	50695	1	+	.	Parent=mRNA2
+G04	gth	CDS	50303	50695	.	+	0	ID=CDS2;Parent=mRNA2
+###
