@@ -1,0 +1,2436 @@
+{
+  "status": "PARTIAL",
+  "execution_status": "completed",
+  "generated_at": "2026-12-09T19:03:24+08:00",
+  "species": [
+    "Aet",
+    "Tdic",
+    "Hv"
+  ],
+  "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+  "historical_inputs_verified": 445,
+  "input_manifest_sha256": "e077d18f7b7b21ea606d15d5aa153e4c1ebfd2650fbf081a0b02775edce820e2",
+  "environment": {
+    "branch": "main",
+    "commit": "98508d7dcdb58efe93c5295c9045a822244d059e",
+    "previous_commits": [
+      "98508d7 phase03-b",
+      "c4219c2 Phase 03A.1",
+      "5a4b06b phase03-a",
+      "2fc236e sdr-phase02-c",
+      "baec1e9 优化sdr鉴定方法-phase02-b"
+    ],
+    "preexisting_changes": [],
+    "os": "Windows",
+    "cpu_logical": 16,
+    "memory_total": 33454538752,
+    "memory_available": 19712004096,
+    "disk_free": 170196455424,
+    "initial_input_helper_sha256": "be81921d07b0f6afd1db0403d196d7d1588e5bac25ef14bdd0e9272fce8d8011",
+    "published_input_helper_sha256": "e2ad932f15704fe5436ae38b0ee6d4dfbb2e26dba8227ecca7cd2ae2b30c9e45"
+  },
+  "search": {
+    "Aet": {
+      "species": "Aet",
+      "status": "complete",
+      "target_proteins": 39614,
+      "started_at": "2026-12-09T18:53:27+08:00",
+      "finished_at": "2026-12-09T18:53:42+08:00",
+      "elapsed_seconds": 15.643,
+      "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+      "command": [
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase03bt/screening_run.py",
+        "--search-worker",
+        "Aet",
+        "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search"
+      ],
+      "python": "python.exe",
+      "sampled_peak_tree_rss_bytes": 255238144,
+      "memory_sampling_seconds": 0.1
+    },
+    "Tdic": {
+      "species": "Tdic",
+      "status": "complete",
+      "target_proteins": 62569,
+      "started_at": "2026-12-09T18:53:43+08:00",
+      "finished_at": "2026-12-09T18:54:07+08:00",
+      "elapsed_seconds": 24.461,
+      "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+      "command": [
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase03bt/screening_run.py",
+        "--search-worker",
+        "Tdic",
+        "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search"
+      ],
+      "python": "python.exe",
+      "sampled_peak_tree_rss_bytes": 329277440,
+      "memory_sampling_seconds": 0.1
+    },
+    "Hv": {
+      "species": "Hv",
+      "status": "complete",
+      "target_proteins": 35825,
+      "started_at": "2026-12-09T18:54:08+08:00",
+      "finished_at": "2026-12-09T18:54:24+08:00",
+      "elapsed_seconds": 16.499,
+      "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+      "command": [
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase03bt/screening_run.py",
+        "--search-worker",
+        "Hv",
+        "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search"
+      ],
+      "python": "python.exe",
+      "sampled_peak_tree_rss_bytes": 254005248,
+      "memory_sampling_seconds": 0.1
+    }
+  },
+  "comparison": {
+    "seconds": 10.346,
+    "by_species_seconds": {
+      "Aet": 3.735,
+      "Tdic": 3.747,
+      "Hv": 1.762
+    },
+    "scope": "integration and per-locus review, no new sequence searches"
+  },
+  "artifacts": {
+    "projects/SDR/phase03bt/.gitignore": {
+      "bytes": 417,
+      "sha256": "00015131d12551741979c39e01751ed46c95dc0c2fc21d379fc9f53f81e7cca7"
+    },
+    "projects/SDR/phase03bt/audit.py": {
+      "bytes": 9906,
+      "sha256": "cc737ac7e3c2737ee2754d39f1ca78ac71fef5d444eca6f46b09af98610f7830"
+    },
+    "projects/SDR/phase03bt/audit_environment.json": {
+      "bytes": 647,
+      "sha256": "6921e92cf48d289d54dbbcefab675ca8fea688639ebfddcbdce39a63e46fe6b9"
+    },
+    "projects/SDR/phase03bt/compare.py": {
+      "bytes": 20473,
+      "sha256": "7d18568de7fa9c8cafb8a4d9be17720b2eb49f89231912d5310cf84b675e5b4c"
+    },
+    "projects/SDR/phase03bt/input_audit.tsv": {
+      "bytes": 495,
+      "sha256": "79cddf31911b18684dd9824ef9691a9d9d70eadf680bed86ab4d88efe170248f"
+    },
+    "projects/SDR/phase03bt/input_manifest.tsv": {
+      "bytes": 99425,
+      "sha256": "e077d18f7b7b21ea606d15d5aa153e4c1ebfd2650fbf081a0b02775edce820e2"
+    },
+    "projects/SDR/phase03bt/inventory_run.py": {
+      "bytes": 17821,
+      "sha256": "d949e8756771bc0c90cfa646f4de17cd240301bbc9f835e7b23c2dd82b1cac7b"
+    },
+    "projects/SDR/phase03bt/near_similarity.py": {
+      "bytes": 3516,
+      "sha256": "ede48b9712b86ffe9820271c13575e9850163fbb9867a5198bd8471eabe02aa5"
+    },
+    "projects/SDR/phase03bt/publish.py": {
+      "bytes": 22118,
+      "sha256": "8bfb81c4381a8f0ebd820b6b8f6b9617917c9beb15fcf2bb3be4cca70429ee9d"
+    },
+    "projects/SDR/phase03bt/screening_run.py": {
+      "bytes": 10294,
+      "sha256": "5c2e3c132d3e4de95604f53dfd7e53c015c292219f5ed8eb852bc0edb11d216b"
+    },
+    "projects/SDR/phase03bt/transcripts.py": {
+      "bytes": 11017,
+      "sha256": "36269c159411c384c8e70d503425602e612b2b66f3f40ca2d1abce3a877d8eb5"
+    },
+    "projects/SDR/phase03bt/comparison/comparison_receipt.json": {
+      "bytes": 190,
+      "sha256": "ff616e68421f74d7266670ceb5f6c61f3778f7748651dcf96fec4cd7b3feef84"
+    },
+    "projects/SDR/phase03bt/comparison/family_assignment_discordance.tsv": {
+      "bytes": 36384,
+      "sha256": "edaea79afc5a704e3bc6f9ab788acfb493a26b599d74c1a2a53b500361ed6f86"
+    },
+    "projects/SDR/phase03bt/comparison/gene_level_strategy_comparison.tsv": {
+      "bytes": 33103193,
+      "sha256": "30bb59dd8ce5259274cb2caef1a5ebb12bb2feaf7145c8b112f892ecb85ee0a2"
+    },
+    "projects/SDR/phase03bt/comparison/isoform_discordance.tsv": {
+      "bytes": 856219,
+      "sha256": "a09dc302c4c0a75ee2c610a3315135cd02e4b7e61dfbcbeff40d2550e9246d5f"
+    },
+    "projects/SDR/phase03bt/comparison/isoform_only_candidates.tsv": {
+      "bytes": 64090,
+      "sha256": "1f78d1a8fbb5db4f880c0eb3dfc7e11cca5fb290497faa1032b4ebb4fe1a3156"
+    },
+    "projects/SDR/phase03bt/comparison/isoform_rescue_candidates.tsv": {
+      "bytes": 4725766,
+      "sha256": "f32ccc624e2797082c607dc27cbeefaeb3b75a975d9c65497b8a01d8f5704b11"
+    },
+    "projects/SDR/phase03bt/comparison/manual_review_queue.tsv": {
+      "bytes": 170370,
+      "sha256": "989625490e31c3f9a13ad55401ccb16f30a9ab7a77ab32bd7b1381d50ebc20b6"
+    },
+    "projects/SDR/phase03bt/comparison/representative_only_candidates.tsv": {
+      "bytes": 5896,
+      "sha256": "7e6d1429151756fe11a51863f845f868da38ba197a1450ee2813abe61c95823c"
+    },
+    "projects/SDR/phase03bt/comparison/strategy_summary.tsv": {
+      "bytes": 2173,
+      "sha256": "576cbffc2bf4c7eedfda5153ac1a9bbc758d37f2536bad12c4e2c116ddb2bea8"
+    },
+    "projects/SDR/phase03bt/config/transcript_selection.yaml": {
+      "bytes": 168,
+      "sha256": "7b6140e93bca2a45dde00c67cc085e3b85d0b398bc6193d91229a4ff508fb360"
+    },
+    "projects/SDR/phase03bt/config/v03_execution_snapshot.yaml": {
+      "bytes": 16846,
+      "sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7"
+    },
+    "projects/SDR/phase03bt/inventory/dedup_summary.tsv": {
+      "bytes": 417,
+      "sha256": "7a716fa733a2734283247f351bd322b504a2144381eb1bf64dc41b8a114cf9ba"
+    },
+    "projects/SDR/phase03bt/inventory/gene_transcript_mapping.tsv": {
+      "bytes": 121426748,
+      "sha256": "1daab8b86daf84ddf66117c23747c9b809a492145674ded25718c89a8726c023"
+    },
+    "projects/SDR/phase03bt/inventory/isoform_count_distribution.tsv": {
+      "bytes": 35845,
+      "sha256": "6a82755d7f563850e958be4f193d214b55407e42a22763ac28ae9d711b442e02"
+    },
+    "projects/SDR/phase03bt/inventory/near_sequence_pairs_Aet.tsv": {
+      "bytes": 680887,
+      "sha256": "78576c48044bf19d624c1cc1895427516412c6b987b423a598fc4b5d0cbf2e60"
+    },
+    "projects/SDR/phase03bt/inventory/near_sequence_pairs_Hv.tsv": {
+      "bytes": 65600,
+      "sha256": "acb5e101638a1518298072734a58514e5ee5a378ea72dbb9e742a47909db1941"
+    },
+    "projects/SDR/phase03bt/inventory/near_sequence_pairs_Tdic.tsv": {
+      "bytes": 898230,
+      "sha256": "0fc8b64a0abf55b82903dd5bab773ba975de8e726ca5559db3d51aa6cd855a27"
+    },
+    "projects/SDR/phase03bt/inventory/near_sequence_summary.tsv": {
+      "bytes": 252,
+      "sha256": "a8163ab8fc70b47d23b42efad24171fcf6540f9e035a8657eab1cd3488781f44"
+    },
+    "projects/SDR/phase03bt/inventory/protein_sequence_dedup.tsv": {
+      "bytes": 144611939,
+      "sha256": "4ecdc67d8b10309f547fe61031fb868696659256cecd4af7952046ca9d0d31a5"
+    },
+    "projects/SDR/phase03bt/inventory/transcript_biotypes.tsv": {
+      "bytes": 991,
+      "sha256": "6472b287abd2d9650ea35609e9dacafb6380ecc3cca79da8530df85cc71ee976"
+    },
+    "projects/SDR/phase03bt/inventory/transcript_inventory.tsv": {
+      "bytes": 2683,
+      "sha256": "e063c832adb4ebcde169c43db4db8fffa7749c32e904e348d4b4bae68ec64cf0"
+    },
+    "projects/SDR/phase03bt/inventory/translation_consistency.tsv": {
+      "bytes": 124248437,
+      "sha256": "2d2f346a36c38becd9f2581b36ad61d7c229f9b5f6249c3d1fd31844daa8e9fb"
+    },
+    "projects/SDR/phase03bt/inventory/unique_proteins.fasta": {
+      "bytes": 210400608,
+      "sha256": "975789c5c4b18a0a649fd9becca674849c4398b44eb7cc430ca699ef3adcfe65"
+    },
+    "projects/SDR/phase03bt/reports/Phase03BT_Handoff.md": {
+      "bytes": 1915,
+      "sha256": "107b22762908d1862da903154079b7225edab35494a49b63d94485b00ef195e9"
+    },
+    "projects/SDR/phase03bt/reports/Phase03BT_Input_Audit.md": {
+      "bytes": 1720,
+      "sha256": "184c62d8b707ba17a627fb9cfbda5904a1705e2508438c20325fb9bdde2fd6a4"
+    },
+    "projects/SDR/phase03bt/reports/Phase03BT_Report.md": {
+      "bytes": 3153,
+      "sha256": "08af7f3425261ac34867b2c92e356bc8005db7c96c457b6ab0d06cf075793774"
+    },
+    "projects/SDR/phase03bt/reports/Representative_Selection_Report.md": {
+      "bytes": 1449,
+      "sha256": "0ce6571defac93d605ab3133492636a1ab3d98a390e09ff3ea065e1757e27651"
+    },
+    "projects/SDR/phase03bt/reports/Strategy_Comparison_Aet.md": {
+      "bytes": 6103,
+      "sha256": "3f172a0fb1d6d74d402c4806392924c806298d7b36cfb068c28ffe03ac55b37b"
+    },
+    "projects/SDR/phase03bt/reports/Strategy_Comparison_Hv.md": {
+      "bytes": 2622,
+      "sha256": "550b4d555ff73df2eee6b2dc1f647ac689b6d7ad122611b2f2c3c8ff91297388"
+    },
+    "projects/SDR/phase03bt/reports/Strategy_Comparison_Report.md": {
+      "bytes": 2032,
+      "sha256": "ea5c34f2b3f70b35672ae55563b36c668a591d6b7a42fb7008d9c8ccd5d5f843"
+    },
+    "projects/SDR/phase03bt/reports/Strategy_Comparison_Tdic.md": {
+      "bytes": 10771,
+      "sha256": "b02d9f9fb1e3723d2d30d87df8602f0a2b22cb8bf66f894d74ec033c26b05d4a"
+    },
+    "projects/SDR/phase03bt/reports/Transcript_Quality_Audit.md": {
+      "bytes": 4588,
+      "sha256": "3cd02b8a00c0493170f45733451033766259436ea7840b06956908ccfdb270d2"
+    },
+    "projects/SDR/phase03bt/representative/representative_proteins.fasta": {
+      "bytes": 53562288,
+      "sha256": "5e609b8428bb08810b4199a85fa742fc3251783aafd7f1fb36879403155b3c38"
+    },
+    "projects/SDR/phase03bt/representative/representative_selection_audit.tsv": {
+      "bytes": 76177280,
+      "sha256": "53ac9eb72528149ee2de3aa82fbe09cc68b9168e41340cfbd961b1c6165fe33b"
+    },
+    "projects/SDR/phase03bt/representative/representative_sequence_dedup.tsv": {
+      "bytes": 27390816,
+      "sha256": "8e6707f97e57ac060c0b0cf99cfe39d6d354a10a9370bfa264b0f5737e7c3628"
+    },
+    "projects/SDR/phase03bt/representative/representative_transcripts.tsv": {
+      "bytes": 27751542,
+      "sha256": "32a6f5b07d465200a5f46279efdbbc5b399cd1a8db9a7c1fcf8a5b12cac55abe"
+    },
+    "projects/SDR/phase03bt/tests/test_phase03bt.py": {
+      "bytes": 12503,
+      "sha256": "24119a33314b31b8505e0f18e8dbadf0351134f7f71908f77aa919f2a73a7608"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/replay_receipt.json": {
+      "bytes": 816,
+      "sha256": "3f53b6268eaf81ae3a9549989b2777606ff8bed0d9b01f71e9c598bb5a4ef9c5"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_c_loci.tsv": {
+      "bytes": 176308,
+      "sha256": "041124eaf5f3319862040335fb9a6ca37c6092427be57bed641610630959ff6d"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_c_members.tsv": {
+      "bytes": 4164200,
+      "sha256": "f5b76b721dd6f489282ac7a7bb0f2673b9b17a9485dff94ee2fa2170a0389c7c"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/replay_receipt.json": {
+      "bytes": 816,
+      "sha256": "3f53b6268eaf81ae3a9549989b2777606ff8bed0d9b01f71e9c598bb5a4ef9c5"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_c_loci.tsv": {
+      "bytes": 96444,
+      "sha256": "4b1260bace82a64a6dba9fb7db6e0a5a7b02520c01c62d04e6d7c47a20cfb9bb"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_c_members.tsv": {
+      "bytes": 845617,
+      "sha256": "4077b60243bb56c858b79169ebd0c13f6baac4f8f086ffca8ffb8b1ae0c668da"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/replay_receipt.json": {
+      "bytes": 816,
+      "sha256": "3f53b6268eaf81ae3a9549989b2777606ff8bed0d9b01f71e9c598bb5a4ef9c5"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_c_loci.tsv": {
+      "bytes": 248177,
+      "sha256": "45de6137a72e7812787203f3e2910ce912506d8472b68c4fcaa7948257675801"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_c_members.tsv": {
+      "bytes": 4871641,
+      "sha256": "052e60001cd1177a6f1b2a817330fd392e32c0350085b6d969e56442c3802a45"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/engine_fingerprints.json": {
+      "bytes": 366,
+      "sha256": "6a9f7dbbfaf50f04fd8ce77e35ed1c7448a322bf17ca395c2d3bb90fab8f5ada"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/expanded_positive.fasta": {
+      "bytes": 92281,
+      "sha256": "996698e42dbeab04261a3cd5fdd088f6773ba5583f3da436b75b589451b6e892"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/hmm_model_policy.tsv": {
+      "bytes": 16445,
+      "sha256": "9d9bb8e89445f08176170d164833ee75ccf233df44d794492a94bbaec9543852"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/pfam_versions.tsv": {
+      "bytes": 2661,
+      "sha256": "bd8e54e0316f436cb5abc6845b7f284ce023eeb12c0d7051d100d6092ebf1237"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/query_reference_metadata.tsv": {
+      "bytes": 87226,
+      "sha256": "7f6e32620352e68faa0bcc0907fdd3ab52595476d00811d8c859ca6e643a2223"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/supplemental_negative.fasta": {
+      "bytes": 7866,
+      "sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/v03_execution_snapshot.yaml": {
+      "bytes": 16846,
+      "sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7"
+    },
+    "projects/SDR/phase03bt/screening/v03/config/v03_negative.fasta": {
+      "bytes": 328,
+      "sha256": "4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/family.reported.raw.tsv": {
+      "bytes": 493560,
+      "sha256": "777a22f7c58f2a801af1ca9291dca565d98a68bcd42a85049a91dcfbd441a806"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/family.tsv": {
+      "bytes": 510321,
+      "sha256": "845e4d25229a14aa78c306faee64330c4a960e0b7ebb8ee126515a8b02b4288a"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/far.gathering.raw.tsv": {
+      "bytes": 14140,
+      "sha256": "278c98c2e7e1022d7b27059f899a164648ffa858c7c3eddb84a075f8921c2ea4"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/far.reported.raw.tsv": {
+      "bytes": 25372,
+      "sha256": "da017267f0a50aba39870f27c63add3350533137d99a9d7b7e72884db256715b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/far.tsv": {
+      "bytes": 26098,
+      "sha256": "b2f21ead86f77df28275dd4dfd102928927a5abb97c921fe99686589763dd408"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/multi.gathering.raw.tsv": {
+      "bytes": 107852,
+      "sha256": "305458b9da622015d1ee293f41d8213606893000745a559531597b3d8b6b05a4"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/multi.reported.raw.tsv": {
+      "bytes": 190014,
+      "sha256": "795108eec89acc356bfa4cb2d3b580a7fbc3ec20a35348003ee52223425683c5"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/multi.tsv": {
+      "bytes": 195563,
+      "sha256": "d7141ebc596114984e2b4827664f3917c241140ab723c038cd1c82c4c2ff5a9b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/old_hmm.reported.raw.tsv": {
+      "bytes": 625538,
+      "sha256": "dc8ad36cb97a0e6a3c7ce2539e53b0bfbaedcf8a18e26dcbadda418215470387"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/old_hmm.tsv": {
+      "bytes": 644502,
+      "sha256": "b5c12129434d4b71ddb1a70d97805b60995f56451615fcbfce1e96233bbca15c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/pfam_sensitivity_ga.tsv": {
+      "bytes": 90917,
+      "sha256": "84cabfd9e854eed23cee3bfa4ecd55c15a8dcb9d9b5b337e732fd54b9e614c2c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/search_status.json": {
+      "bytes": 617,
+      "sha256": "8098d7c192f6caefc8fdddc8c37ffa1413093224f76b2c437705ad071f55af7e"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/family.reported.raw.tsv": {
+      "bytes": 617092,
+      "sha256": "d779e3cfa1c1ac4ea00ef839d98caf1d01285a99d58276dac9cdb99df440d35b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/family.tsv": {
+      "bytes": 636763,
+      "sha256": "b84004fbc977c35f7e54f815f5f990ecb94c505a836d896554a433226fc39b49"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/far.gathering.raw.tsv": {
+      "bytes": 21213,
+      "sha256": "960807e8f4e1896ec96c33b6d1528c4a04e92e3bde2605e53cdc5861fba8158b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/far.reported.raw.tsv": {
+      "bytes": 36939,
+      "sha256": "b0ac3b9b738600b5f39ec365ccb9677e84fb3caf483b866753c8eb0d1c240735"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/far.tsv": {
+      "bytes": 37939,
+      "sha256": "ed43222bf8aba59a048fcd1a4dc72072f9ec6c1882b268861a84a3733e46c676"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/multi.gathering.raw.tsv": {
+      "bytes": 137132,
+      "sha256": "1db54a57d7caf77bb18fc510bd438d781ea4f8faa36575e64b6bc6e90bc51751"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/multi.reported.raw.tsv": {
+      "bytes": 238923,
+      "sha256": "a8c15a531794fbc162f51dda75ca032afcf0c1184a61f879d5aecd2fef6124a3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/multi.tsv": {
+      "bytes": 245484,
+      "sha256": "8c98088d7c19e8d19554b0583ee8b8e987c1c30d1faeacc977c11b93f2f73c94"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/old_hmm.reported.raw.tsv": {
+      "bytes": 780418,
+      "sha256": "f69dd16a8343c055ea3a5dd1b25630037a78f684adcc72c906508d60d72c2975"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/old_hmm.tsv": {
+      "bytes": 802733,
+      "sha256": "f81e23c4b61a815332ced6f223574d6ca0d2beef9eb311dfcdeaab388d2d4399"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/pfam_sensitivity_ga.tsv": {
+      "bytes": 117672,
+      "sha256": "77274140bc2c68993375ff8858bda6a964610a8deafd674f4e25daf9a0a5f4bc"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/search_status.json": {
+      "bytes": 613,
+      "sha256": "2846798018750a648a1d11c7725a935111b88cb32df9db53815a8290df543f3e"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/family.reported.raw.tsv": {
+      "bytes": 918686,
+      "sha256": "5db05287eefa6fb7528ccdb6786393a24d18a43a42795befee60abfdf9dd07d1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/family.tsv": {
+      "bytes": 949913,
+      "sha256": "73f17a849eba1b12fc49135c4c14e7b1f432cd778bef3feb5d2a563e96b740e8"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/far.gathering.raw.tsv": {
+      "bytes": 25773,
+      "sha256": "6490cdc68b1dc67565689e3f2b558e792cf1a1654fb36d6d69db68f87d9e27b9"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/far.reported.raw.tsv": {
+      "bytes": 49343,
+      "sha256": "5c634fdd8d4b8c43deff25d6536899fc431173d366ae6754ca6bfa8910315b7f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/far.tsv": {
+      "bytes": 50764,
+      "sha256": "84e123af3c885fd2a32cfe357db4130f524ba91ad060d8afb3ec232c0adcfcef"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/multi.gathering.raw.tsv": {
+      "bytes": 210450,
+      "sha256": "4562b070795d57c977dea4c22e5ea45ff9bbfb80311e4ec3d7984d5b731ea1f5"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/multi.reported.raw.tsv": {
+      "bytes": 350985,
+      "sha256": "32665e51cdcf0bb451dd4f57a758027f926e4ad715cfe82ace4ea8aa272a7328"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/multi.tsv": {
+      "bytes": 361166,
+      "sha256": "c22c47f03aa1a638ade1a8f0bf0b05fefd82da3e818f45b0a465beae3ee85e66"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/old_hmm.reported.raw.tsv": {
+      "bytes": 1160937,
+      "sha256": "519319f200e445bdc632ed58c53a852a35ebf539f4821994a1a788056839b4ef"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/old_hmm.tsv": {
+      "bytes": 1196202,
+      "sha256": "bdc82dc7436c44cb2a65d16bc30cd11cf8970fb7174d79fb6c91c2a8513e0cc9"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/pfam_sensitivity_ga.tsv": {
+      "bytes": 171363,
+      "sha256": "6635adbdc6a45286bec482652f0a0cdaa5510e742dc15a27b5673d53f2566438"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/search_status.json": {
+      "bytes": 622,
+      "sha256": "6ed035051d47439345c44e78a11ba6eb230d9c91027cbd75938279c12372aa76"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/expanded_positive/blast.raw.tsv": {
+      "bytes": 1795272,
+      "sha256": "47b30d56b64ce209b6fc041a3b02b579ad0086d94e986a1421ca1cfd362c128d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/expanded_positive/blast.tsv": {
+      "bytes": 2769946,
+      "sha256": "fbd75b124dea78ca031c25d18bdbaedecbc422ac99e12cb09a5210ed7dc9606c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/tree_assessments.tsv": {
+      "bytes": 938,
+      "sha256": "410d638ff28963c6e9ddfa2931a5974f3b0d3bb678049a94e4ababcaecadfe27"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/supplemental_negative/blast.raw.tsv": {
+      "bytes": 44720,
+      "sha256": "62ca31b3dd329b6e59c6f5413ccb3bb5e254ef425d1b14a398353b3ac4e66ba1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/supplemental_negative/blast.tsv": {
+      "bytes": 72240,
+      "sha256": "818b4b4db39707e30cd3da3825be060daa561bb2f89e3cd190465c30be70bfe6"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/v03_negative/blast.raw.tsv": {
+      "bytes": 4607,
+      "sha256": "c59123e93cedcbd3fdcbf58fe0fbd95976f5319df71d8623ac4ccb2a2407f9aa"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/v03_negative/blast.tsv": {
+      "bytes": 7472,
+      "sha256": "3a359074a9f7396ff5a0e9e26c389a320caadaf46a61cb4af2fea29a59b3fac9"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG047030.1/aligned.afa": {
+      "bytes": 12111,
+      "sha256": "b39960a357523a2c1ef9855dbd950e7a6adf6d39f5d071134a913c35a91057cb"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG047030.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG047030.1/local.nwk": {
+      "bytes": 466,
+      "sha256": "ed53748e1391a170b7dfef1748d0daa73583b8596f52918da0223a50673cb68d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG047030.1/members.fa": {
+      "bytes": 4897,
+      "sha256": "ab79f12ff40e2c9e0471416844e30abaf1ebfed7f565ea47917c77d1d5f2b325"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG050610.1/aligned.afa": {
+      "bytes": 6222,
+      "sha256": "43a8afb1f577e071eb5e7ae3b177b2374647df5704cf283c7457fffd16c030c5"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG050610.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG050610.1/local.nwk": {
+      "bytes": 570,
+      "sha256": "d7d9cb95bacc2dfdd57ee1a6245576c5df6a57f6a3a51d411ad2fb41d5d21c92"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1AG050610.1/members.fa": {
+      "bytes": 3638,
+      "sha256": "71c56975163a866d8ba422233dfcc205f3ebd331e71226fe964241f6abde4881"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG040060.1/aligned.afa": {
+      "bytes": 9552,
+      "sha256": "350d2a82a6ac2be15c35f2447a82dd5f3ae27802d9e91517ee058282c8292b26"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG040060.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG040060.1/local.nwk": {
+      "bytes": 468,
+      "sha256": "0897eebee6e001184a70f6222383c2808a34ff36d708d4251484ff75878d9a6c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG040060.1/members.fa": {
+      "bytes": 4276,
+      "sha256": "041bf06fc16c6180dda2d33c7ad1e32207ab4dff0f6cad98d03aaba181306c06"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG053190.1/aligned.afa": {
+      "bytes": 12078,
+      "sha256": "673c04bb1a09c9eeb4dea5bb0ef9233f83782ee2ac9fd86023385bc61a78c5a4"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG053190.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG053190.1/local.nwk": {
+      "bytes": 468,
+      "sha256": "07cb1176956ae9f756ea790696c01e7176e58c6eed23a04cdc0bc9adac78db6e"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC1BG053190.1/members.fa": {
+      "bytes": 4922,
+      "sha256": "1a78a7bb132673ad53eb230bca1b2df3b36cb16b141809138d9dc1f35f5a70f4"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG022220.2/aligned.afa": {
+      "bytes": 4130,
+      "sha256": "2830b5c2b6d49a5797188507927468fa7693ff9cdef03907594cc04cc0b0763f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG022220.2/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG022220.2/local.nwk": {
+      "bytes": 378,
+      "sha256": "dd1652885303a327345262f489e207d9430694337cb13d069d9c144424f006c1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG022220.2/members.fa": {
+      "bytes": 3049,
+      "sha256": "c706d97a66831276f7ec2612ab27599bff42426d9bb08dddc16afc767f020377"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG041220.1/aligned.afa": {
+      "bytes": 5855,
+      "sha256": "b8136861e346a3874b802091b6e40e0a3aaf6ead31cd11f069301fcf370698d2"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG041220.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG041220.1/local.nwk": {
+      "bytes": 523,
+      "sha256": "738510faca31011a52617f3388a9e45c0cc9cca3c0b61ef342601af9d6568c24"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG041220.1/members.fa": {
+      "bytes": 3853,
+      "sha256": "b8d38538604e8a72836a320fbafd20550569cfa16d54fda0ea81b693de483181"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG060830.2/aligned.afa": {
+      "bytes": 5611,
+      "sha256": "67a7fc4f69b418c92073df756250aecb4114b1777cb6a03054a82f57124ac762"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG060830.2/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG060830.2/local.nwk": {
+      "bytes": 567,
+      "sha256": "47cda75eb154bf720f22cae8424c329ca891cdfcc6086344ba5103d1c13faf0a"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG060830.2/members.fa": {
+      "bytes": 3683,
+      "sha256": "edd3fcadb012c6f98e55cf2894e2064984b3ff1bd50c07dbc1acce887e482865"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068050.3/aligned.afa": {
+      "bytes": 3134,
+      "sha256": "8872aee3b1b178b55a91decdb7bf3838a892e30554b1ebd5eb99c01f66238d0f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068050.3/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068050.3/local.nwk": {
+      "bytes": 328,
+      "sha256": "249e2645eb28267e0283d8c5595cfd463bc1f2a9633648e5fca69ee2c6dfc51c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068050.3/members.fa": {
+      "bytes": 2548,
+      "sha256": "7a6c54a3b9148a3cedd178adf0d03994202f269b19e67237764e6c6c67221b51"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068070.4/aligned.afa": {
+      "bytes": 3182,
+      "sha256": "40f1a6308244b164427bea15ac9ed629a8330ce6adbf97a4c95d2a6137cb5deb"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068070.4/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068070.4/local.nwk": {
+      "bytes": 329,
+      "sha256": "dbfaccfdabbd08bba136373a65adc412e6cc43da40f8adda7700db439441c4fb"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2AG068070.4/members.fa": {
+      "bytes": 2526,
+      "sha256": "28f08783ff4549ad10648941ab6a900489a91398e2e58e3b1c1f8b2f90f0d21f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2BG073480.1/aligned.afa": {
+      "bytes": 3182,
+      "sha256": "1a8fca8dbf78eba86354960eb29d47bc4c45f38ce43d3acde2738c0376cc9186"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2BG073480.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2BG073480.1/local.nwk": {
+      "bytes": 331,
+      "sha256": "0d8472bbdbaeb5a0df16c4f3ab2d30c640cfa7f0a06a3b6068dc4ab365adc5ca"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC2BG073480.1/members.fa": {
+      "bytes": 2581,
+      "sha256": "1308354c0116304604a8b6806ce061b5e89ea2f0c3e7ba6c566733b1fcff5866"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4AG011040.2/aligned.afa": {
+      "bytes": 6444,
+      "sha256": "779ca347227bab8a15b82365b318b2ed652bbd7e2b6ce1cfbcc9c87ea4b142c5"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4AG011040.2/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4AG011040.2/local.nwk": {
+      "bytes": 314,
+      "sha256": "ff493cfd00765eea21b94f144b22ae59d031d7c103b60d77ced85d93089c155d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4AG011040.2/members.fa": {
+      "bytes": 3257,
+      "sha256": "beabda5e1c45f0c80ae1223a4486059f6505cdcc68c13dacce5df761e9f26ff9"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4BG001420.3/aligned.afa": {
+      "bytes": 3178,
+      "sha256": "ddfe8daa47e9c70a95e03c6f76a9b0a7f2ce08afb8f1cb67e1ea278b2184d18c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4BG001420.3/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4BG001420.3/local.nwk": {
+      "bytes": 277,
+      "sha256": "0af50c1e4957f713c70837bda9798d40643b3bdd817ed36b9dacbda97997f2db"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Tdic/local_trees/TRIDC4BG001420.3/members.fa": {
+      "bytes": 2394,
+      "sha256": "e25a33cb33afaf47a28e513b66708a6186f79c6585dea8122d63a7b3f3f773f1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/expanded_positive/blast.raw.tsv": {
+      "bytes": 1340111,
+      "sha256": "d0794b29c34c6536dea2c40361d67740e7a12539a5baeb28a34b3630d22dab86"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/expanded_positive/blast.tsv": {
+      "bytes": 1977170,
+      "sha256": "f2e59a24c1dfba24b5f8c19171dc7460aa104e109277179a3b77cde2bdb9e870"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/tree_assessments.tsv": {
+      "bytes": 1071,
+      "sha256": "a3be9bad4d92521095645043345e7b39981772f8161983d2815d2ddfe2a9d9f6"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/supplemental_negative/blast.raw.tsv": {
+      "bytes": 25181,
+      "sha256": "eff82cbf2bf2945c4e6050f2febb628f020a85f4587a39ff3939bb5771fc370a"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/supplemental_negative/blast.tsv": {
+      "bytes": 38697,
+      "sha256": "0e5466e15974f8cf2b53dc3c6c01b6b8eeebd0f03973ad9037ce9796e03c32a7"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/v03_negative/blast.raw.tsv": {
+      "bytes": 2384,
+      "sha256": "3e64fe6cb389f340ec9c6960d8f2cedb4f7ef651a890cf4450bcae6c8632f602"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/v03_negative/blast.tsv": {
+      "bytes": 3750,
+      "sha256": "0c94f3268884fcad8f3dd3f34a8900cef676b22fcf67ae609e2bf014f504ef6a"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0127480.1/aligned.afa": {
+      "bytes": 4139,
+      "sha256": "a59a5f3c642567f8f0fba1a7c4401b8a6f0a8ac41af4e8ec8dae5e62ed320b29"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0127480.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0127480.1/local.nwk": {
+      "bytes": 377,
+      "sha256": "a6f2033ea865afeb40a6eca3d3d23d30f7c8cddb56d1ec29e48432024a7c828b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0127480.1/members.fa": {
+      "bytes": 3040,
+      "sha256": "3269af5f0c7b75d4cf24d459b9e4f1db28d2eee7d2d2117afb5d4ff3db651388"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0199350.1/aligned.afa": {
+      "bytes": 3134,
+      "sha256": "8467fa47c21dce66a6053c9fd164574d4a88dd6b020aeffbd43ac2083c74ec76"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0199350.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0199350.1/local.nwk": {
+      "bytes": 330,
+      "sha256": "98243001d425a854d7ef6cb98194f5b5272f37e3c5519f8002b02c44de2ab6c8"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.2HG0199350.1/members.fa": {
+      "bytes": 2546,
+      "sha256": "49ec4e65d0f278bd9cfac310b4e6fc84ea947ec78810163c3ff207c341424789"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.4HG0391730.1.CDS1/aligned.afa": {
+      "bytes": 8298,
+      "sha256": "ee386daed738bd99bd1ba125909a5c6d06afbefa2a41a4e9f11d58925791fe58"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.4HG0391730.1.CDS1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.4HG0391730.1.CDS1/local.nwk": {
+      "bytes": 413,
+      "sha256": "2cd338d69455e211e4a9e315ba249300b833abd63ca8f77b4d9e4e0d09223c65"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.4HG0391730.1.CDS1/members.fa": {
+      "bytes": 4236,
+      "sha256": "7e5fd76227c93aff56af59528533a0b3a9ada0b853facf8bd72ecd42f6bce164"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0491450.1/aligned.afa": {
+      "bytes": 5090,
+      "sha256": "4c8f932cd3e29cee061bbfdd8f3418f8abd6fb0466b7b105d82bd7b3f0404390"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0491450.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0491450.1/local.nwk": {
+      "bytes": 277,
+      "sha256": "1289504c90fad71205bd5464b059491f7d7cbdc3055e24e5b11a37201c8c3b86"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0491450.1/members.fa": {
+      "bytes": 2952,
+      "sha256": "444f61de87358378f3247367dad1f939b79b48110a87dde203ed3d3bd95f9f55"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0493330.1.CDS1/aligned.afa": {
+      "bytes": 11483,
+      "sha256": "4c11e9e891e1ef2e6f120b8e61ceaab3eee8e8b03eb46596c33f6f1911f66b3f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0493330.1.CDS1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0493330.1.CDS1/local.nwk": {
+      "bytes": 513,
+      "sha256": "fe9d14e7e5ed7c4caf6bf6c1244487037d206d198fde7003d7e496f2f932b29c"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.5HG0493330.1.CDS1/members.fa": {
+      "bytes": 4527,
+      "sha256": "868677ad8f55128eaa5ef9e9e91d0873390930185e56ee90798f7b96d472761f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0587260.1.CDS1/aligned.afa": {
+      "bytes": 2783,
+      "sha256": "f278e0ef4ed897958f831d220ed73eb09cdf54d86e5c482d599d8acb7a8eeaf1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0587260.1.CDS1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0587260.1.CDS1/local.nwk": {
+      "bytes": 283,
+      "sha256": "93a353feb02189b13f5f0bb8aacef16e6c917e4d1a9d8ae6e23ce812d4305ede"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0587260.1.CDS1/members.fa": {
+      "bytes": 2282,
+      "sha256": "693109b5db51e6a6325762d387760fb1246ee20cbdb3f40c6256b02556f7dcc0"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0623150.1.CDS1/aligned.afa": {
+      "bytes": 9119,
+      "sha256": "14054c22e4d4f572db6b710bd497abb5e3fa656220be4205e865597e6a6b6af3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0623150.1.CDS1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0623150.1.CDS1/local.nwk": {
+      "bytes": 419,
+      "sha256": "51646795efa1d6793a61e2412340395a1425f1a68b4399d39bd2dc3807904010"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.6HG0623150.1.CDS1/members.fa": {
+      "bytes": 4122,
+      "sha256": "e464080a304d3e93ea1ec0cae9c85b677fd1ea7a20f978103ae3502980399724"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659530.1/aligned.afa": {
+      "bytes": 3422,
+      "sha256": "444087f58b6e2c106835fe48b79940fc2b90a04317766aba468cc0bc0c2dbf32"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659530.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659530.1/local.nwk": {
+      "bytes": 328,
+      "sha256": "7026cbfe9b3662ffc5bf4bd4c7fed95c792bb37de5694f858186737ce3462ac4"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659530.1/members.fa": {
+      "bytes": 2696,
+      "sha256": "6bd18f597e8bca45cb7fb209afcf5022afdc31490a52e78cef5ecbf7324102bc"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659870.1.CDS1/aligned.afa": {
+      "bytes": 9179,
+      "sha256": "ec9ed56b6b78d0117fd329aca52feef53a80b0de20240be3713947c84c348029"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659870.1.CDS1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659870.1.CDS1/local.nwk": {
+      "bytes": 419,
+      "sha256": "eb03bcdc851a260782628a3ecae711c816465ef13c73be65b9c5dcf8987912f1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0659870.1.CDS1/members.fa": {
+      "bytes": 4127,
+      "sha256": "efd05f5536a0488724fe71af0f2343647299fb6aa5992fe3497993e291ca9a2d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0688270.1/aligned.afa": {
+      "bytes": 5357,
+      "sha256": "e058623af916e77f4f9a0ea9c832c96b0f97d44248deeb9abe9f41eab3b52105"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0688270.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0688270.1/local.nwk": {
+      "bytes": 422,
+      "sha256": "49f415a36164f15e734c559460604ac8a5365fbfed02e504ab9d1fdcb3615a2d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0688270.1/members.fa": {
+      "bytes": 3729,
+      "sha256": "b9f3edaea078d9be38d133933a24f14689477b37ba3d47438ba90453245a3c2b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0713010.1/aligned.afa": {
+      "bytes": 3029,
+      "sha256": "74da454023e0507188de4fe11ee230cec94284df5c3f9efb833a7dec82b1c369"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0713010.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0713010.1/local.nwk": {
+      "bytes": 230,
+      "sha256": "41c938a730475e50759a41991112a7c62ca8f575c8f78c0cd6ff15add87d2c5d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0713010.1/members.fa": {
+      "bytes": 2176,
+      "sha256": "aa530d04ae51bb280e960c43a9b04d8d90e670502a860460a21ffed1358e91b2"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0726610.1/aligned.afa": {
+      "bytes": 7459,
+      "sha256": "4e5cfe8afc93b52c3461e638eb1ecadd3d43717f064a67b38b7263425254e657"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0726610.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0726610.1/local.nwk": {
+      "bytes": 324,
+      "sha256": "6e366c652c8562d1738c8bdac0ff71f862c6af6419e932030fc97805987e2fcb"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Hv/local_trees/HORVU.MOREX.r3.7HG0726610.1/members.fa": {
+      "bytes": 3309,
+      "sha256": "883f27438a46a3d9c1b69e7a3452e23fec56fbc9fd07025f8e6bf31d3b1aec78"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/expanded_positive/blast.raw.tsv": {
+      "bytes": 993758,
+      "sha256": "7a80b5dd6ad5fdbfa8f9d44625faa9a6ca62ff553a54e9712a6ddbba6a2e945d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/expanded_positive/blast.tsv": {
+      "bytes": 1533710,
+      "sha256": "c5969013312dcdacc2f39f7a0f4a45dbcc676c3a6bd5ef22be4fafae1faaa602"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/tree_assessments.tsv": {
+      "bytes": 924,
+      "sha256": "2ce72a2b1cd4d12d9ae0b100627bd3c479121cd8c749e3b93f8a27be207a6cdd"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/supplemental_negative/blast.raw.tsv": {
+      "bytes": 20717,
+      "sha256": "cc1999cbc888734d2ba45c6b0f1d072dcb1b90c3bea4bd9dff0d52772aafd64f"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/supplemental_negative/blast.tsv": {
+      "bytes": 33509,
+      "sha256": "31568861dc36d131aa12ae89ce8d82d91177a1f452158fe824a218f81d95a2d4"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/v03_negative/blast.raw.tsv": {
+      "bytes": 2064,
+      "sha256": "e07022eeb541f875cef30133050d099c2c37e66e1766de8383262b7025cb4a79"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/v03_negative/blast.tsv": {
+      "bytes": 3456,
+      "sha256": "8e8fe3d015f2c87fc07c436c06c7998ac8a97dc473524cd7ead3ac8a911f7b80"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET0Gv20030700.4/aligned.afa": {
+      "bytes": 3977,
+      "sha256": "24dd86652006bb882001f8aef334c9ed96d0c078be6ba9a07c5da688eb70ee28"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET0Gv20030700.4/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET0Gv20030700.4/local.nwk": {
+      "bytes": 377,
+      "sha256": "d1fc1582e490506ade162c5ad9889f1ae5a2813932cf430faf04b005684b20ce"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET0Gv20030700.4/members.fa": {
+      "bytes": 3026,
+      "sha256": "1f4aba2712956a77821fe737ad2b37fbe23e3c99b0f9f495e33eaf2447a69b38"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET1Gv20750700.2/aligned.afa": {
+      "bytes": 12210,
+      "sha256": "078d5a7b5d29245e308f288a4ca2a8d100f962369bf139240d380d6a1b137f21"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET1Gv20750700.2/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET1Gv20750700.2/local.nwk": {
+      "bytes": 467,
+      "sha256": "4d0ad4c0473b73f742a85d9298928676acc893afa34f76f60427abc75fe6db01"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET1Gv20750700.2/members.fa": {
+      "bytes": 4933,
+      "sha256": "066e0621a2475e8ec8d46074373d624e2d0f42f079e06ba22b5b460964b3f938"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET2Gv20175200.1/aligned.afa": {
+      "bytes": 8083,
+      "sha256": "8cc8037001f2496e414a0745fa6298506b5eb5a1d85ff76c5a613d64e338ce1d"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET2Gv20175200.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET2Gv20175200.1/local.nwk": {
+      "bytes": 521,
+      "sha256": "d46ea5d79f15d38e7f92b9fb9b150454ee3a303e7ac9a3ff80cc6b0f63157884"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET2Gv20175200.1/members.fa": {
+      "bytes": 3642,
+      "sha256": "89a7498e02eefeb2214fc19c3c41d0b39b9bcbf9a7fe881dda4d004e6d33f931"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET3Gv20215200.1/aligned.afa": {
+      "bytes": 14667,
+      "sha256": "34d596851c815f8aa55e0997161ff64926ca2100444f87465cc0b649c1ff2ff8"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET3Gv20215200.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET3Gv20215200.1/local.nwk": {
+      "bytes": 576,
+      "sha256": "c2ce8f870bcece97245113e368eb964801d6117053a8fd948ed4bdf2af34d790"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET3Gv20215200.1/members.fa": {
+      "bytes": 4845,
+      "sha256": "7cf078e99ee3162a0ace40414109d2333eaa0cb1cdd9a260ed2bcd215788d666"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20519800.3/aligned.afa": {
+      "bytes": 6046,
+      "sha256": "18e2b1b4fe4d3b8466913ef785970fbd538324206894434c5f5b241149a368b9"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20519800.3/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20519800.3/local.nwk": {
+      "bytes": 284,
+      "sha256": "c88bf264e03cf7366c3493535ac313cf213582f4477f2e4e371cc5a109844c37"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20519800.3/members.fa": {
+      "bytes": 2690,
+      "sha256": "6518a3ef280f1be0cd076d3dc102f348d4abff6815982e8fee6e148a644778e2"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20565200.2/aligned.afa": {
+      "bytes": 8128,
+      "sha256": "d333491b9816220766ebe361ad1c0e8f91650d6b0bc92c250e02c13763505413"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20565200.2/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20565200.2/local.nwk": {
+      "bytes": 412,
+      "sha256": "bf409013cfe19eac879a27bf275902fdad96dcc86c217abfc73205b7a4e57429"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET4Gv20565200.2/members.fa": {
+      "bytes": 4234,
+      "sha256": "275cc1adffafa8f0ad7a5d925ce149f730afd729eb84d0db2a8740db5482dcbc"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20415600.1/aligned.afa": {
+      "bytes": 4027,
+      "sha256": "9ed4b45641a9bcd4f45e0e373199a762d15c6aabe20cf617840df697e3bced05"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20415600.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20415600.1/local.nwk": {
+      "bytes": 323,
+      "sha256": "6b1c19551778a92154fd50d5a0c5803bb4d0fbaab79bca22505c9d58821f8731"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20415600.1/members.fa": {
+      "bytes": 2918,
+      "sha256": "ae06017c91fa47bc9aa95d91e47aa9fe98b4a770f4382d5044a358fbc60c5d69"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20632200.4/aligned.afa": {
+      "bytes": 5475,
+      "sha256": "8106c788a17d4467c82e94b4f346189ae6387fc190e91e3013b996800fb75333"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20632200.4/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20632200.4/local.nwk": {
+      "bytes": 326,
+      "sha256": "3416cd7fe0cf24863d2967e4ad985227435d62122181f772f5d0eb2db0f44587"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20632200.4/members.fa": {
+      "bytes": 3219,
+      "sha256": "38e9e1734ab7fc79611873115297200b0eb0517f22a72c85b9c79b9ae8530e08"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20655300.1/aligned.afa": {
+      "bytes": 9539,
+      "sha256": "2de4ec1625fdf2376cf1fd9a353b0c35a79f6f8bf3057f64d2b293a29657da74"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20655300.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20655300.1/local.nwk": {
+      "bytes": 419,
+      "sha256": "f28ad255865b6142908828b921e8af4dcdd6e1a91291be9e962d749ef0ee963b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET5Gv20655300.1/members.fa": {
+      "bytes": 4201,
+      "sha256": "6dd45cf765d2a3646a631223b973e46648850b02d6108c81d1fb23dd553807b0"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET6Gv20871800.1/aligned.afa": {
+      "bytes": 9109,
+      "sha256": "7f9b5b7007e29a8d86456aeecd5f015f7ecb4bf058565ef85b562bc0da91f610"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET6Gv20871800.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET6Gv20871800.1/local.nwk": {
+      "bytes": 420,
+      "sha256": "ce94727fa71cae6ffc6ef2e1fbc18356363343d22a93094b923f5eb73bbcf153"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET6Gv20871800.1/members.fa": {
+      "bytes": 4122,
+      "sha256": "21462ede184c10be902fe24c71ff803a41a7db7fb3260fcbd1c9709dd31b7a0e"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20384100.2/aligned.afa": {
+      "bytes": 9189,
+      "sha256": "919f4b0519fc4c973a3f1ea0ca5fabead3186ea657f81ec85af2e7a92d604b42"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20384100.2/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20384100.2/local.nwk": {
+      "bytes": 421,
+      "sha256": "606c2475601086eb0f376e9775ef4c25a864a89cee7d4390a528bc9bd8751ee7"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20384100.2/members.fa": {
+      "bytes": 4127,
+      "sha256": "d7becc80735f53d347a33950f40fde50004c544e0b592d788e0c0a834bbd467e"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20860800.1/aligned.afa": {
+      "bytes": 2981,
+      "sha256": "5538e4321b74089ccdc8d5123da2f2e9a89127b151d3fb1fcdedf3da9e415d9b"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20860800.1/aligned.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20860800.1/local.nwk": {
+      "bytes": 228,
+      "sha256": "cc17a7241a3c6e22fc13e616c4e9701c448f0460331e10314d57557881af5ea1"
+    },
+    "projects/SDR/phase03bt/screening/v03/runs/Aet/local_trees/AET7Gv20860800.1/members.fa": {
+      "bytes": 2163,
+      "sha256": "922b6bff7b388ea1a84537d08cda8cef4c39559c0a3d0335276eb47839508f4d"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/blastp_hits.tsv": {
+      "bytes": 2484945,
+      "sha256": "48fcd89dd59958e0625be7e36f5b148dde161fe74ff75d47fa3242b8f5bcc464"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/candidate_proteins.fasta": {
+      "bytes": 168033,
+      "sha256": "ae61d779a3bbb63b47c7e9a052821e849ae044c6ac0e4e32cf378a79e1d08ba9"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/candidate_union.tsv": {
+      "bytes": 82286,
+      "sha256": "24d0ced798d5e6c01f9d2f4e10c8445c5208c93255727d618557758c47d02b51"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/far_hits.tsv": {
+      "bytes": 26901,
+      "sha256": "d773df8f6cd4b3b191d8f17d20c7ae0050deb94ddaebb69fa673b3624de1060b"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/final_classification.tsv": {
+      "bytes": 464609,
+      "sha256": "ede5354edf7eacb69dbc7984eba3a92984c2bb5ff075a8a6ab54c4d58b4014e2"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/hmm_hits.tsv": {
+      "bytes": 1616432,
+      "sha256": "1290855489ce997d9ea098662a722a76a44543914f5f3d84e8c2c89fac9ad9d2"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/isoform_evidence.tsv": {
+      "bytes": 658231,
+      "sha256": "1a7c9e087ec455caec6729bb16dd7c65580d2f37e85c1df9485dece0bf435a31"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/member_evidence.tsv": {
+      "bytes": 658231,
+      "sha256": "1a7c9e087ec455caec6729bb16dd7c65580d2f37e85c1df9485dece0bf435a31"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/pfam_hits.tsv": {
+      "bytes": 218766,
+      "sha256": "a63664d0373465df99b272f12179ee5dcc88ef69c5c86b0ed27898c8883fdb40"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Aet/quality_control.json": {
+      "bytes": 814,
+      "sha256": "0276321ec715de7448ca2a795efcf6765911d995213b914e725fc9de9ebebda7"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/blastp_hits.tsv": {
+      "bytes": 3095423,
+      "sha256": "6e6061bc1fb386c597b2fb73fd5fc890da515044f55128e885c223f5f6db4fbd"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/candidate_proteins.fasta": {
+      "bytes": 204423,
+      "sha256": "9197abe769e30bbd2dc983ceaf1578e40953ed66749ad06066b598ef0c063be1"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/candidate_union.tsv": {
+      "bytes": 111441,
+      "sha256": "5646bdde8dc708f2479d62ff93a8685ed483aaf7a41b84c9d103e171f7a483af"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/far_hits.tsv": {
+      "bytes": 39024,
+      "sha256": "6b56c8fe26885c5afd287da5607ca878eb12589eb7c02254e7a157ec1dea93d3"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/final_classification.tsv": {
+      "bytes": 565376,
+      "sha256": "609d3bb6345485e6297b60d2a59fa58b55ef5413e5c2cc53334d61a0a308794d"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/hmm_hits.tsv": {
+      "bytes": 1982930,
+      "sha256": "c73f784bd3ba912ff62ec840b86a861c442543855ebd783abc688523ef3b3420"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/isoform_evidence.tsv": {
+      "bytes": 779286,
+      "sha256": "8f0c63bc616360ceacbff8b153dff85847b7d23e58d741f03890e2e07f41ce6b"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/member_evidence.tsv": {
+      "bytes": 779286,
+      "sha256": "8f0c63bc616360ceacbff8b153dff85847b7d23e58d741f03890e2e07f41ce6b"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/pfam_hits.tsv": {
+      "bytes": 272998,
+      "sha256": "d78812995257ca49270159ea1a49f2c44e4707badd1da8780636e8677cc135d7"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Hv/quality_control.json": {
+      "bytes": 885,
+      "sha256": "f871fbd67d6b2a93cd768d172485051774df164378ff01f05e19172da174a242"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/blastp_hits.tsv": {
+      "bytes": 4512406,
+      "sha256": "5ec09a20108088794e415204e140e07df0b967c86cf6867d4fea50e3a641d5a6"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/candidate_proteins.fasta": {
+      "bytes": 305855,
+      "sha256": "110bca7cece5e1886aa1a01924a79bd210b0ff9831773c6d543ad051ca1288e2"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/candidate_union.tsv": {
+      "bytes": 158571,
+      "sha256": "e73e2ef534cb9c87a106f555d7e8965f8367e914d1898c7950f276f685502d71"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/far_hits.tsv": {
+      "bytes": 52303,
+      "sha256": "c36570351a72932ca44fca893adee24651578e1dd474d485bbe3f771c110a05a"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/final_classification.tsv": {
+      "bytes": 873425,
+      "sha256": "7bf98fb31fbaaf4099484c82ecb9800e38cc1953a25b7e264c2c9d8000074553"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/hmm_hits.tsv": {
+      "bytes": 3005393,
+      "sha256": "562fd5624772373912cc833be53cc1d33ea2bec203453d351d9371e513f9544d"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/isoform_evidence.tsv": {
+      "bytes": 1239665,
+      "sha256": "f5f1b191099abac306fbdfa7c9521a5bc3bdf20962781c3708488e84ae57eb2b"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/member_evidence.tsv": {
+      "bytes": 1239665,
+      "sha256": "f5f1b191099abac306fbdfa7c9521a5bc3bdf20962781c3708488e84ae57eb2b"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/pfam_hits.tsv": {
+      "bytes": 404042,
+      "sha256": "a2c7031d3c6795c8006d7f3fd4bd849be8eb8b47898025efbb9904f858bc4bf9"
+    },
+    "projects/SDR/phase03bt/screening/v03/results/Tdic/quality_control.json": {
+      "bytes": 806,
+      "sha256": "bf9674a44954f918efe53a02250876477737244d6e3539069cdb06210b7462c0"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/blastp_hits.tsv": {
+      "bytes": 4203625,
+      "sha256": "986474eca7e7b7efec7d5fa1c16340ee7b1bba6f1358e428ed204ea2b51753f8"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/candidate_proteins.fasta": {
+      "bytes": 303933,
+      "sha256": "4cf4c48d235782d1b97c7fbeb8292522e9b1ab45826fbd093384873778875460"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/candidate_union.tsv": {
+      "bytes": 157710,
+      "sha256": "1be35808d962bbb2617d86786837649ceb5b0d35d03466009cf5eebdcee4dcfb"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/far_hits.tsv": {
+      "bytes": 50887,
+      "sha256": "e37011b93f24e3d6a3377fec306836139c94daa39910a67bba7ea57e658c91ba"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/final_classification.tsv": {
+      "bytes": 857447,
+      "sha256": "52cd1a1b4689b92ca5f2012bba529eff8bee71c711cd406324b7b28535fd081c"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/hmm_hits.tsv": {
+      "bytes": 2899748,
+      "sha256": "d6b456f0f56530881c164e25ee0ae64c16856b2220578a724da1d2695fbeb89a"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/isoform_evidence.tsv": {
+      "bytes": 1220580,
+      "sha256": "c7be6a1bb95fbb0260871c7d88d09ca776fbdf432f42d66dfeab189fdf0993e8"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/member_evidence.tsv": {
+      "bytes": 1220580,
+      "sha256": "c7be6a1bb95fbb0260871c7d88d09ca776fbdf432f42d66dfeab189fdf0993e8"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/pfam_hits.tsv": {
+      "bytes": 390496,
+      "sha256": "482a9b267485778fbdce540b68b44ab775c286c5b4c6ab4311b10ef0b7418727"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection/quality_control.json": {
+      "bytes": 805,
+      "sha256": "47c189c84edf4733d502126d40c250ac861daaaa801025ed8d4d2a8625d80fe7"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/blastp_hits.tsv": {
+      "bytes": 14218102,
+      "sha256": "8aed1abe3323c127e2cdcd09d9a08b3e927e97528da52007c6d0ad1ca41c3e31"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/candidate_proteins.fasta": {
+      "bytes": 1254642,
+      "sha256": "0354fa71cb9eae88db2e8b4dde529a74c57819e839b44f79dfd921504c7a08d5"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/candidate_union.tsv": {
+      "bytes": 296793,
+      "sha256": "1bd72bb86fa2b130b7ea8b089646dd7bf4ed67fcf0c73f40be764ca8f83ec2ab"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/far_hits.tsv": {
+      "bytes": 188944,
+      "sha256": "13affcecb63791b466604399f4894328fb3f62a55d6ae756bf4489bed34a9aee"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/final_classification.tsv": {
+      "bytes": 1158660,
+      "sha256": "5b8cd43778b74eaaf24b417641b9f1a97da5bb27d74530901b102e6ed1cec3f6"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/hmm_hits.tsv": {
+      "bytes": 10101696,
+      "sha256": "65fd08bce795bb34440c4666802f8a283359985c5b5ae12e321539c314830fd6"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/isoform_evidence.tsv": {
+      "bytes": 5880538,
+      "sha256": "8c681de7264790e8b618fd158f6af1d23e887e22ab7ebe5f4a558a340d741745"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/member_evidence.tsv": {
+      "bytes": 4856226,
+      "sha256": "338cb4ba59572241e57fb4c08cc75362a9cfcf2db5e1a4bae61c98707a5f8f5e"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/pfam_hits.tsv": {
+      "bytes": 1482306,
+      "sha256": "c1afe3ee0873655eaf51bedbf645fb4a0422e31c8a4b47b9490f6293eaa66823"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_a_replay/quality_control.json": {
+      "bytes": 1100,
+      "sha256": "9259c605939f0b2b6a90eee0e9081f26ceba544a0f0309b578d0f27a9c8c2a03"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/blastp_hits.tsv": {
+      "bytes": 4512406,
+      "sha256": "5ec09a20108088794e415204e140e07df0b967c86cf6867d4fea50e3a641d5a6"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/candidate_proteins.fasta": {
+      "bytes": 305855,
+      "sha256": "110bca7cece5e1886aa1a01924a79bd210b0ff9831773c6d543ad051ca1288e2"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/candidate_union.tsv": {
+      "bytes": 158571,
+      "sha256": "e73e2ef534cb9c87a106f555d7e8965f8367e914d1898c7950f276f685502d71"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/far_hits.tsv": {
+      "bytes": 52303,
+      "sha256": "c36570351a72932ca44fca893adee24651578e1dd474d485bbe3f771c110a05a"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/final_classification.tsv": {
+      "bytes": 873425,
+      "sha256": "7bf98fb31fbaaf4099484c82ecb9800e38cc1953a25b7e264c2c9d8000074553"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/hmm_hits.tsv": {
+      "bytes": 3005393,
+      "sha256": "562fd5624772373912cc833be53cc1d33ea2bec203453d351d9371e513f9544d"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/isoform_evidence.tsv": {
+      "bytes": 1239665,
+      "sha256": "f5f1b191099abac306fbdfa7c9521a5bc3bdf20962781c3708488e84ae57eb2b"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/member_evidence.tsv": {
+      "bytes": 1239665,
+      "sha256": "f5f1b191099abac306fbdfa7c9521a5bc3bdf20962781c3708488e84ae57eb2b"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/pfam_hits.tsv": {
+      "bytes": 404042,
+      "sha256": "a2c7031d3c6795c8006d7f3fd4bd849be8eb8b47898025efbb9904f858bc4bf9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b/quality_control.json": {
+      "bytes": 806,
+      "sha256": "bf9674a44954f918efe53a02250876477737244d6e3539069cdb06210b7462c0"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/blast_commands.json": {
+      "bytes": 1768,
+      "sha256": "f5c0fa2ff3bcccbe13238e9abc4b655849404ffd878c7111c7439159d55e5eac"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/family.reported.raw.tsv": {
+      "bytes": 918686,
+      "sha256": "5db05287eefa6fb7528ccdb6786393a24d18a43a42795befee60abfdf9dd07d1"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/family.tsv": {
+      "bytes": 949913,
+      "sha256": "73f17a849eba1b12fc49135c4c14e7b1f432cd778bef3feb5d2a563e96b740e8"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/far.gathering.raw.tsv": {
+      "bytes": 25773,
+      "sha256": "6490cdc68b1dc67565689e3f2b558e792cf1a1654fb36d6d69db68f87d9e27b9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/far.reported.raw.tsv": {
+      "bytes": 49343,
+      "sha256": "5c634fdd8d4b8c43deff25d6536899fc431173d366ae6754ca6bfa8910315b7f"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/far.tsv": {
+      "bytes": 50764,
+      "sha256": "84e123af3c885fd2a32cfe357db4130f524ba91ad060d8afb3ec232c0adcfcef"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/multi.gathering.raw.tsv": {
+      "bytes": 210450,
+      "sha256": "4562b070795d57c977dea4c22e5ea45ff9bbfb80311e4ec3d7984d5b731ea1f5"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/multi.reported.raw.tsv": {
+      "bytes": 350985,
+      "sha256": "32665e51cdcf0bb451dd4f57a758027f926e4ad715cfe82ace4ea8aa272a7328"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/multi.tsv": {
+      "bytes": 361166,
+      "sha256": "c22c47f03aa1a638ade1a8f0bf0b05fefd82da3e818f45b0a465beae3ee85e66"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/old_hmm.reported.raw.tsv": {
+      "bytes": 1160937,
+      "sha256": "519319f200e445bdc632ed58c53a852a35ebf539f4821994a1a788056839b4ef"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/old_hmm.tsv": {
+      "bytes": 1196202,
+      "sha256": "bdc82dc7436c44cb2a65d16bc30cd11cf8970fb7174d79fb6c91c2a8513e0cc9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/pfam_sensitivity_ga.tsv": {
+      "bytes": 171363,
+      "sha256": "6635adbdc6a45286bec482652f0a0cdaa5510e742dc15a27b5673d53f2566438"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/search.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/search_status.json": {
+      "bytes": 622,
+      "sha256": "6ed035051d47439345c44e78a11ba6eb230d9c91027cbd75938279c12372aa76"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/blast.raw.tsv": {
+      "bytes": 1795272,
+      "sha256": "47b30d56b64ce209b6fc041a3b02b579ad0086d94e986a1421ca1cfd362c128d"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/blast.tsv": {
+      "bytes": 2769946,
+      "sha256": "fbd75b124dea78ca031c25d18bdbaedecbc422ac99e12cb09a5210ed7dc9606c"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/blast_queries.fasta": {
+      "bytes": 92281,
+      "sha256": "996698e42dbeab04261a3cd5fdd088f6773ba5583f3da436b75b589451b6e892"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/makeblastdb.log": {
+      "bytes": 582,
+      "sha256": "eb5aea42beee3e728a7dea5282caac1417d483ef560caae9a39c43185ddb4087"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "d4abdbe8383c0e2ef7a42ad441fff9ffc59f371e6eb85bd65d6b70f70c94a3e1"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.phr": {
+      "bytes": 5037322,
+      "sha256": "64fc13ca79f4138ebe8c7f0c2976d0a4658d6c2b2c54a4763bf15d129b4f97c3"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.pin": {
+      "bytes": 500652,
+      "sha256": "6b9db1a557f4ba2c4c5a4686f0e1ebf8334b81c3bd37fdbf30cfebc2d9600730"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "8d98ed4990e959fc1997609f57e9aec9d66ba014900fa64663d3b7b86dbe85cf"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.pot": {
+      "bytes": 750836,
+      "sha256": "79e85c729292d64ef26bf398c859022512e3eaa93dcff69ab4e2f68d1d87753b"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.psq": {
+      "bytes": 22159512,
+      "sha256": "b45ba19b3987a407c433e23c475e2133aa635345036507054f33ccfb12f5a9c0"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/protein_db.pto": {
+      "bytes": 250280,
+      "sha256": "d3349b847eae2701431bf93f2b42512e29c04c580b651b1940a4bdb317a033bc"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/expanded_positive/proteome.fasta": {
+      "bytes": 23571856,
+      "sha256": "d456d5813410cda98fe3d2a62df30b8d0e8cebdbb257119649b7374d42a8dfd9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/blast.raw.tsv": {
+      "bytes": 44720,
+      "sha256": "62ca31b3dd329b6e59c6f5413ccb3bb5e254ef425d1b14a398353b3ac4e66ba1"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/blast.tsv": {
+      "bytes": 72240,
+      "sha256": "818b4b4db39707e30cd3da3825be060daa561bb2f89e3cd190465c30be70bfe6"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/blast_queries.fasta": {
+      "bytes": 7866,
+      "sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/makeblastdb.log": {
+      "bytes": 399,
+      "sha256": "a276d69605b4f59dd088c993d16ca6545445777cc1cd0d3a986917a6a4902c6c"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "d4abdbe8383c0e2ef7a42ad441fff9ffc59f371e6eb85bd65d6b70f70c94a3e1"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.phr": {
+      "bytes": 5037322,
+      "sha256": "64fc13ca79f4138ebe8c7f0c2976d0a4658d6c2b2c54a4763bf15d129b4f97c3"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.pin": {
+      "bytes": 500652,
+      "sha256": "1b97d206fc918544d1e6b23ea6e15264445911de2bfdced75f7185c519f5a6bc"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "5bf7ffdaaae8e9dbd9203b9859734cb431f3a8f78c0535437b4a998dccd10f99"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.pot": {
+      "bytes": 750836,
+      "sha256": "79e85c729292d64ef26bf398c859022512e3eaa93dcff69ab4e2f68d1d87753b"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.psq": {
+      "bytes": 22159512,
+      "sha256": "b45ba19b3987a407c433e23c475e2133aa635345036507054f33ccfb12f5a9c0"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/protein_db.pto": {
+      "bytes": 250280,
+      "sha256": "d3349b847eae2701431bf93f2b42512e29c04c580b651b1940a4bdb317a033bc"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/supplemental_negative/proteome.fasta": {
+      "bytes": 23571856,
+      "sha256": "d456d5813410cda98fe3d2a62df30b8d0e8cebdbb257119649b7374d42a8dfd9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/blast.raw.tsv": {
+      "bytes": 4607,
+      "sha256": "c59123e93cedcbd3fdcbf58fe0fbd95976f5319df71d8623ac4ccb2a2407f9aa"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/blast.tsv": {
+      "bytes": 7472,
+      "sha256": "3a359074a9f7396ff5a0e9e26c389a320caadaf46a61cb4af2fea29a59b3fac9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/blast_queries.fasta": {
+      "bytes": 328,
+      "sha256": "4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/makeblastdb.log": {
+      "bytes": 390,
+      "sha256": "a0ab3ee1758863b55dd48da2ef118aa039611aeb23c162e78e666fd369740c9a"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "d4abdbe8383c0e2ef7a42ad441fff9ffc59f371e6eb85bd65d6b70f70c94a3e1"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.phr": {
+      "bytes": 5037322,
+      "sha256": "64fc13ca79f4138ebe8c7f0c2976d0a4658d6c2b2c54a4763bf15d129b4f97c3"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.pin": {
+      "bytes": 500652,
+      "sha256": "1b97d206fc918544d1e6b23ea6e15264445911de2bfdced75f7185c519f5a6bc"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "5bf7ffdaaae8e9dbd9203b9859734cb431f3a8f78c0535437b4a998dccd10f99"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.pot": {
+      "bytes": 750836,
+      "sha256": "79e85c729292d64ef26bf398c859022512e3eaa93dcff69ab4e2f68d1d87753b"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.psq": {
+      "bytes": 22159512,
+      "sha256": "b45ba19b3987a407c433e23c475e2133aa635345036507054f33ccfb12f5a9c0"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/protein_db.pto": {
+      "bytes": 250280,
+      "sha256": "d3349b847eae2701431bf93f2b42512e29c04c580b651b1940a4bdb317a033bc"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/strategy_b_search/v03_negative/proteome.fasta": {
+      "bytes": 23571856,
+      "sha256": "d456d5813410cda98fe3d2a62df30b8d0e8cebdbb257119649b7374d42a8dfd9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/family.tsv": {
+      "bytes": 911312,
+      "sha256": "61a8321d3adf2524f204b1eff2a4224b42ba6ddd37988dfba1183b99aaef327b"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/far.tsv": {
+      "bytes": 49130,
+      "sha256": "866a34eaee1ef0e284c52e83ccba179f154dfd0912053986c97191fa825ac76e"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/multi.tsv": {
+      "bytes": 347140,
+      "sha256": "1f7829839f617aef92d7babfc3022c6971731da1874f7d3e7e5f6823d972f9df"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/old_hmm.tsv": {
+      "bytes": 1147335,
+      "sha256": "46f97b5f8a9bdc94eb2db0dbcbf233e7583c4b6a457e4d0d732b70450de8b7d6"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/pfam_sensitivity_ga.tsv": {
+      "bytes": 170489,
+      "sha256": "a0c3eb926b4a407d96edbb6dddbefaf752a1c0348746afc2cf5e04e525a38a47"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/search_status.json": {
+      "bytes": 183,
+      "sha256": "930bc65940c9c136491ca15afabbce8b9fcd2d19db585b2a3be2a5b7e9d934f9"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/expanded_positive/blast.tsv": {
+      "bytes": 2556504,
+      "sha256": "ab7fb0e37c2917e329a029bc9ca4372199232b78ab5370974681e9850132bf82"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/supplemental_negative/blast.tsv": {
+      "bytes": 69192,
+      "sha256": "bb106552953a4e17810fd45c659a9d135c2ac1fc9c4697a99f6dda9caa7d8189"
+    },
+    "projects/SDR/phase03bt/screening/triticum_dicoccoides/historical_projection_search/Tdic/v03_negative/blast.tsv": {
+      "bytes": 7062,
+      "sha256": "cba0fd89e517a5a8919fe26fde4455a149f2286d29215f641164ac0752cf21d4"
+    },
+    "projects/SDR/phase03bt/screening/phase02c/benchmark/hard_negative_panel.tsv": {
+      "bytes": 14375,
+      "sha256": "7c02ac79e004a3f0ddf8a3b0b04a2f944efccd8086675fc3c02987416dec46a8"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/blastp_hits.tsv": {
+      "bytes": 3085309,
+      "sha256": "ded2adf292db8538d7551270a9ae9380ca1c058fe8f7d4f5b0b8db2c70a756ed"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/candidate_proteins.fasta": {
+      "bytes": 204423,
+      "sha256": "9197abe769e30bbd2dc983ceaf1578e40953ed66749ad06066b598ef0c063be1"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/candidate_union.tsv": {
+      "bytes": 111441,
+      "sha256": "5646bdde8dc708f2479d62ff93a8685ed483aaf7a41b84c9d103e171f7a483af"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/far_hits.tsv": {
+      "bytes": 39037,
+      "sha256": "a40a40cadd3b6f9b74b808837cc067096a342b5dc285bfae137ce6ec0a07f2a7"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/final_classification.tsv": {
+      "bytes": 564669,
+      "sha256": "1fc64b410e993f4f9d9b32628e0cc99fedee424a58b82ccde56f568bf5cbc534"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/hmm_hits.tsv": {
+      "bytes": 1976961,
+      "sha256": "a1fcc11af39bd6d701296230644bfabd532ee2e4e911fed0d3c0bd2e822f3e18"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/isoform_evidence.tsv": {
+      "bytes": 778579,
+      "sha256": "a6bbd7ddf1d4ab05856025acdbdc68ae85eb2bfa8a1809b9dd4174ade4be35b6"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/member_evidence.tsv": {
+      "bytes": 778579,
+      "sha256": "a6bbd7ddf1d4ab05856025acdbdc68ae85eb2bfa8a1809b9dd4174ade4be35b6"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/pfam_hits.tsv": {
+      "bytes": 272323,
+      "sha256": "833e4012ce840d63792c8fdc663d6d472a1a3d7c798134fce90d829aa0afbc19"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection/quality_control.json": {
+      "bytes": 885,
+      "sha256": "f871fbd67d6b2a93cd768d172485051774df164378ff01f05e19172da174a242"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/blastp_hits.tsv": {
+      "bytes": 3249475,
+      "sha256": "8d5de54231e88fa1485a303803ca105a2f99e6fbb946e95ffcb4fae054ffd1f2"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/candidate_proteins.fasta": {
+      "bytes": 221203,
+      "sha256": "6d31fedf075c34373c40d8abc1652f0563aeafa9014335fce6a8c34ff4bc8502"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/candidate_union.tsv": {
+      "bytes": 113939,
+      "sha256": "24596e674ed7d5f28aaa7603456c8c858f89ee0af54a260c516962a6d6bbbfb1"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/far_hits.tsv": {
+      "bytes": 42256,
+      "sha256": "bf303911ff835a5d37a38709632d4269b281659d734d0740263272285212aff7"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/final_classification.tsv": {
+      "bytes": 568357,
+      "sha256": "dbcdb23f82c30fec66c2f34ca2c43d954eab6fa9ea6f39e6c9835ba0b5ed7b6d"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/hmm_hits.tsv": {
+      "bytes": 2147176,
+      "sha256": "3412e212a14127286e95f2798a5ac3385848adcc336f3056e08ae2611852cdb3"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/isoform_evidence.tsv": {
+      "bytes": 847299,
+      "sha256": "402e85aa8445350456c9bcba66d8304347de2634c94556005ba5624915961482"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/member_evidence.tsv": {
+      "bytes": 845431,
+      "sha256": "c29f4562072493b7ca1f8ac6f181826334166bcc761aff39161e22b60b2582d1"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/pfam_hits.tsv": {
+      "bytes": 295097,
+      "sha256": "bf57229355c2c3fcdbb6fafa504116978d411f954acc27c146f018e04758d3e5"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_a_replay/quality_control.json": {
+      "bytes": 1176,
+      "sha256": "98a50f1fc4571880514cb52fb29eee3fbe94fe596327f84d25db67184de6a139"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/blastp_hits.tsv": {
+      "bytes": 3095423,
+      "sha256": "6e6061bc1fb386c597b2fb73fd5fc890da515044f55128e885c223f5f6db4fbd"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/candidate_proteins.fasta": {
+      "bytes": 204423,
+      "sha256": "9197abe769e30bbd2dc983ceaf1578e40953ed66749ad06066b598ef0c063be1"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/candidate_union.tsv": {
+      "bytes": 111441,
+      "sha256": "5646bdde8dc708f2479d62ff93a8685ed483aaf7a41b84c9d103e171f7a483af"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/far_hits.tsv": {
+      "bytes": 39024,
+      "sha256": "6b56c8fe26885c5afd287da5607ca878eb12589eb7c02254e7a157ec1dea93d3"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/final_classification.tsv": {
+      "bytes": 565376,
+      "sha256": "609d3bb6345485e6297b60d2a59fa58b55ef5413e5c2cc53334d61a0a308794d"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/hmm_hits.tsv": {
+      "bytes": 1982930,
+      "sha256": "c73f784bd3ba912ff62ec840b86a861c442543855ebd783abc688523ef3b3420"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/isoform_evidence.tsv": {
+      "bytes": 779286,
+      "sha256": "8f0c63bc616360ceacbff8b153dff85847b7d23e58d741f03890e2e07f41ce6b"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/member_evidence.tsv": {
+      "bytes": 779286,
+      "sha256": "8f0c63bc616360ceacbff8b153dff85847b7d23e58d741f03890e2e07f41ce6b"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/pfam_hits.tsv": {
+      "bytes": 272998,
+      "sha256": "d78812995257ca49270159ea1a49f2c44e4707badd1da8780636e8677cc135d7"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b/quality_control.json": {
+      "bytes": 885,
+      "sha256": "f871fbd67d6b2a93cd768d172485051774df164378ff01f05e19172da174a242"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/blast_commands.json": {
+      "bytes": 1768,
+      "sha256": "6363567ae9cdf3f6c051308c88cd8e9f6e7f35d05fde836033a7bf58238beaad"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/family.reported.raw.tsv": {
+      "bytes": 617092,
+      "sha256": "d779e3cfa1c1ac4ea00ef839d98caf1d01285a99d58276dac9cdb99df440d35b"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/family.tsv": {
+      "bytes": 636763,
+      "sha256": "b84004fbc977c35f7e54f815f5f990ecb94c505a836d896554a433226fc39b49"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/far.gathering.raw.tsv": {
+      "bytes": 21213,
+      "sha256": "960807e8f4e1896ec96c33b6d1528c4a04e92e3bde2605e53cdc5861fba8158b"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/far.reported.raw.tsv": {
+      "bytes": 36939,
+      "sha256": "b0ac3b9b738600b5f39ec365ccb9677e84fb3caf483b866753c8eb0d1c240735"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/far.tsv": {
+      "bytes": 37939,
+      "sha256": "ed43222bf8aba59a048fcd1a4dc72072f9ec6c1882b268861a84a3733e46c676"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/multi.gathering.raw.tsv": {
+      "bytes": 137132,
+      "sha256": "1db54a57d7caf77bb18fc510bd438d781ea4f8faa36575e64b6bc6e90bc51751"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/multi.reported.raw.tsv": {
+      "bytes": 238923,
+      "sha256": "a8c15a531794fbc162f51dda75ca032afcf0c1184a61f879d5aecd2fef6124a3"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/multi.tsv": {
+      "bytes": 245484,
+      "sha256": "8c98088d7c19e8d19554b0583ee8b8e987c1c30d1faeacc977c11b93f2f73c94"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/old_hmm.reported.raw.tsv": {
+      "bytes": 780418,
+      "sha256": "f69dd16a8343c055ea3a5dd1b25630037a78f684adcc72c906508d60d72c2975"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/old_hmm.tsv": {
+      "bytes": 802733,
+      "sha256": "f81e23c4b61a815332ced6f223574d6ca0d2beef9eb311dfcdeaab388d2d4399"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/pfam_sensitivity_ga.tsv": {
+      "bytes": 117672,
+      "sha256": "77274140bc2c68993375ff8858bda6a964610a8deafd674f4e25daf9a0a5f4bc"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/search.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/search_status.json": {
+      "bytes": 613,
+      "sha256": "2846798018750a648a1d11c7725a935111b88cb32df9db53815a8290df543f3e"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/blast.raw.tsv": {
+      "bytes": 1340111,
+      "sha256": "d0794b29c34c6536dea2c40361d67740e7a12539a5baeb28a34b3630d22dab86"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/blast.tsv": {
+      "bytes": 1977170,
+      "sha256": "f2e59a24c1dfba24b5f8c19171dc7460aa104e109277179a3b77cde2bdb9e870"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/blast_queries.fasta": {
+      "bytes": 92281,
+      "sha256": "996698e42dbeab04261a3cd5fdd088f6773ba5583f3da436b75b589451b6e892"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/makeblastdb.log": {
+      "bytes": 390,
+      "sha256": "50265fbfd01c0524bcc899800f2a804a6e246108f2eafe60cdddef1e0b7bfbfd"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "e13b27b57e54ae245070b015791ffa30ea29d5de3044d30961010d19d2078061"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.phr": {
+      "bytes": 3323674,
+      "sha256": "6b5d9081da73a90c88d06d1ec849c6537838bb107d3fbb1ed023df5760369ec8"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.pin": {
+      "bytes": 286700,
+      "sha256": "50713ad3befdd92bf0eb29001f440f1a55b0df9f624e559ee454063ab4b051fd"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "4c2b6f3a43c25a75c3d121862d249f5f17bca3806b142b32e8df39630a47a101"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.pot": {
+      "bytes": 429908,
+      "sha256": "bd518b5601637468411315d7f9e8f685f37706789a2c57c578c78f8fcb9b2cb2"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.psq": {
+      "bytes": 14079756,
+      "sha256": "f745cb82716cd5afa8d6b087f82aaff396fcd56ae15b5bc925adfdcbca032a08"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/protein_db.pto": {
+      "bytes": 143304,
+      "sha256": "476e32036460b014fa727474be9cde8d8600707ba72515f1777e923e80f5ef3a"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/expanded_positive/proteome.fasta": {
+      "bytes": 15361644,
+      "sha256": "7e121dc81325dc41684f761754b63f333e0e65b240bc7c3791a8dfff84e17d59"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/blast.raw.tsv": {
+      "bytes": 25181,
+      "sha256": "eff82cbf2bf2945c4e6050f2febb628f020a85f4587a39ff3939bb5771fc370a"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/blast.tsv": {
+      "bytes": 38697,
+      "sha256": "0e5466e15974f8cf2b53dc3c6c01b6b8eeebd0f03973ad9037ce9796e03c32a7"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/blast_queries.fasta": {
+      "bytes": 7866,
+      "sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/makeblastdb.log": {
+      "bytes": 394,
+      "sha256": "57e7f97939a07ba2aa27ec38f9140b08aa483acf59a5fac5268b994cb1448982"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "e13b27b57e54ae245070b015791ffa30ea29d5de3044d30961010d19d2078061"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.phr": {
+      "bytes": 3323674,
+      "sha256": "6b5d9081da73a90c88d06d1ec849c6537838bb107d3fbb1ed023df5760369ec8"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.pin": {
+      "bytes": 286700,
+      "sha256": "50713ad3befdd92bf0eb29001f440f1a55b0df9f624e559ee454063ab4b051fd"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "4c2b6f3a43c25a75c3d121862d249f5f17bca3806b142b32e8df39630a47a101"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.pot": {
+      "bytes": 429908,
+      "sha256": "bd518b5601637468411315d7f9e8f685f37706789a2c57c578c78f8fcb9b2cb2"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.psq": {
+      "bytes": 14079756,
+      "sha256": "f745cb82716cd5afa8d6b087f82aaff396fcd56ae15b5bc925adfdcbca032a08"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/protein_db.pto": {
+      "bytes": 143304,
+      "sha256": "476e32036460b014fa727474be9cde8d8600707ba72515f1777e923e80f5ef3a"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/supplemental_negative/proteome.fasta": {
+      "bytes": 15361644,
+      "sha256": "7e121dc81325dc41684f761754b63f333e0e65b240bc7c3791a8dfff84e17d59"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/blast.raw.tsv": {
+      "bytes": 2384,
+      "sha256": "3e64fe6cb389f340ec9c6960d8f2cedb4f7ef651a890cf4450bcae6c8632f602"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/blast.tsv": {
+      "bytes": 3750,
+      "sha256": "0c94f3268884fcad8f3dd3f34a8900cef676b22fcf67ae609e2bf014f504ef6a"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/blast_queries.fasta": {
+      "bytes": 328,
+      "sha256": "4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/makeblastdb.log": {
+      "bytes": 385,
+      "sha256": "1b4763d68a344b09a08a2a62480f5a93f5ca6b3759d4994bd22288701634df0e"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "e13b27b57e54ae245070b015791ffa30ea29d5de3044d30961010d19d2078061"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.phr": {
+      "bytes": 3323674,
+      "sha256": "6b5d9081da73a90c88d06d1ec849c6537838bb107d3fbb1ed023df5760369ec8"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.pin": {
+      "bytes": 286700,
+      "sha256": "50713ad3befdd92bf0eb29001f440f1a55b0df9f624e559ee454063ab4b051fd"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "4c2b6f3a43c25a75c3d121862d249f5f17bca3806b142b32e8df39630a47a101"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.pot": {
+      "bytes": 429908,
+      "sha256": "bd518b5601637468411315d7f9e8f685f37706789a2c57c578c78f8fcb9b2cb2"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.psq": {
+      "bytes": 14079756,
+      "sha256": "f745cb82716cd5afa8d6b087f82aaff396fcd56ae15b5bc925adfdcbca032a08"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/protein_db.pto": {
+      "bytes": 143304,
+      "sha256": "476e32036460b014fa727474be9cde8d8600707ba72515f1777e923e80f5ef3a"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/strategy_b_search/v03_negative/proteome.fasta": {
+      "bytes": 15361644,
+      "sha256": "7e121dc81325dc41684f761754b63f333e0e65b240bc7c3791a8dfff84e17d59"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/family.tsv": {
+      "bytes": 630912,
+      "sha256": "ee742f27d3c096fe167ea04fed672b6c5b486e72a2a535309da08d6a99c55639"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/far.tsv": {
+      "bytes": 37768,
+      "sha256": "71e20f7a1548c224198d39f78a4bbf261f6818f221006416019d1f302868985f"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/multi.tsv": {
+      "bytes": 243670,
+      "sha256": "c3dfc0eef6ca02a9b73494f28c102ea586cb03eb3dfa09b7322f2d3ff0f3697f"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/old_hmm.tsv": {
+      "bytes": 797285,
+      "sha256": "03c3c6373cad0349b155328567fc8ad940c7c81bc7d2bd28c3fecd0d8f2afd8f"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/pfam_sensitivity_ga.tsv": {
+      "bytes": 117064,
+      "sha256": "4e6d59a49f7f3ea23df95a16992d1be7e63fd73ad3ccd6790360b484f65782a7"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/search_status.json": {
+      "bytes": 183,
+      "sha256": "930b4134a6c7fc16a09c139c4bb3fc014243e790a1c6641d4608246813e102ff"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/expanded_positive/blast.tsv": {
+      "bytes": 1955963,
+      "sha256": "58bdefc55b678b696bc02acbcba435be0d594d075d5a90a6fa94dd8edd7c4581"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/supplemental_negative/blast.tsv": {
+      "bytes": 38374,
+      "sha256": "4fa9557fb152a7d1c515227a0d30b9fcb4d6b3a5559553f37448cf06e396bb7e"
+    },
+    "projects/SDR/phase03bt/screening/hordeum_vulgare/historical_projection_search/Hv/v03_negative/blast.tsv": {
+      "bytes": 3720,
+      "sha256": "9796641604f3225d6cdf6d64723cd67b996376082096b9c3de5c25a9cb45cba8"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/blastp_hits.tsv": {
+      "bytes": 2274047,
+      "sha256": "610d8ea057201edfeb02e0dd3ad0ef07f9478337812c6fb6fab6079bf25d1e3e"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/candidate_proteins.fasta": {
+      "bytes": 162738,
+      "sha256": "8bfd6dae67c80684e9d7efbb9891e1856e58ab322a4eb8fe7c78910a3a37054a"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/candidate_union.tsv": {
+      "bytes": 80076,
+      "sha256": "66ecf6d1601254818ca2d4403fbd5f5756d0d9c6c5d0ccb89405406f10641d0f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/far_hits.tsv": {
+      "bytes": 26200,
+      "sha256": "d432acf365d5626d8ddfead2d10d536cafcc321048861c84d696616a2c182bd1"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/final_classification.tsv": {
+      "bytes": 445916,
+      "sha256": "1d976579e07634c7c9d59c250f6589e31cee8fe85b9913edb99f8904d90be4b2"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/hmm_hits.tsv": {
+      "bytes": 1537996,
+      "sha256": "02ba6974e0bdcd5ead12bc902ede0cb63a5c7d1ea9b8c74790d5505ae1aeba11"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/isoform_evidence.tsv": {
+      "bytes": 632533,
+      "sha256": "8ae2a2d0f7e14f15e6247dd023c47610edafedeb58880784fcbdd58b16297dbc"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/member_evidence.tsv": {
+      "bytes": 632533,
+      "sha256": "8ae2a2d0f7e14f15e6247dd023c47610edafedeb58880784fcbdd58b16297dbc"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/pfam_hits.tsv": {
+      "bytes": 203635,
+      "sha256": "394fe8e44057878111877aa401898587a83dcfb49cf832189016592734419d19"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection/quality_control.json": {
+      "bytes": 813,
+      "sha256": "ec5a0f62a33add8acc3d8bc00599f4e4fd484d585c0673036c5072801fb575a2"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/blastp_hits.tsv": {
+      "bytes": 12993266,
+      "sha256": "d2059df365fe50be816ddd8899c5760f06ef6437ca3cc5afa2ea3d4186d426d7"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/candidate_proteins.fasta": {
+      "bytes": 994923,
+      "sha256": "fbe4394a120b743d3a9673837cbc20d0be8a48a0db7b94c221784ccfbe9615d1"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/candidate_union.tsv": {
+      "bytes": 216432,
+      "sha256": "ca7858f452b81ac0612fde520b59c3dec44739cebdae7f52c7a668344ba194bd"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/far_hits.tsv": {
+      "bytes": 170847,
+      "sha256": "85ed0e5ee52da8d2f9ba5d90859a567c51702dd922c5131e76bad4e684258481"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/final_classification.tsv": {
+      "bytes": 710570,
+      "sha256": "cbffdcb4b3bae38b374d8b1f9dc32d5f26d403eedc30772617eed8c45e97508d"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/hmm_hits.tsv": {
+      "bytes": 8776964,
+      "sha256": "23e8179803c1682814aea0aa4b2c6cd7b31b89fd04d80116d7c30643043c8286"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/isoform_evidence.tsv": {
+      "bytes": 5485206,
+      "sha256": "a15fd52c81cbd183287ebea66ad9c1f101d601d86eae8953c278878c0bb19ff5"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/member_evidence.tsv": {
+      "bytes": 4141600,
+      "sha256": "c6d9d92da1d6043dbef2f3f500bfe919040e977d79a47e4ece6fd89af568f9ea"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/pfam_hits.tsv": {
+      "bytes": 1338045,
+      "sha256": "31b6a9a50dd40d7ea5d40dd063f7e612376bafd5809d25a129b89ffc5c10c174"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_a_replay/quality_control.json": {
+      "bytes": 1206,
+      "sha256": "30fe49147788e1d7b4f37c6ce4f6b1f811247a40bc09a0d45b1d7d57cba60c46"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/blastp_hits.tsv": {
+      "bytes": 2484945,
+      "sha256": "48fcd89dd59958e0625be7e36f5b148dde161fe74ff75d47fa3242b8f5bcc464"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/candidate_proteins.fasta": {
+      "bytes": 168033,
+      "sha256": "ae61d779a3bbb63b47c7e9a052821e849ae044c6ac0e4e32cf378a79e1d08ba9"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/candidate_union.tsv": {
+      "bytes": 82286,
+      "sha256": "24d0ced798d5e6c01f9d2f4e10c8445c5208c93255727d618557758c47d02b51"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/far_hits.tsv": {
+      "bytes": 26901,
+      "sha256": "d773df8f6cd4b3b191d8f17d20c7ae0050deb94ddaebb69fa673b3624de1060b"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/final_classification.tsv": {
+      "bytes": 464609,
+      "sha256": "ede5354edf7eacb69dbc7984eba3a92984c2bb5ff075a8a6ab54c4d58b4014e2"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/hmm_hits.tsv": {
+      "bytes": 1616432,
+      "sha256": "1290855489ce997d9ea098662a722a76a44543914f5f3d84e8c2c89fac9ad9d2"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/isoform_evidence.tsv": {
+      "bytes": 658231,
+      "sha256": "1a7c9e087ec455caec6729bb16dd7c65580d2f37e85c1df9485dece0bf435a31"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/member_evidence.tsv": {
+      "bytes": 658231,
+      "sha256": "1a7c9e087ec455caec6729bb16dd7c65580d2f37e85c1df9485dece0bf435a31"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/pfam_hits.tsv": {
+      "bytes": 218766,
+      "sha256": "a63664d0373465df99b272f12179ee5dcc88ef69c5c86b0ed27898c8883fdb40"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b/quality_control.json": {
+      "bytes": 814,
+      "sha256": "0276321ec715de7448ca2a795efcf6765911d995213b914e725fc9de9ebebda7"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/blast_commands.json": {
+      "bytes": 1768,
+      "sha256": "503478f14c90ed1addfeeba7ddbd9b5340fcdd5c35134cb37ade594f5df57f59"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/family.reported.raw.tsv": {
+      "bytes": 493560,
+      "sha256": "777a22f7c58f2a801af1ca9291dca565d98a68bcd42a85049a91dcfbd441a806"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/family.tsv": {
+      "bytes": 510321,
+      "sha256": "845e4d25229a14aa78c306faee64330c4a960e0b7ebb8ee126515a8b02b4288a"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/far.gathering.raw.tsv": {
+      "bytes": 14140,
+      "sha256": "278c98c2e7e1022d7b27059f899a164648ffa858c7c3eddb84a075f8921c2ea4"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/far.reported.raw.tsv": {
+      "bytes": 25372,
+      "sha256": "da017267f0a50aba39870f27c63add3350533137d99a9d7b7e72884db256715b"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/far.tsv": {
+      "bytes": 26098,
+      "sha256": "b2f21ead86f77df28275dd4dfd102928927a5abb97c921fe99686589763dd408"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/multi.gathering.raw.tsv": {
+      "bytes": 107852,
+      "sha256": "305458b9da622015d1ee293f41d8213606893000745a559531597b3d8b6b05a4"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/multi.reported.raw.tsv": {
+      "bytes": 190014,
+      "sha256": "795108eec89acc356bfa4cb2d3b580a7fbc3ec20a35348003ee52223425683c5"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/multi.tsv": {
+      "bytes": 195563,
+      "sha256": "d7141ebc596114984e2b4827664f3917c241140ab723c038cd1c82c4c2ff5a9b"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/old_hmm.reported.raw.tsv": {
+      "bytes": 625538,
+      "sha256": "dc8ad36cb97a0e6a3c7ce2539e53b0bfbaedcf8a18e26dcbadda418215470387"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/old_hmm.tsv": {
+      "bytes": 644502,
+      "sha256": "b5c12129434d4b71ddb1a70d97805b60995f56451615fcbfce1e96233bbca15c"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/pfam_sensitivity_ga.tsv": {
+      "bytes": 90917,
+      "sha256": "84cabfd9e854eed23cee3bfa4ecd55c15a8dcb9d9b5b337e732fd54b9e614c2c"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/search.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/search_status.json": {
+      "bytes": 617,
+      "sha256": "8098d7c192f6caefc8fdddc8c37ffa1413093224f76b2c437705ad071f55af7e"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/blast.raw.tsv": {
+      "bytes": 993758,
+      "sha256": "7a80b5dd6ad5fdbfa8f9d44625faa9a6ca62ff553a54e9712a6ddbba6a2e945d"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/blast.tsv": {
+      "bytes": 1533710,
+      "sha256": "c5969013312dcdacc2f39f7a0f4a45dbcc676c3a6bd5ef22be4fafae1faaa602"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/blast_queries.fasta": {
+      "bytes": 92281,
+      "sha256": "996698e42dbeab04261a3cd5fdd088f6773ba5583f3da436b75b589451b6e892"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/makeblastdb.log": {
+      "bytes": 578,
+      "sha256": "ad6ed3b3b826f103a21040a45231b19d1a327dc5404d0a1a86dc1f598216f47c"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "012785af40590fd08aa1b68073cbc9c3433ae358e6fc586ee6e8e8f99805263e"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.phr": {
+      "bytes": 3178351,
+      "sha256": "99d3d606be7e6fdfb19f7d0a11e8269b84bfaf327ea33b4e578a5a63763aa3f9"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.pin": {
+      "bytes": 317012,
+      "sha256": "ab66103ba6b4f24b3e686832aaf99ca1d6d1f2106ef8117142eb7dd3ecdec770"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "bfa098a7dd0c8f669d7ba26810e5ed69fe3c9eb939eb3f45304b326644676959"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.pot": {
+      "bytes": 475376,
+      "sha256": "16d5928fb7d1d3a821fb030b08861127770017775f34a4739d2facb6d0e6dc88"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.psq": {
+      "bytes": 13800716,
+      "sha256": "cabbd0c842ae36b2122d479c8a8d924ee676672457852862aa93ab79b0167a3d"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/protein_db.pto": {
+      "bytes": 158460,
+      "sha256": "18b5aa946f626cd6f26207f1c43c66e436c5a595f86a321a42cd94680f6dec59"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/expanded_positive/proteome.fasta": {
+      "bytes": 14692917,
+      "sha256": "c96ef3ee31bf1000ed0c5d52e1abe44c5713e86449c3f9e5609700645cf29a47"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/blast.raw.tsv": {
+      "bytes": 20717,
+      "sha256": "cc1999cbc888734d2ba45c6b0f1d072dcb1b90c3bea4bd9dff0d52772aafd64f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/blast.tsv": {
+      "bytes": 33509,
+      "sha256": "31568861dc36d131aa12ae89ce8d82d91177a1f452158fe824a218f81d95a2d4"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/blast_queries.fasta": {
+      "bytes": 7866,
+      "sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/makeblastdb.log": {
+      "bytes": 586,
+      "sha256": "3704e6d662cc2219408e70d3252a594b45936025407c4dc8270c37eeb44976c2"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "012785af40590fd08aa1b68073cbc9c3433ae358e6fc586ee6e8e8f99805263e"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.phr": {
+      "bytes": 3178351,
+      "sha256": "99d3d606be7e6fdfb19f7d0a11e8269b84bfaf327ea33b4e578a5a63763aa3f9"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.pin": {
+      "bytes": 317012,
+      "sha256": "ab66103ba6b4f24b3e686832aaf99ca1d6d1f2106ef8117142eb7dd3ecdec770"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "bfa098a7dd0c8f669d7ba26810e5ed69fe3c9eb939eb3f45304b326644676959"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.pot": {
+      "bytes": 475376,
+      "sha256": "16d5928fb7d1d3a821fb030b08861127770017775f34a4739d2facb6d0e6dc88"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.psq": {
+      "bytes": 13800716,
+      "sha256": "cabbd0c842ae36b2122d479c8a8d924ee676672457852862aa93ab79b0167a3d"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/protein_db.pto": {
+      "bytes": 158460,
+      "sha256": "18b5aa946f626cd6f26207f1c43c66e436c5a595f86a321a42cd94680f6dec59"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/supplemental_negative/proteome.fasta": {
+      "bytes": 14692917,
+      "sha256": "c96ef3ee31bf1000ed0c5d52e1abe44c5713e86449c3f9e5609700645cf29a47"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/blast.raw.tsv": {
+      "bytes": 2064,
+      "sha256": "e07022eeb541f875cef30133050d099c2c37e66e1766de8383262b7025cb4a79"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/blast.tsv": {
+      "bytes": 3456,
+      "sha256": "8e8fe3d015f2c87fc07c436c06c7998ac8a97dc473524cd7ead3ac8a911f7b80"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/blastp.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/blast_queries.fasta": {
+      "bytes": 328,
+      "sha256": "4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/makeblastdb.log": {
+      "bytes": 568,
+      "sha256": "ab8c6a36ed5d703f7f245b4753d731a48b3d2f64a176372b51c508e240c5f464"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.pdb": {
+      "bytes": 500000,
+      "sha256": "012785af40590fd08aa1b68073cbc9c3433ae358e6fc586ee6e8e8f99805263e"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.phr": {
+      "bytes": 3178351,
+      "sha256": "99d3d606be7e6fdfb19f7d0a11e8269b84bfaf327ea33b4e578a5a63763aa3f9"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.pin": {
+      "bytes": 317012,
+      "sha256": "ab66103ba6b4f24b3e686832aaf99ca1d6d1f2106ef8117142eb7dd3ecdec770"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.pjs": {
+      "bytes": 508,
+      "sha256": "bfa098a7dd0c8f669d7ba26810e5ed69fe3c9eb939eb3f45304b326644676959"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.pot": {
+      "bytes": 475376,
+      "sha256": "16d5928fb7d1d3a821fb030b08861127770017775f34a4739d2facb6d0e6dc88"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.psq": {
+      "bytes": 13800716,
+      "sha256": "cabbd0c842ae36b2122d479c8a8d924ee676672457852862aa93ab79b0167a3d"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.ptf": {
+      "bytes": 500000,
+      "sha256": "811fcc1c59308d9bfc396b93a0d861101454290622bd4ce6f8abc450cf05593f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/protein_db.pto": {
+      "bytes": 158460,
+      "sha256": "18b5aa946f626cd6f26207f1c43c66e436c5a595f86a321a42cd94680f6dec59"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/strategy_b_search/v03_negative/proteome.fasta": {
+      "bytes": 14692917,
+      "sha256": "c96ef3ee31bf1000ed0c5d52e1abe44c5713e86449c3f9e5609700645cf29a47"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/family.tsv": {
+      "bytes": 483190,
+      "sha256": "042ecff559b15aafb8048a9ca75b491b3c24a47c16bb3e563e2d36b1200a022f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/far.tsv": {
+      "bytes": 25285,
+      "sha256": "458887aae0ba3a6912e74afff6e2e56bf507b85a9610fe74428a2fa244002da6"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/multi.tsv": {
+      "bytes": 181040,
+      "sha256": "b2ddddcb6f8eb4660b7774f0be5a126900cf6c6c44801d7c54fb840f95843c5f"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/old_hmm.tsv": {
+      "bytes": 609043,
+      "sha256": "e0be55ae6aa7aaa4023712c2a6e01c91c0298a97b28d77e460d0460d9f014f49"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/pfam_sensitivity_ga.tsv": {
+      "bytes": 90356,
+      "sha256": "10a2502ebcb3195d4364a4a362f28fd4418f5b7b775670195204f8e3191f263b"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/search_status.json": {
+      "bytes": 183,
+      "sha256": "ce3bc48e37da9b37187f3a2b17dfc0ab7148703c52b3fa05323838f5235a1957"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/expanded_positive/blast.tsv": {
+      "bytes": 1390334,
+      "sha256": "c2012a85dd70afcb417ea2f743fc62ec8a7f98d0eeaf1c03ce774a3bdffd5fb4"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/supplemental_negative/blast.tsv": {
+      "bytes": 31853,
+      "sha256": "b7b2df630a083e31d4412a5d384cbff52a7a8cc0c13bbf710c942bebd34ac5b9"
+    },
+    "projects/SDR/phase03bt/screening/aegilops_tauschii/historical_projection_search/Aet/v03_negative/blast.tsv": {
+      "bytes": 3308,
+      "sha256": "a87d5ab94da8b5c76a0c30fc6d6ffd124555d83d3dcd1d51ca35b446dff26a69"
+    }
+  }
+}

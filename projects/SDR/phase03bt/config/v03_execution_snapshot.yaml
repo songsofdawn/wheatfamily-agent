@@ -1,0 +1,209 @@
+protocol: v0.3_provisional
+selected_species:
+- Aet
+- Tdic
+- Hv
+excluded_reference_taxon_aliases:
+- aegilops tauschii
+- aet
+- hordeum vulgare
+- hv
+- ta
+- tdic
+- triticum aestivum
+- triticum dicoccoides
+- triticum turgidum subsp. dicoccoides
+reference_query_counts:
+  expanded_positive: 292
+  v03_negative: 1
+  supplemental_negative: 19
+versions:
+  python: 3.13.13
+  biopython: '1.88'
+  numpy: 2.5.5
+  pyhmmer: 0.12.3
+  hmmer_backend: bundled_by_pyhmmer
+  pyyaml: 6.0.4
+  blastp: 'blastp: 2.17.0+'
+  mafft: v7.526 (2024/Apr/26)
+  iqtree: not_used
+rule_values:
+  threads: 4
+  cluster_identity: 70
+  cluster_reciprocal_coverage: 0.75
+  min_seed_species: 2
+  min_seed_clusters: 2
+  max_seeds: 32
+  min_calibration_gap_bits: 5
+  hmm_reporting_evalue: 10
+  blast_reporting_evalue: 0.001
+  blast_min_length: 60
+  blast_min_identity_exclusive: 50
+  homology_identity: 40
+  homology_reciprocal_coverage: 0.6
+  homology_score_margin: 12
+  competing_hmm_coverage: 0.55
+  core_hmm_coverage: 0.6
+  phylogeny_min_support: 0.7
+  phylogeny_max_targets_per_family: 4
+phase02c_rules:
+  status: provisional
+  base_rules: projects/SDR/phase02b/config/rules.yaml
+  cluster_identity: 70
+  cluster_reciprocal_coverage: 0.75
+  target_fragment_identity: 95
+  target_fragment_min_length: 80
+  calibration_min_target_clusters: 3
+  classification:
+    admission_statuses:
+    - high_confidence
+    - probable
+    unresolved_status: ambiguous
+  transfer:
+    species: Hv
+    background_loci: 48
+    representative_seed_limit_per_family: 3
+local_trees:
+  method: MAFFT_neighbor_joining
+  bootstrap_replicates: 40
+  max_cases_per_species: 12
+  target_min_aa: 120
+  target_max_aa: 900
+  seed: 42
+pfam_sensitivity:
+  F1: 0.1
+  F2: 0.02
+  F3: 0.001
+  bit_cutoffs: gathering
+far_pair:
+  models:
+  - PF07993
+  - PF03015
+  min_model_coverage: 0.5
+supplementary_negative_policy: separate_review_nonclassifying
+source_commit: c4219c222fd469f258ccdf29d0aee920246b541b
+source_sha256:
+  projects/SDR/benchmark/At/latest.json: a0bf89c16c3c0bad6fbaaa2310f290b26ef577bfb4c8f409da889651c91741f4
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/family_model_registry.tsv: 6bd6ef11edd1fbc51c1391e0f088d3d41981f1c6989e82040e2740b81642837b
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_08.hmm: a98b63cca01ad2de6b7d202a44b37d1d7bcdf4d99516008d1e192caa5b2dee48
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_09.hmm: 5306128625b27e8d2aa5338d24598b2a6e5fe6b143b3407f4ebcccad921bdf1d
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_10.hmm: b7bcd2a32858fcf1283f451c68fc79acd197da39be75c5f1eb5488ee8d6a4b32
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_11.hmm: fc9e209067b06862acdc623f730235d4d831e6c54068dfb2cd6cb3398797b6d4
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_12.hmm: a594355506006113f7217eb1e7256fe012c9cf50f34b31586122188d3ec49f67
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_13.hmm: f11484fb821bac9aaca4418f9b68d935d658afe828c14428bf044ef61be0af17
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_14.hmm: 6d8d9f79d2d31c44a8397bc5d6f02d4ab9a13e3e9f9a2d025d3b14870c680d28
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_16.hmm: 5421690910a585bde8be54f649a0c1cb48f46b0eec58cdb3fa293cefed1adf0a
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_18.hmm: 3b15cb52436de9b06ef710d979a13a2817df5603e7a6e78700f87c4fcb93172c
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_30.hmm: f35f4cf1784c2f92174e8e31edbe3525cdf4d217128cf68982fd8474544741cf
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_32.hmm: 938b7f337d570efca63e3c24aed49a3bac6dac73368d936a7cfa020e3c7648c8
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_35.hmm: a2c5f0176b33483c20908f4080fb31025bb33813ff85f7b964f021d9fdf66aa3
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_36.hmm: da1b74212f2b201f56cf8ee2a4ac41d9dc54a3588fd875bc9f55582f0717e64c
+  projects/SDR/benchmark/At/runs/25a4d5bfdd659ec2/rebuilt/rebuilt_Os_39.hmm: dbc288a925af51d837cb7caee242f6570914cc23a2b7213701efa00bfe5c5143
+  projects/SDR/benchmark/Os/latest.json: 980996e5b5f5c16b1bae62d41a55c87821568658b2e044c7b6df8d4a5d334b59
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/family_model_registry.tsv: 36e0317d2d956832d6ed71a6b391d5985fd88da3560eacf0f12f2873afce57f3
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_08.hmm: 8b5a1b95970e48c813575bab659bab072a09b6f549696d672c54c1184287a112
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_09.hmm: 790374236bd0f5d4b81a2356062e948662d998fc5e0354bf703fd5cfb3ecf2c1
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_10.hmm: 0aa2208c1a562f794858418d87cf72428e318cbb05929581215321410f565334
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_11.hmm: 78cf07f1f95b07a9f675eab709a26d8027b441359093fe77a6ab12b56d8a4fed
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_12.hmm: 328315a7eb11c22eccd353ba8456016a159c840d732fb0593e6ae9282101f12a
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_14.hmm: 5067379c4a9d2f2a6f4019b788012e130438bbadc59819b7deaa421c2b91edd7
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_17.hmm: 5215ff13842461c75981eeba4b988e97461769b39adac901de1c17ac5782c158
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_20.hmm: 020af978e887ce7ec53f7ede765c9da8889cf3862edecd8db93ac21eb321d668
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_26.hmm: 74dde4e7c1143c13b35cc1a41a38b1db3f4f0b413de01eda43d0b05144d68470
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_30.hmm: b17248868f637a2ae8600fc90e21bea7067c9ded009773aa8eecef86bef7abc7
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_32.hmm: c50b5c6a88571a7b720cf843ba28aed0dde6db991837a63d483a4372da501b7c
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_35.hmm: 88480d1c9f868fecd64a361189ee99257104af997efd9d332138fd46a811c324
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_37.hmm: d9ed6dc50923c4bd169cca3d0067b9eb1b4e0b832b0e17e2463660c78a5b8a5e
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_38.hmm: 5c45c40c328199e58152b186ea3b29bbf08b8b3d6a1d01450440180ea9015637
+  projects/SDR/benchmark/Os/runs/07072e8b27fd0038/rebuilt/rebuilt_At_41.hmm: 2d5239e117cc09c2ed6e577b126ad2a4cf59683085130934b0b429bb6c09f0e6
+  projects/SDR/phase02b/config/rules.yaml: 2be9402efb5a22f059be36332e4a38e08b01434259d46340c52936a26458fb6c
+  projects/SDR/phase02b/reference/auxiliary_pfam.tsv: 70e594eafb3ea41b4e55df71f757877e209ecff675cd1e63c1b77ffb0973b8fe
+  projects/SDR/phase02b/reference/hmm_family_coverage.tsv: 046ec90563fa97a9ec9b6db7f8968bdbc55c6c5773f848dc6f39b370ef7610d9
+  projects/SDR/phase02b/reference/raw/P00333.json: f7cbb3e45b67ad84cc6b69f79b9702f1e1773c9d85f6e4051c60cb8f2731aeb1
+  projects/SDR/phase02b/reference/raw/P17606.json: f3eacaca8e503ccdafd092efccf649105aa0f44fa860f6f6e93c0212d1138aa2
+  projects/SDR/phase02b/reference/raw/P26690.json: fe866326cce3d00bf35704a101e01e8ac2e6472a028e40e8ec98574c9caa4725
+  projects/SDR/phase02b/reference/raw/P29038.json: dbbf87dd1c89231e4e6e0b4845487825ae2c3c81bab2970ab935961194256d06
+  projects/SDR/phase02b/reference/raw/P80572.json: 4712ca9d26e8326cee90fa3a6cee433d98c32c922b20eadd18196cdd1c343977
+  projects/SDR/phase02b/reference/raw/PF03015.hmm.gz: cc345512fe3535f3771e1c02bd2e2a3be76efe1413cd9539fbbba64cd4f18f08
+  projects/SDR/phase02b/reference/raw/PF07993.hmm.gz: db213a529a1241136ca641f9dd42431259eb99c3e1736d97fe2176f255f5fe07
+  projects/SDR/phase02b/reference/sdr_reference_expanded.fasta: 6499568e8b74be0084dcae8a5eef02098acba5e5aff43e15e720446c078078ea
+  projects/SDR/phase02b/reference/sdr_reference_metadata.tsv: e04bc629510a32c53f1a64cc0c1b67687107619553d33e4bb3b942069b5622e0
+  projects/SDR/phase02b/runs/external_curated/negative_blast/blast_queries.fasta: 4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37
+  projects/SDR/phase02b/runs/models/B01.hmm: ab59adc9b40271c512497cd83aa1c93915717e8c3e556c221c294b82fc435109
+  projects/SDR/phase02b/runs/models/B03.hmm: ea05ae35e02d6d24ebb23ec083767fa7a5c1a4896b54cbeb61f2fabb2fbb183e
+  projects/SDR/phase02b/runs/models/B04.hmm: 70022d98aede0861fbe99557da9adb23d7e4f9e49ffce630c1d343bf554c89c8
+  projects/SDR/phase02b/runs/models/B06.hmm: 53470dd994fa82099f2710daca5c8bae40f615839adb4a712015b9fb88ce6dd2
+  projects/SDR/phase02b/runs/models/B07.hmm: 022e168b3e7a810978ceb4fc57e9e279a23254835b9ff067452a1c8390c3517e
+  projects/SDR/phase02b/runs/models/B08.hmm: 9f587353ee4a7b46cad560a836b3aec7a63246c8a40ab5c0e5064024dc9c1ecb
+  projects/SDR/phase02b/runs/models/B09.hmm: 74725fceaf17de7a40a6aa75a5d06d379d173045488381fb30022f63b76cc167
+  projects/SDR/phase02b/runs/models/B10.hmm: 16cd983b9402cc4cf166b9189337e577ce1bfbc8fbb896e3706bdfd4b656e047
+  projects/SDR/phase02b/runs/models/B11.hmm: b557c7763a2955ce023edaec4777d5b8a74454c2709371b6448dac9af527cadb
+  projects/SDR/phase02b/runs/models/B12.hmm: 9458346b1ef400703e4b938314e31d7b136cb2e24b7891499f3b7de831733f67
+  projects/SDR/phase02b/runs/models/B13.hmm: 21a4580456587199b99307ee9533ab5e94d470db08abe7d2de1c95902a8b8dbf
+  projects/SDR/phase02b/runs/models/B14.hmm: aeea165ddd6a7a3dafcacc8676ae553c5ae7c418ad6ab665bc65ca1bd300db1b
+  projects/SDR/phase02b/runs/models/B16.hmm: e9072d9bf843f53a2ea555c0f701ef57df0405891c7f84d01d1f90b4a2cf33a3
+  projects/SDR/phase02b/runs/models/B18.hmm: cd2b046f3552533e3c4ec866cb2d55606f3368ce2685b029f573531c8b398d6f
+  projects/SDR/phase02b/runs/models/B21.hmm: 510412399a8a11b8037b6b88187a6242dad17cb0fa75c142ca5afb94e0c688d2
+  projects/SDR/phase02b/runs/models/B22.hmm: 2851d233f8480dc16aeeb2e7b15488a5868a6ae934f729fddf5ddb50bbe06c0a
+  projects/SDR/phase02b/runs/models/B23.hmm: 25afa0b7c247ce870edf000df4c4b6e0bb4810fe8428b6caa39aa532cab5d5e0
+  projects/SDR/phase02b/runs/models/B24.hmm: 83f5919ad922780321dcc9144f9a9382606ce590cc202cd56d8ccfe0ded64bd6
+  projects/SDR/phase02b/runs/models/B27.hmm: 243691107c56ff3f217f5b17a04c85b1423c722998f8278aa1c7dd06c82ff4e1
+  projects/SDR/phase02b/runs/models/B31.hmm: c826af585bbbb1e843410dcf0dff480ec617dcce0c2fdfdd5d3644bd7b23d8b9
+  projects/SDR/phase02b/runs/models/B32.hmm: 2f438762fce79b52c04a640d02b7ea0ff0ad1ba4a88eb3c3fe74ea7df313b2ba
+  projects/SDR/phase02b/runs/models/B34.hmm: a29c6f864e31af48ab8d7a4a73aeeb86093f086d5891c8d9021dc9136e233238
+  projects/SDR/phase02b/runs/models/B36.hmm: d604a8e866c7c617a9c797c4e2b3e42eafbff2d0ae0dc5424782c39e58232882
+  projects/SDR/phase02b/runs/models/B37.hmm: 19fa05fd4f3ae39a1ab724505e40a9a058a6f6d3c01b4d807ac0a6982793c12b
+  projects/SDR/phase02b/runs/models/B38.hmm: bc80e287a27cd67329d2300416cee0bd406efd067461c35f3051881f7b0438aa
+  projects/SDR/phase02b/runs/models/B39.hmm: ab1ef70ccdc7e93a7754f62d584928ed78b79e8cd07ced5b409f3f9dc2a98ac9
+  projects/SDR/phase02b/runs/models/B41.hmm: 20d9b6c88d3d08bf1ff9e7f4f35b8e1b8ab5f0212b38b6027fff457ae652da42
+  projects/SDR/phase02b/runs/models/B42.hmm: 834005c061c258f58057c47ef79acd885958961c09e4f2a0424e8e7b0eefc469
+  projects/SDR/phase02b/runs/models/B43.hmm: 00ed26d376f93505b55a09e336bbf5bf1e05c015b1f2754d5488e9a5d27ca8f2
+  projects/SDR/phase02b/runs/models/B47.hmm: 2ccef14b4b63416859f35944ca982b6d0b600919a7b90cd51cfc619228c33b91
+  projects/SDR/phase02b/runs/models/B49.hmm: 49488aaab9317f1eac1d3c4c460631a17023e57511a1869a33542acf0526d350
+  projects/SDR/phase02b/runs/Os/negative_blast/blast_queries.fasta: 4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37
+  projects/SDR/reference/hmm/PF00056.hmm: 9edb362c4b4aa9a047d2f284bb38e6a1c714e8b6968da5c5885b3e4b0f2d11ab
+  projects/SDR/reference/hmm/PF00106.hmm: 5c798e7f3e3314c2d4d2c929cf3c4e846a6b14c1ec14add96070c8b80a9ef885
+  projects/SDR/reference/hmm/PF00107.hmm: eb30bca5082355e679883c10e4717d02d34b5566804a79933055acd589e3b7a0
+  projects/SDR/reference/hmm/PF00248.hmm: 3e008179ec513d27d5c38977fdd50aba1df9712b8ce6ad5e2e4ee9d9678a65e4
+  projects/SDR/reference/hmm/PF01073.hmm: d3a49cc6c584fe12a27c9ad19e76427f38d4e84bb820b96e53ba834978248cca
+  projects/SDR/reference/hmm/PF01370.hmm: 3410b8e14c307245817abeda6237844a23873af851a247cc1c19c76e404d1d6e
+  projects/SDR/reference/hmm/PF03446.hmm: 7cc1f0d732830df5bf731059e552b2e4f92ffc25751776240387a94391ee5598
+  projects/SDR/reference/hmm/PF05368.hmm: 90ce379ee37dea5c9edf9b83fe8a1a2a08cb1ffa71d4a2fd0e27999eda739812
+  projects/SDR/reference/hmm/PF13561.hmm: 5b7094668e95cebcf3af7e1846ac6f319f70918b05eb4fed69e531b28d5a3c65
+  projects/SDR/reference/metadata/sdr_model_registry.tsv: 7dcba6c15e70e5c9bb9c093d740d26cc814e266f7a528a01dbbfaf323cc3c664
+  scripts/families/run_blast_search.py: aff8a65716d2929a15840b8dd8728ddb860647b34f0db71018e8c0539a92b25b
+  scripts/families/run_hmm_search.py: b2356102d2ca7860fbbbaceedb2c4564fa1fff38a5d630619038836f5acbf29c
+  scripts/phase02b_benchmark.py: 6e73974b495bf6c5cd4ea0701d2cf8983fd502293684488ceeff82693501c192
+  scripts/phase02b_models.py: 1b5c44fe5bdce4047834e5415b882d294c93a15e6bee28cfcfe1a84a707d325b
+  scripts/phase02b_phylogeny.py: 5a4af21565d14fbb94d2624d3e16594872819616e0db289231317669f1f8de03
+  scripts/validate_genomes.py: ea1ddb4f2a0960608625a4892ce133395067604a694f083c6c8a0bfda014bd9b
+  projects/SDR/phase02c/reports/SDR_Identification_Protocol_v0.3.md: b0d6b3e11444c31a40d930df20c38581b80929109842bd631dca31b67e54614f
+  projects/SDR/phase02c/config/phase02c_rules.yaml: 2b7e579e6b0ab4f40c4a9d14f5f78534749455f34891cb9b01c1bbfecf30012c
+  projects/SDR/phase02c/scripts/review.py: 097b23503630e36fe966d9e02e09de8fe5d89f7043fc9b768494ed0a4bdcfc0d
+  projects/SDR/phase02c/scripts/screen.py: a96e4ff9f803b85717d6fc4934d1128f9b013a21a539f0397ab3e5515a334a1c
+  projects/SDR/phase02c/scripts/methods.py: ed6bffb001f57fe59474e7511e0494ef22ba3d9089493fadb551ca1365b9ac82
+  projects/SDR/phase02c/benchmark/hmm_family_calibration.tsv: 3539a9b79433b859b378d9fd9547bab60e29cb92f6139a19a308598c51d1582b
+  projects/SDR/phase02c/benchmark/hard_negative_panel.tsv: 7c02ac79e004a3f0ddf8a3b0b04a2f944efccd8086675fc3c02987416dec46a8
+  projects/SDR/phase02c/runs/panel_sequences.fasta: 384e07dea6d6f578931cdf40d89c23449f18376c2dc5ebe0ae7b84854b33f764
+  projects/SDR/phase02c/input_manifest.tsv: 40e3543c7c0cf9fe491885b6fc8863bce3e85defa45ac76103a1c7a6ba5a0671
+  projects/SDR/phase03a/run_manifest.json: d8099ef610c1282b1fc11f732f6203e08e3cac37ad0020d81d65529cb108a737
+  projects/SDR/phase03a1/run_manifest.json: f2badce6570b714132e8a761b091b10e25bd2b0bbf8b2eda049a119a5c2c77f6
+  projects/SDR/phase03a1/Ta_SDR_audited_classification.tsv: 73177fc9cc636cc71c08abdc31785ffc54308b63b4ea8dc0651a37c692050199
+  projects/SDR/phase03a1/family_bounded_comparison_members.tsv: 8d64d7dce5266045320779dd0cc9d9a42b79bba74779e113fc3696f374cfcc5f
+  projects/SDR/phase03a1/family_review_summary.tsv: 010940640210cd7b89b96546262b35e50e35b0e498c02e38dd777f5ed80a1339
+  projects/SDR/phase03a1/model_anomaly_audit.tsv: 9e3a01b6ec7f97ded089ab9b3c7e6bbdbec8ac67f0435a7950a26993e3623df2
+  projects/SDR/phase03a1/runs/input_sha256.json: e73cec2adc9cf8ae897ca4e260833d0d12dd21651a61b708ddbcc82b55e6990c
+  projects/SDR/phase02c/run_manifest.json: eddc4f47ef46f1dc150bc58fc41d509333e9c9c361e966348afbfe00e5ae9efa
+  AGENTS.md: 5f86e91ae17e0fdf811efe46ec66c51a6e5b2acb48af225f0fd0acb2f285e2f1
+  README.md: 0e3141bd6ef4a558fd9ec18b4116c147f4778ef4cc431b9e46a041d4815c8023
+  config/species.yaml: 60a5eadd28a47bb99ba1a98f5e31d1002495cc5d9706a0c375b0dbce9921ef3d
+  database/metadata/genome_catalog.json: 86c82ba90589b08d484b3220c22440a82dd4d79c01d09c445c43f64a6f01a85f
+  database/metadata/genome_manifest.tsv: d6cb904453f93e0a9041ae3fbe5e58fea1d4e880585d2c34ce951bbb4f0d4e98
+  database/metadata/annotation_statistics.tsv: 62773a96d3fd5b2306132e0d8d2b91a94bc05a085bf9017b29569fcb4a5e2568
+  database/metadata/cross_file_consistency.tsv: d45d23b712c7cbe4f3a835195efdb2b1a62b65c5b807f512efb475b472973587
+  projects/SDR/phase03b1/config/expanded_positive.fasta: 996698e42dbeab04261a3cd5fdd088f6773ba5583f3da436b75b589451b6e892
+  projects/SDR/phase03b1/config/v03_negative.fasta: 4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37
+  projects/SDR/phase03b1/config/supplemental_negative.fasta: 2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9
+  projects/SDR/phase03b1/config/query_reference_metadata.tsv: 7f6e32620352e68faa0bcc0907fdd3ab52595476d00811d8c859ca6e643a2223
+script_versions:
+  projects/SDR/phase03b1/inputs.py: be81921d07b0f6afd1db0403d196d7d1588e5bac25ef14bdd0e9272fce8d8011
