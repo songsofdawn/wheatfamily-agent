@@ -1,0 +1,2241 @@
+{
+  "status": "PARTIAL",
+  "execution_status": "completed",
+  "protocol": "Phase02C_v0.3_provisional",
+  "generated_at": "2026-12-09T17:53:36+08:00",
+  "assembly": "IWGSC_RefSeq_v2.1",
+  "accession": "GCA_018294505.1",
+  "ensembl_plants_release": 63,
+  "inputs_verified_unchanged": 529,
+  "input_sha256_receipt": "projects/SDR/phase03a1/runs/input_sha256.json",
+  "mode": "targeted_archive_audit",
+  "tests": {
+    "regression_tests": {
+      "passed": 19,
+      "path": "projects/SDR/phase03a1/runs/regression_tests.log"
+    },
+    "phase02c_tests": {
+      "passed": 8,
+      "path": "projects/SDR/phase03a1/runs/phase02c_tests.log"
+    }
+  },
+  "summary": {
+    "candidates": 1406,
+    "accepted": 726,
+    "previous_classification": {
+      "high_confidence": 460,
+      "probable": 266,
+      "ambiguous": 680,
+      "rejected": 0
+    },
+    "audited_classification": {
+      "high_confidence": 460,
+      "probable": 266,
+      "ambiguous": 655,
+      "rejected": 25
+    },
+    "status_transitions": {
+      "ambiguous_to_rejected": 25
+    },
+    "family_labels": {
+      "formal_SDR_label": {
+        "labels": 36,
+        "members": 687
+      },
+      "historical_reference_label": {
+        "labels": 6,
+        "members": 25
+      },
+      "unassigned": {
+        "labels": 0,
+        "members": 14
+      }
+    },
+    "group_members": {
+      "dyad": 70,
+      "triad": 252,
+      "unlinked_singleton": 102,
+      "multicopy_collinear_component": 265,
+      "incomplete_collinear_component": 27,
+      "unplaced": 10
+    },
+    "group_counts": {
+      "dyad": 35,
+      "triad": 84,
+      "unlinked_singleton": 102,
+      "multicopy_collinear_component": 32,
+      "incomplete_collinear_component": 9,
+      "unplaced": 10
+    },
+    "copy_slots": 239,
+    "searched_copy_slots": 151,
+    "copy_states": {
+      "annotated_homolog_review": 40,
+      "no_unique_bilateral_interval": 84,
+      "no_qualifying_genomic_hit": 86,
+      "assembly_gap_review": 9,
+      "partial_genomic_homology_review": 5,
+      "possible_missing_annotation": 11,
+      "discordant_source_intervals": 4
+    },
+    "hard_negative_audited": 32,
+    "hard_negative_decisions": {
+      "rejected": 25,
+      "ambiguous": 7
+    },
+    "focus_family_loci": 403,
+    "stronger_family_evidence": 378,
+    "family_uncertain": 25,
+    "focus_family_comparison_tiers": {
+      "comparative_working_set_only": [
+        "SDR108E",
+        "SDR12C",
+        "SDR7C",
+        "SDR1E"
+      ],
+      "eligible_supported_members_for_bounded_comparison": [
+        "SDR110C",
+        "SDR65C",
+        "SDR93E"
+      ],
+      "family_attribution_unresolved": [
+        "SDR50E"
+      ]
+    },
+    "bounded_comparison_members": {
+      "SDR110C": 51,
+      "SDR65C": 45,
+      "SDR93E": 6
+    },
+    "anomaly_loci": 111,
+    "anomaly_evidence_levels": {
+      "limited": 85,
+      "multiple_signals": 11,
+      "convergent_model_review": 15
+    },
+    "anomaly_types": {
+      "incomplete_domain": 102,
+      "putative_protein_truncation": 10,
+      "possible_missing_exon": 6,
+      "putative_fusion_or_extension": 7,
+      "insufficient_evidence": 1
+    },
+    "anomaly_transcripts": 147,
+    "annotation_cdna_cds_agreement": 147,
+    "grass_reference_loci": 102
+  },
+  "tools": {
+    "python": "3.13.13",
+    "biopython": "1.88",
+    "numpy": "2.5.5",
+    "mafft": "v7.526 (2024/Apr/26)",
+    "tblastn": "tblastn: 2.17.0+"
+  },
+  "settings": {
+    "mafft": [
+      "--auto",
+      "--thread",
+      "1"
+    ],
+    "local_nj_bootstraps": 40,
+    "local_nj_seed": 310,
+    "member_alignment_resamples": 80,
+    "alignment_resample_seed": 311,
+    "model_window_padding_bp": 5000,
+    "model_local_tblastn_evalue": 1e-05
+  },
+  "commands": [
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase03a1/audit_common.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase03a1/reconcile.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase03a1/negative_audit.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase03a1/family_audit.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase03a1/model_audit.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase03a1/publish_audit.py"
+    ]
+  ],
+  "artifacts": {
+    "projects/SDR/phase03a1/.gitignore": {
+      "bytes": 7,
+      "sha256": "127672b43b817aa8f10c44cdb48d4eeef8c0201da894e8a2430cce505ab49933"
+    },
+    "projects/SDR/phase03a1/audit_common.py": {
+      "bytes": 4557,
+      "sha256": "053d77ee6cef10d51c56a4d3ff62ad3851988a67590a5db2f9fbe403985a1a5d"
+    },
+    "projects/SDR/phase03a1/candidate_reconciliation.tsv": {
+      "bytes": 201957,
+      "sha256": "72c8ad829851c6dadccd9b6148f50302b4c1842024dc1dbdccf66cff258c54d4"
+    },
+    "projects/SDR/phase03a1/copy_slot_reconciliation.tsv": {
+      "bytes": 63224,
+      "sha256": "2b503d1b6533cf90ee9c767d169e933fc9470e7c30c53ce5f68ce3ccb426f2ef"
+    },
+    "projects/SDR/phase03a1/family_audit.py": {
+      "bytes": 22541,
+      "sha256": "e53a5a6bb6dbcf51db9a061d566ec4ad744bf94611917d7b8f68086a82f0ef75"
+    },
+    "projects/SDR/phase03a1/family_bounded_comparison_members.tsv": {
+      "bytes": 12050,
+      "sha256": "8d64d7dce5266045320779dd0cc9d9a42b79bba74779e113fc3696f374cfcc5f"
+    },
+    "projects/SDR/phase03a1/family_local_tree_branches.tsv": {
+      "bytes": 12408,
+      "sha256": "d11a212f8077cc0c23bf4b1a3ee57ad34c39fb2ef5c251bb3dba9ba48a42ef43"
+    },
+    "projects/SDR/phase03a1/family_reference_anchors.tsv": {
+      "bytes": 55020,
+      "sha256": "dbfc5b37a793958f7c3f674b0feac6e61ae0b1e8ad447b8a348e3708b3c460da"
+    },
+    "projects/SDR/phase03a1/family_reference_sites.tsv": {
+      "bytes": 1291205,
+      "sha256": "ca76962d9fbcbbd6fa73e8748f85c29f4a0e616d192a1e6009e2014e70291a2e"
+    },
+    "projects/SDR/phase03a1/family_review_member_evidence.tsv": {
+      "bytes": 315272,
+      "sha256": "e8cfa81132bf25ef3cb510298be1391d7291a24319ed840ed2980a1b73035f87"
+    },
+    "projects/SDR/phase03a1/family_review_summary.tsv": {
+      "bytes": 2290,
+      "sha256": "010940640210cd7b89b96546262b35e50e35b0e498c02e38dd777f5ed80a1339"
+    },
+    "projects/SDR/phase03a1/hard_negative_audit.tsv": {
+      "bytes": 22408,
+      "sha256": "de477fcc22b563f71a1aa0699a5ad1914c44a62e0744a06e8bdf197671e2ccae"
+    },
+    "projects/SDR/phase03a1/hard_negative_isoform_evidence.tsv": {
+      "bytes": 27900,
+      "sha256": "305a3c60beabd4dbf2b57d12fb8fda73f3ac4ef750bfcddcb339529f8ed86898"
+    },
+    "projects/SDR/phase03a1/hard_negative_review_report.md": {
+      "bytes": 1254,
+      "sha256": "104f40764bfd06864dc5327363a175591614800c081ac61ae9b03d3cd536976a"
+    },
+    "projects/SDR/phase03a1/homeolog_group_reconciliation.tsv": {
+      "bytes": 126522,
+      "sha256": "57cd7e3a02b7bb65bb2d9f3445c58a67e743d1bba6af2973c503dae812dbded9"
+    },
+    "projects/SDR/phase03a1/model_anomaly_audit.tsv": {
+      "bytes": 49098,
+      "sha256": "9e3a01b6ec7f97ded089ab9b3c7e6bbdbec8ac67f0435a7950a26993e3623df2"
+    },
+    "projects/SDR/phase03a1/model_anomaly_genomic_hsps.tsv": {
+      "bytes": 214956,
+      "sha256": "ec6ae90f60366b8d94ac0435aa6b9e812e85dd50ec8bff370e7325023639659d"
+    },
+    "projects/SDR/phase03a1/model_anomaly_transcripts.tsv": {
+      "bytes": 81319,
+      "sha256": "a1c15fe4216014dcb917f224c67c828659813e4f186006147605839481f14220"
+    },
+    "projects/SDR/phase03a1/model_audit.py": {
+      "bytes": 15490,
+      "sha256": "43567b876d51247222bd8d5a690bebd81fc5185ecf3a63f9a8f50aed0a74dac5"
+    },
+    "projects/SDR/phase03a1/negative_audit.py": {
+      "bytes": 10196,
+      "sha256": "cfad90451a0486d42e16604987140b9d3eb1f2163d0a9f9b24b5e4bda6562299"
+    },
+    "projects/SDR/phase03a1/Phase03A1_Audit_Report.md": {
+      "bytes": 7566,
+      "sha256": "f3679b71b634c80e96f80bc43d46417bf150477b143eb5c027a7d0dc48b40667"
+    },
+    "projects/SDR/phase03a1/Phase03A1_Handoff.md": {
+      "bytes": 3355,
+      "sha256": "247ca92639429b5179b1331bd266dfce99ad8cf475715678ba9cf02554011e7d"
+    },
+    "projects/SDR/phase03a1/publish_audit.py": {
+      "bytes": 20873,
+      "sha256": "c2d7fa6f5d1472d675e9b20df3d51e04ae5d3316c577c818bab579f9b673fd82"
+    },
+    "projects/SDR/phase03a1/reconcile.py": {
+      "bytes": 11990,
+      "sha256": "7b6b35a4a44a5c2f8ca947f7dfa88d80195e0b52ab369c3c44d239a3ad34af1f"
+    },
+    "projects/SDR/phase03a1/SDR108E_candidate_proteins.fasta": {
+      "bytes": 142007,
+      "sha256": "009cb4ec31651433c1e300fb2910e96fd4dba105308adbde547c5e008ca63596"
+    },
+    "projects/SDR/phase03a1/SDR110C_candidate_proteins.fasta": {
+      "bytes": 20593,
+      "sha256": "b51584d1f7e1111e7cf00eceed5fdf0996c39315be7076ccac9a810417966154"
+    },
+    "projects/SDR/phase03a1/SDR12C_candidate_proteins.fasta": {
+      "bytes": 21322,
+      "sha256": "1d9a4e5ccbb2d1314b5fc55742e9bff37cde35c5b5ff7bc3fa01d18cce2ce85a"
+    },
+    "projects/SDR/phase03a1/SDR1E_candidate_proteins.fasta": {
+      "bytes": 22803,
+      "sha256": "9f82e485e9bdfb629c1445e2c6be02bfe35229a2e8a5ebadb55aa45768053f4a"
+    },
+    "projects/SDR/phase03a1/SDR50E_candidate_proteins.fasta": {
+      "bytes": 7524,
+      "sha256": "314be48090d9d90a1bd95ca93e5a05546e6a3b526113afbdcab5ce8a466377e0"
+    },
+    "projects/SDR/phase03a1/SDR65C_candidate_proteins.fasta": {
+      "bytes": 16038,
+      "sha256": "ab8582c83469e24feb9ffd0b0d13c78e1019e7f5bd092c3ac3343bf66d345c74"
+    },
+    "projects/SDR/phase03a1/SDR7C_candidate_proteins.fasta": {
+      "bytes": 14186,
+      "sha256": "83d4a04cad544734d69b72c829c23849b8839fede8f3503a65940e791e7a27aa"
+    },
+    "projects/SDR/phase03a1/SDR93E_candidate_proteins.fasta": {
+      "bytes": 2511,
+      "sha256": "89b3a4e4c11b178eed9bd8e071b6d9068b4d4615d5de901de1a7aadea8d3f87d"
+    },
+    "projects/SDR/phase03a1/Ta_SDR_audited_classification.tsv": {
+      "bytes": 365360,
+      "sha256": "73177fc9cc636cc71c08abdc31785ffc54308b63b4ea8dc0651a37c692050199"
+    },
+    "projects/SDR/phase03a1/runs/input_sha256.json": {
+      "bytes": 68731,
+      "sha256": "e73cec2adc9cf8ae897ca4e260833d0d12dd21651a61b708ddbcc82b55e6990c"
+    },
+    "projects/SDR/phase03a1/runs/phase02c_tests.log": {
+      "bytes": 101,
+      "sha256": "7187d0cd7f53cce2511e7e8e1a46938dfb74fc0e1a8f6fd98a4f18f6fa48200f"
+    },
+    "projects/SDR/phase03a1/runs/regression_tests.log": {
+      "bytes": 184,
+      "sha256": "3d6e354601e37196753557b6a539a2828cfc60ada1142ee975bd5519e0613f20"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0461300.genome.fa": {
+      "bytes": 12323,
+      "sha256": "9d48fac558095b977a61430d0f5f1d8e74878d38d70ff6926bc22f939aad0ce8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0461300.hsps.tsv": {
+      "bytes": 588,
+      "sha256": "ff9bee32c7084900b61148635907ae9d9ec5a3656ba9f2ceba33d5ef82acde48"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0461300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0461300.query.fa": {
+      "bytes": 1309,
+      "sha256": "e967fd1ef743bf9c42f207b4b22797dc2509a64839f94e11d61eede437119d34"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0845700.genome.fa": {
+      "bytes": 10575,
+      "sha256": "9e797094077e297f7dc2e411ef0145900acc55709d831d546279224f6bb429dd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0845700.hsps.tsv": {
+      "bytes": 137,
+      "sha256": "fcd444a7b4e47cfb0edb83df63ba78d68492007e6a69431e5dfb6e82b2cdfefe"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0845700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0845700.query.fa": {
+      "bytes": 445,
+      "sha256": "f6ee71872fdf37a24c73290740eb9d1a5a3237f02f6b4c6756f7eabfebac1739"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0926800.genome.fa": {
+      "bytes": 12904,
+      "sha256": "85a18c8834c93a09229180d2ddca8cbe9dd56fe355e5a6520a2087c9b836933f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0926800.hsps.tsv": {
+      "bytes": 534,
+      "sha256": "229b83369cd211cc2eac07c0f8a8bcfba19e534cf16712e607c915a3fa26306f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0926800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G0926800.query.fa": {
+      "bytes": 468,
+      "sha256": "f0a2dde0ce45f7751f62163b6b13c07f25c5886c8af5e1dd501667e7ffc270a8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1000300.genome.fa": {
+      "bytes": 13360,
+      "sha256": "2e2f40e3f36b0ed40edfc6ec8b2c4550c0e7498b5ba3cf8ac1b6b9be48ce1034"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1000300.hsps.tsv": {
+      "bytes": 933,
+      "sha256": "252318cad809276dcd4faaa6d8411214407224182660928aec71dac4b17a516d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1000300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1000300.query.fa": {
+      "bytes": 1403,
+      "sha256": "392373def5df23d6da87ce7145ed7991455dc8369b6ba223e4d268e11a3eeee5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1081600.genome.fa": {
+      "bytes": 14245,
+      "sha256": "82bf8baab85af0370de83361b4e5fb3a3ca27b740a5c252756b44d41bbc8f90f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1081600.hsps.tsv": {
+      "bytes": 1287,
+      "sha256": "3adea08a459057a96efa04db6f58d69c1c1cd4a7a631588685213a64ddb58e86"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1081600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1A03G1081600.query.fa": {
+      "bytes": 1034,
+      "sha256": "4abb00c8576208662e8345145d75d41abc2bcd117ee87c4f70e9703bae31b207"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0122300.genome.fa": {
+      "bytes": 10727,
+      "sha256": "4c538dd1181f837dfc4d25175e44d5e5e264622bb21005c6c6dd13b28863d148"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0122300.hsps.tsv": {
+      "bytes": 205,
+      "sha256": "d057a8b45f1e6b58a908925f2862f7689ed0167fd50be288a4ae643e56470b52"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0122300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0122300.query.fa": {
+      "bytes": 519,
+      "sha256": "6db548bbadf26d38272377490932231d7772634c8b6bec23c728a3a7df0dc2ec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0549100.genome.fa": {
+      "bytes": 12228,
+      "sha256": "d02c7965890ab042d75a553a3ed5fef1252e6f69a4dfdb9d2b2619547b6293f2"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0549100.hsps.tsv": {
+      "bytes": 657,
+      "sha256": "024e8380e71d155c06411843c1b59373d6a5a83d6746e77092169b49f4f9047e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0549100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G0549100.query.fa": {
+      "bytes": 1287,
+      "sha256": "c5a823026882007ace8f8d28ee86e5152cae1441bb85335f1c69f5dcf859193a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1124300.genome.fa": {
+      "bytes": 10420,
+      "sha256": "9c18aa19d318423d27de14c467f51c2424f90d9340d50d24eb1f0ca8262fee30"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1124300.hsps.tsv": {
+      "bytes": 202,
+      "sha256": "20206514a36caf6135b461848b5f05b71b404f9b4ffa13955f0f88e562c94d3c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1124300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1124300.query.fa": {
+      "bytes": 408,
+      "sha256": "806d06152fd7d2d6a30348c36150af74590e360f412d4bf3361df1525e969bec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1131000.genome.fa": {
+      "bytes": 13693,
+      "sha256": "ee3274c86fdcfc3e569e9d355baee567e6387721d1d3e39e2359dd43b78773aa"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1131000.hsps.tsv": {
+      "bytes": 536,
+      "sha256": "d136831ef9138af1850dec76a7b18af7afa1d8fdf4ad0fe5828dd99befda9e75"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1131000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1131000.query.fa": {
+      "bytes": 528,
+      "sha256": "fd88fdfdd31a65cfe7751c611c24c9721e8bfd564a026c29d0d010ae62d5557a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1178900.genome.fa": {
+      "bytes": 12257,
+      "sha256": "0a3c92b40e343cc4c009a235a6c7c78521de3a33ba3229200e40018f2c779a45"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1178900.hsps.tsv": {
+      "bytes": 917,
+      "sha256": "f211c8682ac13579a1082571043a93d3f7a8b0ebc23a9750a96b59a0cf595d56"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1178900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1178900.query.fa": {
+      "bytes": 1032,
+      "sha256": "139e9860594d958806f39d2f24219144f11008943eb42ca40326a61b2bf1168a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1278900.genome.fa": {
+      "bytes": 14843,
+      "sha256": "6dfff93bc3f45843259643c06c8f7675626ff601d863f32a0c4b5bdae8a83058"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1278900.hsps.tsv": {
+      "bytes": 1288,
+      "sha256": "31f85851e158cde5bbaf2504bcd6e8e269de9dec3f1ae58681a07926471331c5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1278900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1B03G1278900.query.fa": {
+      "bytes": 1034,
+      "sha256": "fdd9eb991e811b992a470b639c3663ce3444ac8f6c95c25c55f1ebcf34fe9025"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0433300.genome.fa": {
+      "bytes": 12207,
+      "sha256": "75e3ba8fb0076ae516cb1db8603b667db7934b6834afb0ea14e920f6f370848e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0433300.hsps.tsv": {
+      "bytes": 782,
+      "sha256": "f756d121024e3d8b1458535de77382932f1d66c551f7fde5d5ba38a48fec551c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0433300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0433300.query.fa": {
+      "bytes": 1309,
+      "sha256": "ccada0912dc0be8b1362261d2550b9d0452d64fa0862fc2912f56a8a789a5f6f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0910200.genome.fa": {
+      "bytes": 11244,
+      "sha256": "309f280569d6be8d4aaa1ca6e7c9d503a079886852fa624276aaee1dd472659f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0910200.hsps.tsv": {
+      "bytes": 329,
+      "sha256": "697632462b9edd20106ac7563e30d96c09be00feef773f050cc658fca03620fe"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0910200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0910200.query.fa": {
+      "bytes": 284,
+      "sha256": "84c272636b98cf14482210d3224c5ca458d1edc97e18aaf1845b230bdaba88cb"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0961800.genome.fa": {
+      "bytes": 12730,
+      "sha256": "874c6a9e11cc15ded7ba566ce2e6ce12997866ac5eb2c6b66e8e9afe773a1b58"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0961800.hsps.tsv": {
+      "bytes": 698,
+      "sha256": "ef772e8c0214bb430d1828fb4a1a4ba5feb6e4a29a9791adda9595536fc99919"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0961800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G0961800.query.fa": {
+      "bytes": 1032,
+      "sha256": "d9e853823084ffcef204db948623f910447ebedc8bf432ef805433a84f680f5c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G1042500.genome.fa": {
+      "bytes": 14315,
+      "sha256": "8087efc165eb01d68400ebac87aee80befc915f3cc83682923aa4e50404bddb3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G1042500.hsps.tsv": {
+      "bytes": 1283,
+      "sha256": "272332639f4bf429308e5d5802f2b9c6b0ace72f780f4ed949d8fe6981c9033a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G1042500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS1D03G1042500.query.fa": {
+      "bytes": 1034,
+      "sha256": "bb4ba3ff564bf34e89a02c76b15202ea7973d61c49cf79e8a5b525cfafbfa7f3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0182900.genome.fa": {
+      "bytes": 11172,
+      "sha256": "1082252bb15b9f6b18e13cc8eb2a8ad40f73c96ebb6824d9d49b1e10b602712c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0182900.hsps.tsv": {
+      "bytes": 214,
+      "sha256": "c1ebc1ae9bf3417e2f05c1bf71f8dccbf679ec34e4bc4d84a9a1ddc7c2d668be"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0182900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0182900.query.fa": {
+      "bytes": 898,
+      "sha256": "69fc7e3d7e89b08f8bca7f0ec37a17f739e06712e1f7e0796ab9a36e9f140daf"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0183200.genome.fa": {
+      "bytes": 11614,
+      "sha256": "28cad8f9dae86a589691bbf7f443a7243d09ce7d2d23a5886e71530f7e245ad5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0183200.hsps.tsv": {
+      "bytes": 215,
+      "sha256": "5dd7a268d49abb37c9b22cb10d7482ee70e5df5347146a79c290c12f10e2fbd6"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0183200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0183200.query.fa": {
+      "bytes": 1024,
+      "sha256": "7a6e628ff96829fee9eedfd7791f57e818691b00e141a9401be921045406563b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0204200.genome.fa": {
+      "bytes": 20921,
+      "sha256": "b94975a1b947047f62e418b198d2b511da826d6ceb92426de365708389d0cd1d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0204200.hsps.tsv": {
+      "bytes": 819,
+      "sha256": "ccfda0da39dac503c05eff5f49514f663e40cbb903c2261f98bd75872d9e7729"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0204200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0204200.query.fa": {
+      "bytes": 1025,
+      "sha256": "a910f817cca920df3ed65a2e2abd2ee090d79a05f5f6519e9105d66befc56677"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0205400.genome.fa": {
+      "bytes": 13028,
+      "sha256": "f7ad6e4cba0dff233a0a60f0d37352ef331a029a846566f64b978bd9332f7dba"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0205400.hsps.tsv": {
+      "bytes": 1317,
+      "sha256": "7f56a01d0ade04d4497fb76e94665583508305d6b941432d23c15a5ce9291cb8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0205400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0205400.query.fa": {
+      "bytes": 1548,
+      "sha256": "06880ab2bab269e00c587f2d99c40ba5d0fd834d2025d619308e846c3f730a31"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0253900.genome.fa": {
+      "bytes": 10948,
+      "sha256": "c3e48b19ca87eecaea00bdbcf1dcf1e8f2f96ee8dfe24068dba92971abf40ae9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0253900.hsps.tsv": {
+      "bytes": 349,
+      "sha256": "a495dd7296a6c2d1284377b883de62e1e5d76ea70f27c26ce4c26736f0a55a20"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0253900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0253900.query.fa": {
+      "bytes": 320,
+      "sha256": "8d51462d5c66f65ca795aaa2b64e02c5dcaaa3bfae287149c511956e2f95eecf"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0254200.genome.fa": {
+      "bytes": 11491,
+      "sha256": "492af1d7c1a3560188691981c80c7d6cf1829218e3972463091d0863fbe8654c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0254200.hsps.tsv": {
+      "bytes": 659,
+      "sha256": "79c452e0a22849588eea5fe7646a9524406628ca1a554a26cb5d2dc1e69caef1"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0254200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0254200.query.fa": {
+      "bytes": 979,
+      "sha256": "6470c2c2b742ec14c3c5968af42ef893fa74fe382d4fbcf1ff5cfcc895aef910"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0863200.genome.fa": {
+      "bytes": 15135,
+      "sha256": "a093b76d356742811f8f8c593eb967de57d47df47ba6cf8eccc3a360ac78ede9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0863200.hsps.tsv": {
+      "bytes": 855,
+      "sha256": "f380e1abcac8bf5c0b25c27e582e71085ddf54fd52a63a704165de7dcfe0006a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0863200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0863200.query.fa": {
+      "bytes": 1314,
+      "sha256": "a731a6e8703d8878e5b205172fef568837cfa0530e39008bbcb695f9196db221"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0902900.genome.fa": {
+      "bytes": 11706,
+      "sha256": "c08149f9634403ba685eb92696bbebaf370e84f924e36b97c988090298e55f36"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0902900.hsps.tsv": {
+      "bytes": 1102,
+      "sha256": "2eb5ba259882139da4b75ce05fa93dbc18258f7ebfa4a91221cd4470c4e31436"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0902900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0902900.query.fa": {
+      "bytes": 1012,
+      "sha256": "a4c98583e9c20926cfa1a7a2bfbf79865c9bf04662476966466fe7e3f05143ca"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903000.genome.fa": {
+      "bytes": 12502,
+      "sha256": "cc9d8e2f79bd3bc2725eff92cc58b24dd11d53e2502dc0b8ea33441fd8f8d4a3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903000.hsps.tsv": {
+      "bytes": 1348,
+      "sha256": "984b2a06f03bba362c002f74173ca8d6be7ba1f223a6e83156a1d48d878d0958"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903000.query.fa": {
+      "bytes": 1019,
+      "sha256": "23c390fb14592550ca23b587283486dee2f9a9ce87c21c7e9078304f1ecaff9d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903600.genome.fa": {
+      "bytes": 11927,
+      "sha256": "d6b5869da6eec4151c2442ea33c721eaf4791d80d4e0cee423da4d2d3affe29f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903600.hsps.tsv": {
+      "bytes": 654,
+      "sha256": "a322f282445620d146f3349bcbdebe1001c6d0c426d87b938d748fd7f1b3a082"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903600.query.fa": {
+      "bytes": 1016,
+      "sha256": "a77b3aa7f9323b8b4b61cac7571fc85e7c9342f66ef01211f560410449adcf86"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903700.genome.fa": {
+      "bytes": 11837,
+      "sha256": "76b44fd40bc9a4a85f839959b18c2663e9edb0bef5febe5ec33d57395e315382"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903700.hsps.tsv": {
+      "bytes": 864,
+      "sha256": "c49a5f75a1775cc2f362e8d4acf3a27d9385bc4f89ad3f05a1b0672f42117848"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903700.query.fa": {
+      "bytes": 1016,
+      "sha256": "2df3b028aa83f9b2fd2662adfc40b6a3781ee4be4ad36cadd738f3e22fc9a431"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903800.genome.fa": {
+      "bytes": 27766,
+      "sha256": "da5361c12dc677787ded41d8b02701181a442b434c06d4bf8c0f84e0cb6bb48d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903800.hsps.tsv": {
+      "bytes": 1536,
+      "sha256": "057ed0a6f540452a84d00efe70f9f955ddaa7bb4d027535670404b1aa02432dd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903800.query.fa": {
+      "bytes": 1034,
+      "sha256": "d840ef7c9c6d7ea4260d836ff29c114e5151504d665e9cd4f5f7b5113446cd28"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903900.genome.fa": {
+      "bytes": 12623,
+      "sha256": "d2ceb434c5026a3f922224cb75257c9a6605c8e22d02bdab91c3f4091e4a2f1d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903900.hsps.tsv": {
+      "bytes": 1660,
+      "sha256": "6cd225cc7ee3a8ae3a090516a961442014437cff3b849c85bda2795f6ccfad55"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0903900.query.fa": {
+      "bytes": 1017,
+      "sha256": "cf987d5df1ca14ad09083d4739281d4d58b14a159dc400a9abe0a93ef0bc7600"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0904000.genome.fa": {
+      "bytes": 13608,
+      "sha256": "6152ffd137f9d69c4b1cfa33fe1e90f29a7e12d635582d0ccd5e7572ada55397"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0904000.hsps.tsv": {
+      "bytes": 1810,
+      "sha256": "9632dd29df092a028d2f05c4e12883473b1a3f39cc93ec7fda22a178788126c5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0904000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G0904000.query.fa": {
+      "bytes": 1073,
+      "sha256": "68f023755272487c41cfee6a7ab9e97d492b45b81393d5e2b20a712adc99479d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1200700.genome.fa": {
+      "bytes": 12283,
+      "sha256": "e2ee6fb5b7a92168d204c5d86bfba6b09a7acbdbd6f9bd34bd84f1be8f53b54c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1200700.hsps.tsv": {
+      "bytes": 1002,
+      "sha256": "a9068aaca7c28e0e56e218109429518bd7be3d6471a6a8b9bfe3e421856266f9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1200700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1200700.query.fa": {
+      "bytes": 1320,
+      "sha256": "9b9274b3a130fa1ca8b1dcd3a904bf98b9f147446603ce1a4c146a150c79e98d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1294300.genome.fa": {
+      "bytes": 11800,
+      "sha256": "e4358389ec87ba25d0794afc1861222f522d0228e704d41ee2fff5ab26baa3d5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1294300.hsps.tsv": {
+      "bytes": 192,
+      "sha256": "8f934f19c9fe7585195b87c0e94f20077a53c7e20fce0b9cb64275b706f7f577"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1294300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2A03G1294300.query.fa": {
+      "bytes": 1251,
+      "sha256": "91ebe4ab27ee0db1785df594259012ba4b24ff65918a79fb44e07a602f2487f9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0251900.genome.fa": {
+      "bytes": 11476,
+      "sha256": "bf400edbad701f7ca9bdd22582d5cae9e804ff7b887884d072642d1673309057"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0251900.hsps.tsv": {
+      "bytes": 217,
+      "sha256": "834949a37731c39608ece2ce01d30f4736a6e2a084fc9f3fd2cf73be1cc859c0"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0251900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0251900.query.fa": {
+      "bytes": 898,
+      "sha256": "68755e7c5d02c03d6474e55741daf14027d2eb7d389e3ae9be4627c6eaeaed7a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0280700.genome.fa": {
+      "bytes": 11982,
+      "sha256": "d25a9d6a9feb0aab7569c17d283b1a2dad96ccf0c9ce7aa99fac8762263290e2"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0280700.hsps.tsv": {
+      "bytes": 505,
+      "sha256": "cfbb22ff3e834fec709de342c419a52ed593737272ca2b60c02141d5d79d84b5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0280700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0280700.query.fa": {
+      "bytes": 1088,
+      "sha256": "da0cda5ff79dc9b2b30d4699552f08c7966c0cb858bf6f92a44d5b4bf55a7f06"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0281500.genome.fa": {
+      "bytes": 13807,
+      "sha256": "2dbf86c08d97f0c0a58fce7780cc361a39ab83b7e53c5f24f559eb3c189e6d4b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0281500.hsps.tsv": {
+      "bytes": 788,
+      "sha256": "639debe1785d27906235289003d4106f1d608d0afb6b9e80f2822012ce1b2ac7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0281500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0281500.query.fa": {
+      "bytes": 1152,
+      "sha256": "4b1a577b7d9c2efca6dd561e84de052ebe81145872f47bd379c0c90e8be76632"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0348100.genome.fa": {
+      "bytes": 11418,
+      "sha256": "6b7294f3b9fdac309bbc69660b22788ba9c4102e99c906e63eabfce452c68944"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0348100.hsps.tsv": {
+      "bytes": 139,
+      "sha256": "3efa64e189ec2017c476f5e2f0e09fbcb609654da629a0fec567e5e1cb9d861f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0348100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0348100.query.fa": {
+      "bytes": 425,
+      "sha256": "143120f3570b0febcde563184a85ace0077601a57d2a5fc3424e6a22240477dd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0955700.genome.fa": {
+      "bytes": 14913,
+      "sha256": "23e105906b9bcce1017a891752b0a44464e6f6043998de1aa186b1f94d814a9e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0955700.hsps.tsv": {
+      "bytes": 859,
+      "sha256": "0555e673f406b5bb4c5f0e730e458f535cc407e2c85b5d70a31b5f23394b3a4c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0955700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0955700.query.fa": {
+      "bytes": 1316,
+      "sha256": "11ff0dea610d86f92f11ddca926643a62cd95105d8fe9e54b502468857a2787a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993600.genome.fa": {
+      "bytes": 11932,
+      "sha256": "cdda36621797112340af1ad5f9f58abcd16ba676d3cce33f2cba15fb72e881ee"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993600.hsps.tsv": {
+      "bytes": 954,
+      "sha256": "fc7f5e343f49454602f3c2979ff952bc08ec3cc60bb10bd228923b6b653286ec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993600.query.fa": {
+      "bytes": 1359,
+      "sha256": "db70f28d8ef4978becc839c7a63524935a31446e8b0ac6009ea15f2ff6add522"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993700.genome.fa": {
+      "bytes": 11813,
+      "sha256": "619473e6f542967a0d6e5cd841a22ff19c57941345178d35b3b5f7a7e6478eb3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993700.hsps.tsv": {
+      "bytes": 863,
+      "sha256": "0c246407ae3bb7010fe297ed5f998f0d061ed5812ef48acf25901f10aa5ca568"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993700.query.fa": {
+      "bytes": 1274,
+      "sha256": "2504151f7b15db07d4f09c37ddf9217b70d18d982ba1a818acb8d91f9ca19acd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993900.genome.fa": {
+      "bytes": 13410,
+      "sha256": "7bd551368aa0f8794d5feb0484c24d609341a923cdee854a55356791c520d33f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993900.hsps.tsv": {
+      "bytes": 938,
+      "sha256": "0e0ddde7c9f01f6f993660231c613a81eec6436ad75da8f9fe66e41d69a8d422"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0993900.query.fa": {
+      "bytes": 1023,
+      "sha256": "fe31039fae5acbd578799164dca5863841fb86ccd0419fa62445a05decdade83"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994200.genome.fa": {
+      "bytes": 11217,
+      "sha256": "20ac09eb7215a12523c424d35de903db5b886d3b2ddaeba8ba319d0299fbfdbd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994200.hsps.tsv": {
+      "bytes": 411,
+      "sha256": "070015f1f02fef71344307f2e9b0a27d1da5d8d34e183e1948d209e89684bde4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994200.query.fa": {
+      "bytes": 522,
+      "sha256": "8a54026d59dd49f6885dd0453d4b22fca26bdd636fe2f527c778893d2bb65fa4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994300.genome.fa": {
+      "bytes": 11954,
+      "sha256": "7bedb404738d76aaefca04b84b10d0f540be05e7f453ea28d44e9cc8452b4929"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994300.hsps.tsv": {
+      "bytes": 1451,
+      "sha256": "0bd7f09c0a8afc478fcb9de055a83a05562a60b80266cb466315bdd3db354335"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994300.query.fa": {
+      "bytes": 1017,
+      "sha256": "ae0d6f05f815dd4a1da817815e560beab6b2a35a065ddf58e1e4e3b0bf515ec3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994400.genome.fa": {
+      "bytes": 13808,
+      "sha256": "273b44e6ee5e63e887ad4d9f4be70df9c609e693eb8a536102c6c42eba4e35b9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994400.hsps.tsv": {
+      "bytes": 1514,
+      "sha256": "78c02b9f04b807bc0fd1444bc712791b49ecd41fdfd60867bf9e4d3f9b5ebe5c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G0994400.query.fa": {
+      "bytes": 1044,
+      "sha256": "ee8b6b448b34aa0ae32242dca5f05e5a02b450e0449e53c27d85774b5d4cbfbc"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1369800.genome.fa": {
+      "bytes": 12582,
+      "sha256": "f105dc24af2324835cb247d32b321db9694af9ae54f69814cb9628d23e313171"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1369800.hsps.tsv": {
+      "bytes": 641,
+      "sha256": "dc97e4c8378976350ab6bd73d48f5411172a63768a32d9298f9fa30e499d2089"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1369800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1369800.query.fa": {
+      "bytes": 1010,
+      "sha256": "f2caef852898a25b305220a1a5c584f61dd8cf1fec08b0c6473fd0115db76693"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1485200.genome.fa": {
+      "bytes": 18625,
+      "sha256": "384bcc9181747d35f558c89858409ee9f1ea0cd1a099896bfbda07dbc0d86c88"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1485200.hsps.tsv": {
+      "bytes": 631,
+      "sha256": "f83f63e5eee0a67e0ada9510aee47daa179e330232b7d54b9e3ded5668add9e4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1485200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2B03G1485200.query.fa": {
+      "bytes": 1251,
+      "sha256": "dff03c525bbfbe9dec674f28c4574cf58f030d23473a3f2b6457a6775574381d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0178500.genome.fa": {
+      "bytes": 11564,
+      "sha256": "3bd6e63277504e6819ab482e9ddf4129dfbbb19dad0e5949f38e5311e4720619"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0178500.hsps.tsv": {
+      "bytes": 142,
+      "sha256": "a0034c2a2a4f6f9ace9e31cae4873c73420befa42003fcf67b1aee5eebec0155"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0178500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0178500.query.fa": {
+      "bytes": 665,
+      "sha256": "e443673947c41e9dd845451ccaf07bde68d012d70f48472e5419a911984bab39"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0209500.genome.fa": {
+      "bytes": 21580,
+      "sha256": "bff5a152c6911a55c848c6d4e02c9ef318e4f9f6013200cae979536097eb2df6"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0209500.hsps.tsv": {
+      "bytes": 518,
+      "sha256": "a4bb91580964a50e560a20c40d96901519ab18fc31656b0e3fb5ffa095e69c91"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0209500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0209500.query.fa": {
+      "bytes": 1075,
+      "sha256": "4e77e0acc8263f4db584545cf0f4c3f522ff881ec42af48eb90f1aa5b31df959"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0210100.genome.fa": {
+      "bytes": 13041,
+      "sha256": "ca45cd958b41a441c4d06d9c1da90d8959a677586e174f43897b19679a316a6e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0210100.hsps.tsv": {
+      "bytes": 1229,
+      "sha256": "8bae478d754a095f4e8fddb48b35ee52c59eebae43bcebcc23cb3bc2412061c4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0210100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0210100.query.fa": {
+      "bytes": 1152,
+      "sha256": "8e31e4864418ee94c203b61b7935dceba63e0b4bcfa5850355e85678bb186201"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0644900.genome.fa": {
+      "bytes": 16211,
+      "sha256": "4d67d151c682a17cdf2b60fb4084eade4b020b2ec03d315d2e134234ff8d0a03"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0644900.hsps.tsv": {
+      "bytes": 1293,
+      "sha256": "1c450f9e45268dd87e811f7bbad6f2b57aeed45468a45fccdb9d5c7bf715589a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0644900.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0644900.query.fa": {
+      "bytes": 1033,
+      "sha256": "c95b6c86e16303e7bda32a6dbd32fdb03cb1fa2ac1715a1a432053490e03fdd5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0657800.genome.fa": {
+      "bytes": 12158,
+      "sha256": "80218afca860614e8d1c4715ee8d1c6be9135d2291639fdbdc0ca949d5e5e4e7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0657800.hsps.tsv": {
+      "bytes": 2726,
+      "sha256": "ab56682d8dd17e65836de1ab652ea5ec592c8dec7ae769f48e8c394fcf0ce77a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0657800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0657800.query.fa": {
+      "bytes": 1463,
+      "sha256": "13492e691658113f93895323f1956750bb43ff7aef043a6b1b6f89c2c22205a8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0802400.genome.fa": {
+      "bytes": 14698,
+      "sha256": "84cffda5d57808b5fb3f3afd7efec544d2d9e9a1daf2c3e3578ea668a9227d60"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0802400.hsps.tsv": {
+      "bytes": 645,
+      "sha256": "cb386dab58dc5d0960718c4347f6a97c1faac4cd961ea6b45c2dcb371c1c26f7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0802400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0802400.query.fa": {
+      "bytes": 992,
+      "sha256": "a2d724c035f6cb665b0454a201144da11cf076eba42a1dff789c1f35767bbb14"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0841800.genome.fa": {
+      "bytes": 11704,
+      "sha256": "5e47a75be38866ad70e7cd638305f8d10f3e54731ee10490ad1ebf01ed7681e9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0841800.hsps.tsv": {
+      "bytes": 579,
+      "sha256": "3066cadd0ca0e1dce4bdaebd6e6e2e7cea51369e4737a4af1b0a81623c41a51b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0841800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0841800.query.fa": {
+      "bytes": 1012,
+      "sha256": "52bc0b79029fccf228101ecd5625fc4d214234359013727e9a0eb31547687a15"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842000.genome.fa": {
+      "bytes": 12371,
+      "sha256": "04450366e0b8f0c44571b7404d5d92731f392008c43118a959c346e0dcd43f03"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842000.hsps.tsv": {
+      "bytes": 805,
+      "sha256": "3f58890c8a77fa030faf58b1c206fc2a60d1968c1192cd336c4cf31887bcc149"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842000.query.fa": {
+      "bytes": 1401,
+      "sha256": "b2cc92fd060bb8d960e6f80cdc0b05abb91e1d309447b9457ece07e0622aaf82"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842400.genome.fa": {
+      "bytes": 11852,
+      "sha256": "a499f853d41902e4816a85f382e86bfcd792520d955495d4d0976164a0987713"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842400.hsps.tsv": {
+      "bytes": 1225,
+      "sha256": "b7342e55be0307535e25ef34b52370aebbf8ebaf92fb8a7480ec2b324a20212b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842400.query.fa": {
+      "bytes": 1023,
+      "sha256": "212e4860dc5228b8abfaf0270658d4c2b2679741355c8b2444658c6fb0a1acf5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842700.genome.fa": {
+      "bytes": 12626,
+      "sha256": "0ffbdc3afcf0b0285306ca8acb799794c1c52c66c68f558f12407491fcc7605f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842700.hsps.tsv": {
+      "bytes": 1610,
+      "sha256": "0ae2a2db281c7d80ee6d1aef0f44cc4290f091bb63b6082c892775986511408e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842700.query.fa": {
+      "bytes": 1348,
+      "sha256": "1446394cf317aa849ad1d42ac002f12621b9cf4d2e437b6433a4f9461a67bf29"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842800.genome.fa": {
+      "bytes": 13151,
+      "sha256": "4b68589268823a9ec6176aa4cc69a6767a142058f76d5c93efb27d0cf3afc666"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842800.hsps.tsv": {
+      "bytes": 1375,
+      "sha256": "aa288f534f4b4d41790b451f349a942f6f928415a14e0a08027dd9aae73177ae"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G0842800.query.fa": {
+      "bytes": 1073,
+      "sha256": "6eb9da5f24e20a2437f5745285a0febddd16c8741c7756b85302fae9b5ab7e8b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1156000.genome.fa": {
+      "bytes": 12787,
+      "sha256": "ffda931eeb2004bfdcce2cb7a39a478df636e824ab043db1c61627ee55344bae"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1156000.hsps.tsv": {
+      "bytes": 571,
+      "sha256": "35c8583b0e12b0b6385071e32c20eff22632a2fe13d159125b248d6cb80b7f1b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1156000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1156000.query.fa": {
+      "bytes": 1010,
+      "sha256": "6ea885fe9c34eab37f052fe07e5e00538e604572b2b8c334647959535d7fd2d0"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257100.genome.fa": {
+      "bytes": 11789,
+      "sha256": "6f3f1cbad48c7b8845bb10a14316d62feefb8f1a289077d60703ec7c065b9d8a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257100.hsps.tsv": {
+      "bytes": 188,
+      "sha256": "ada9065a8538a9bffd070676d876c6230bb3a1d37d27dcb8bf4ea35dddcae40b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257100.query.fa": {
+      "bytes": 1251,
+      "sha256": "34faca3ce34125a1eba2eb486ae119db7ee1efa6823ad3f00b82bfdf267b99c7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257500.genome.fa": {
+      "bytes": 10964,
+      "sha256": "5fb286d6bbe6cd8bc54f20ef3c00bae904e7b787331156c481ec99a79c40d02c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257500.hsps.tsv": {
+      "bytes": 264,
+      "sha256": "06c0c7fd02a586cd99d1fd648f7baaeb78a0d4857aa3b507933edb2aa1abc0b8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS2D03G1257500.query.fa": {
+      "bytes": 681,
+      "sha256": "a9b7922045b6029188c3ff2379fd599c65e1e44a1dc24c8bd0dbc765eb82f1cf"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0170100.genome.fa": {
+      "bytes": 14570,
+      "sha256": "801e87744f1ce3695ff3689719529067742bb9dc81606b0dbdd7fb888b8215b7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0170100.hsps.tsv": {
+      "bytes": 1499,
+      "sha256": "5b62a927b60ccb617346be68b461f08aa3d2970b4dae75bb2dbb6aa9059e7ce8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0170100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0170100.query.fa": {
+      "bytes": 1323,
+      "sha256": "2cb074a30f2b5a35f26702f9b602048b995958729dec372bd1249ca8b068ac7f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0351200.genome.fa": {
+      "bytes": 15323,
+      "sha256": "7bb22cef7beff4f43c88b47946068431ad2f11732c72cd30fb6946d926372820"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0351200.hsps.tsv": {
+      "bytes": 1401,
+      "sha256": "cf2bb3e9e5a7fda1766576965ec52ff91ee9c75a89f4b8dfe4d34c0ff968d695"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0351200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G0351200.query.fa": {
+      "bytes": 1576,
+      "sha256": "200e18ad178ac099d00e56111adc878e0ebef8bd12fe835004534bfab74c4452"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G1031600.genome.fa": {
+      "bytes": 13069,
+      "sha256": "fc13cf61c3c6aa019da91833bf4ca073f3006e276b9d2b0477c14925654aa754"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G1031600.hsps.tsv": {
+      "bytes": 650,
+      "sha256": "7723a3e61935da948783105011497589eaf2c9d2db7ac1b7d7b6e15e4a63a606"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G1031600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3A03G1031600.query.fa": {
+      "bytes": 1054,
+      "sha256": "88a2d74a456dbb490d0e2398ded096809a2ddac4412b7b2e369244a743b09f3e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0214500.genome.fa": {
+      "bytes": 14972,
+      "sha256": "e8ecc11c08062921e1d69ea5b187631db3a381e861d677e4c51cc8d09d61ff10"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0214500.hsps.tsv": {
+      "bytes": 1725,
+      "sha256": "c67d06ac78c286235b348c35895ecd091b7996f6c5620a12adabe3616ad3edfb"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0214500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0214500.query.fa": {
+      "bytes": 1294,
+      "sha256": "77f63f3385256750abb90eab09b586845af74ff32edf3ca10e837ec17926b8d4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0428800.genome.fa": {
+      "bytes": 14799,
+      "sha256": "1eebf4f82a3cee39c1f6984abef8d83e90a0882e19825166edf29ce8a553e5ce"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0428800.hsps.tsv": {
+      "bytes": 1100,
+      "sha256": "76f355e7fa88eeface8629250b4ba30ecc8009b32dbc83b111b29dbec4bea268"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0428800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0428800.query.fa": {
+      "bytes": 1623,
+      "sha256": "bb9960ed036d9313e865ec63ef94288bc3fcca4ed7a46978cd6672825473eee9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0535400.genome.fa": {
+      "bytes": 10517,
+      "sha256": "be42b0b29f6845ac73495f6793479784c8ac0c2a08043fb8d54e3e0f8c07060a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0535400.hsps.tsv": {
+      "bytes": 139,
+      "sha256": "e56992da010e6fc0d0e283dbbd5a45418f9d38e7ac458f05466b50b12188c5dc"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0535400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G0535400.query.fa": {
+      "bytes": 481,
+      "sha256": "5683abd0c898b5ec4d250f9b47b8279fd7790c3bf9acc59fe66aa87eb547f8e1"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1073600.genome.fa": {
+      "bytes": 13821,
+      "sha256": "82d0f5384b1e4da6f945e71689ef569a2e815ccd11f09f0eb6577461ba807221"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1073600.hsps.tsv": {
+      "bytes": 461,
+      "sha256": "3643a9b565d3a2c1b93c00d8890b1b74c3c923e18c32950af9132a5e92b1aa65"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1073600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1073600.query.fa": {
+      "bytes": 403,
+      "sha256": "f3a755161f0ccb1c18a49de82eaf20286a0a4e58675e5577dc2e79ac60cc4462"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1181400.genome.fa": {
+      "bytes": 12034,
+      "sha256": "b7c9582ee5c5c61a76bd8de3b5b1284c0bf7b84d5f7bc0b11783495a5e71f484"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1181400.hsps.tsv": {
+      "bytes": 649,
+      "sha256": "3458595ef693fe2dd440dc881a745a392489fb12dad7a9e565abb447bcf9efcb"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1181400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1181400.query.fa": {
+      "bytes": 1053,
+      "sha256": "1a9c9956a53c745bf404bcf1d8723848661dd5fd36e5ce713235ed861ddc0628"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1359700.genome.fa": {
+      "bytes": 10995,
+      "sha256": "d9e1e76c4f6839326c43fdcaa70430ac76aabee7deb9946d3851fcf6a030e7d4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1359700.hsps.tsv": {
+      "bytes": 138,
+      "sha256": "aa3b9b6bcb4c236075d00d75e6eb794589d5a082cb0200f52d7436054ef57819"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1359700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3B03G1359700.query.fa": {
+      "bytes": 529,
+      "sha256": "94655e314b87196ece29c20676bff600ffe24f26ae92a28a6f3aad7c323d6409"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0342600.genome.fa": {
+      "bytes": 15554,
+      "sha256": "35a14dfc8c1be900e0ff66fd935c034c54a852a5ad1cacd6932dae23c55f616c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0342600.hsps.tsv": {
+      "bytes": 1701,
+      "sha256": "897d1301cd7ec907c0486dd0ad26ecbae354f579ccf8b45f8efc53bd284f4ccf"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0342600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0342600.query.fa": {
+      "bytes": 2157,
+      "sha256": "74957f5cbce35fb86a5ff8bf3ddd4664f20de45c99cbf0780ffa26d0f49fa09c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0959800.genome.fa": {
+      "bytes": 12014,
+      "sha256": "897cfff5e00442da08155a1523dad5bc7a66c0a57c3e22b5a6d516acc422702c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0959800.hsps.tsv": {
+      "bytes": 650,
+      "sha256": "45fd94715164d99eeb398e8e2b008f51dbd91edbda99bed95c22798581a2f178"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0959800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS3D03G0959800.query.fa": {
+      "bytes": 1054,
+      "sha256": "6596b09449a96df86db76ab3bb972d0c35907f4b987d7099c1cd5cc71fd23d02"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0236300.genome.fa": {
+      "bytes": 11636,
+      "sha256": "83ab523b920ad2aa273627c1dd538a74799c83324136eee5a7c8895952cf5739"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0236300.hsps.tsv": {
+      "bytes": 203,
+      "sha256": "1033e966925fcb9850049e968aad77859ed262b61a45aa1b7f948e33096d636f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0236300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0236300.query.fa": {
+      "bytes": 1038,
+      "sha256": "e288d6215c734f5440fb1c4441be90ebaf884c03d8ff7488972a7a64b37449b5"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0797700.genome.fa": {
+      "bytes": 12324,
+      "sha256": "ccd568fff97b5983352544c3e9f9a6e71c7f32888ffbe720d27e3ac2bc46c913"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0797700.hsps.tsv": {
+      "bytes": 1638,
+      "sha256": "d8461733277669ea693fbb2f88b3407fa3715ed8b9cd435b2c6975e82b19bfdb"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0797700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0797700.query.fa": {
+      "bytes": 1441,
+      "sha256": "f7db4c472d4beea445f0ece8004c4fadbf286cb1e74e4df73b5ca7af57060fb8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0851300.genome.fa": {
+      "bytes": 11273,
+      "sha256": "8c9c7df28cb70b15b623504bc2711fbf4a67ee532d758f6cd8be92da69460a6a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0851300.hsps.tsv": {
+      "bytes": 337,
+      "sha256": "5487a862e0f2f64f747bf0cdc2052f016fcd51586ffcbc99f0929d8bf74b5ab1"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0851300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G0851300.query.fa": {
+      "bytes": 291,
+      "sha256": "4723f2701653dc41f4a7a4bd582bf7b93fb7859589f878204a340c6cea3f2761"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1066400.genome.fa": {
+      "bytes": 11786,
+      "sha256": "5941c8a28e5b9f8b94c8998f047521b1b80c8b60f933da53ed00ea1da48f7981"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1066400.hsps.tsv": {
+      "bytes": 648,
+      "sha256": "7544d7c88e67313c346f7e679e713fe97b6656c549094a9669a6157556c40e9d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1066400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1066400.query.fa": {
+      "bytes": 1176,
+      "sha256": "98b78f9ca2a847704bfd571a716be668c0e073fae785cb1b00b0e959447f20bc"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1238700.genome.fa": {
+      "bytes": 10650,
+      "sha256": "d185e649f75c9e5ada9110672a1477e5a2622babaa6d3cc8d715716d1859b3a9"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1238700.hsps.tsv": {
+      "bytes": 137,
+      "sha256": "989472c10aa108a2b08773c31f3c4940e2606a2dde199b6b199049fb55c0b069"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1238700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4A03G1238700.query.fa": {
+      "bytes": 481,
+      "sha256": "6c510367cae6a13b1a34b027a3c0688e745a6141dc817cd0de0d87f0cac6bf6f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0531800.genome.fa": {
+      "bytes": 11390,
+      "sha256": "f138d4e2b685043930897b6b3913d4a6d4d84a25a4c1a011d999a5ed7fe3d333"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0531800.hsps.tsv": {
+      "bytes": 206,
+      "sha256": "a207f59a3de86520a43a7ca0c83bd787976c07f4d64cf6aeffe7c72071eadc71"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0531800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0531800.query.fa": {
+      "bytes": 1042,
+      "sha256": "052c1c997ad337c068bbaa60dc86aa3f2dbd0052a90a555fb7c17f417b215d68"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929300.genome.fa": {
+      "bytes": 11834,
+      "sha256": "2ceba76b0b57ce285c1e18faa59d0c58bf1e71ad20b0d7119c76426c428e879f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929300.hsps.tsv": {
+      "bytes": 714,
+      "sha256": "0e3f13de40d6239564b27315f4fd603ec4b73d4c49fee25c4e6b694075d4655f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929300.query.fa": {
+      "bytes": 1139,
+      "sha256": "d9a0a6c93d347d3a10ff3cff6593c2049a2201d834383ad5e8c9b3a85939a5ba"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929700.genome.fa": {
+      "bytes": 11945,
+      "sha256": "f22b515491b5a7100f3c8945440d6fbc916b55ac5ec5b9c731c0d09aae53c751"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929700.hsps.tsv": {
+      "bytes": 722,
+      "sha256": "6f06a91674afa0a6b88a6a6f2f4d9034925c3dc20299be3f4b8537098d09a823"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0929700.query.fa": {
+      "bytes": 1139,
+      "sha256": "f096a645cc6d96938c2a6040a8b740a04711056e728a2f9bcff6d43366f89b97"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0930200.genome.fa": {
+      "bytes": 11559,
+      "sha256": "1a3833f77f521386ad6898533d1231a9583a1173ca354f0f06620878d2ae61ec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0930200.hsps.tsv": {
+      "bytes": 722,
+      "sha256": "00ef6ac27772d8dae7220c32e21c198a7daf82f7dfc2257e2243082a41181116"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0930200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4B03G0930200.query.fa": {
+      "bytes": 1150,
+      "sha256": "fba9a25915d1ba9f1942bdb56f8303270c450073c000261b60ef302daee4148c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0097500.genome.fa": {
+      "bytes": 14805,
+      "sha256": "0f8780fa4abf82b3a7e36518354e50b436d62494d152b31ca18d6d303490ad4f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0097500.hsps.tsv": {
+      "bytes": 2864,
+      "sha256": "9f5b1fa5104414908ab1660c9eb5a2146f084f91eb9b626b68d8f156e834424e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0097500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0097500.query.fa": {
+      "bytes": 1575,
+      "sha256": "6f0736d3079ab768461c3b9e9214e31c2d4b550b10aa18d40e94b8f75268afa1"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0471700.genome.fa": {
+      "bytes": 11678,
+      "sha256": "048c88af74deff84a2cca31027edbb433e152ec77253486708698704c6679263"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0471700.hsps.tsv": {
+      "bytes": 206,
+      "sha256": "3d8d927213b2e75736ea391277accbc6820158b503e0d585b210e2af9bacf5b4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0471700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0471700.query.fa": {
+      "bytes": 1042,
+      "sha256": "f2a5d6e4f0b21c56fb0a21dbfe363ce134c378bb7c5c6db1fe8696fafc837caf"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814300.genome.fa": {
+      "bytes": 11951,
+      "sha256": "a277a59c28ff58ebdb3f7da42a865322946cab6078081371eeb1a4a2b84ae536"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814300.hsps.tsv": {
+      "bytes": 635,
+      "sha256": "6ca97784dae3414c97b9dc50bace5db65f8d524d04094b940b30c05188a2da72"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814300.query.fa": {
+      "bytes": 1150,
+      "sha256": "537ced4887ad4ca7c10539c6ae9cde2366e22acc168dfa9591da18afa7a8aabd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814500.genome.fa": {
+      "bytes": 11848,
+      "sha256": "68ba9e0f7784f17fef539a9d3a06d7056e8e385676475cbea0c8384f1fa8baa8"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814500.hsps.tsv": {
+      "bytes": 430,
+      "sha256": "887723140989470bf6cd9c703c9988493bac3e7771c33480a42529128e1d94fd"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS4D03G0814500.query.fa": {
+      "bytes": 1131,
+      "sha256": "318fdd0d396f2cbf99cb404c443e27b6ef1207407033dd08859197adfcefc2f7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0446400.genome.fa": {
+      "bytes": 20560,
+      "sha256": "47b5544a5fb76ded6528da38b51ade2f66002334dd1b1bbd27504d454ea5fee7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0446400.hsps.tsv": {
+      "bytes": 1080,
+      "sha256": "be2d948ee9158a77ebffe718ef845fc55dee4dcf0d426e31c2afda2bc135503b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0446400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0446400.query.fa": {
+      "bytes": 1051,
+      "sha256": "c4b568c6540a417ddac2ffb4a97da2aca02c3246dde40b5cb0e3e6f0b5c96d06"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0491100.genome.fa": {
+      "bytes": 13183,
+      "sha256": "09a8ddc1721ec1ab8c015f68bdd4a31ce0f4d31a91e91970e736cd0628a1d76c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0491100.hsps.tsv": {
+      "bytes": 826,
+      "sha256": "ff5b5d6fe54281553373a8bfe8c7073866dee3fcf84363591f27bf1f7927c7af"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0491100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0491100.query.fa": {
+      "bytes": 792,
+      "sha256": "7413841d5a4f8fe8876dae4346679fb5ae83df1de84b479494d87ef3f3ff19ba"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607100.genome.fa": {
+      "bytes": 22239,
+      "sha256": "5fc9b7b2b185790e6af02a108a5fd2e9e987473b95175047df29a7c085c17690"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607100.hsps.tsv": {
+      "bytes": 4059,
+      "sha256": "dd0cf4d803c692f251af0c800e670177fb249a2e5f15a213522862af6a7bad25"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607100.query.fa": {
+      "bytes": 2057,
+      "sha256": "1d4141086693c119621bcb855f2c300666dd2c20d437eb26f71bb3309c9f4972"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607200.genome.fa": {
+      "bytes": 21745,
+      "sha256": "4384311506035554b6c872a46748b45842ca0d2536584e14dc887e76ae480354"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607200.hsps.tsv": {
+      "bytes": 4041,
+      "sha256": "8d11c2fb0a7b04a833d6e84812ac182a5d2bc5b7bd01716e2e39569477169802"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G0607200.query.fa": {
+      "bytes": 2105,
+      "sha256": "fab544b3484c0498b4176dc4af9d4f956729dd85eae88816a857ed341036073a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1091700.genome.fa": {
+      "bytes": 12741,
+      "sha256": "db79acc0595e5ea6c5c68eb856f2415bd96beefbc3626c0b69e8c0fc59a8b1e0"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1091700.hsps.tsv": {
+      "bytes": 890,
+      "sha256": "b876501a37e93530ea63fe4bc7c91d9691bde535d0fccab9cfda0fb3706cc6e3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1091700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1091700.query.fa": {
+      "bytes": 688,
+      "sha256": "99f6a9ab0f390f9b7a55a1e43912e1e3054981344081a9e89bb94c113a8bc844"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231400.genome.fa": {
+      "bytes": 11954,
+      "sha256": "ce3d09afec2db66859fb931230e2e0442639fc2debc03ca81ae82b00c83f4ca3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231400.hsps.tsv": {
+      "bytes": 361,
+      "sha256": "a9da25d393f957db9a38ed3c3f27395cdd86339b36e56d87a6f04e7976a72564"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231400.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231400.query.fa": {
+      "bytes": 1146,
+      "sha256": "7c49683529be30fde510672f18c75096e7f2a5def7ce0b18568ebaf4c4f93c70"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231600.genome.fa": {
+      "bytes": 11908,
+      "sha256": "3506cda0076395d1d57c565fb5368b89c00647b469b2da5e00521aaf533d5934"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231600.hsps.tsv": {
+      "bytes": 735,
+      "sha256": "dcf2530551e9325361c3ddaeab9118a4ab724dc2cf44f92d3d37d6ebde18b402"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5A03G1231600.query.fa": {
+      "bytes": 1139,
+      "sha256": "f47f935f9af8bedd85dcf01925d5b9cd836d754885f9c28b4919a7c05dfcbb48"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0493700.genome.fa": {
+      "bytes": 14936,
+      "sha256": "d321be94fffcfda0262af1130645330c31d8724b5e7b191508ac29541f9bd61a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0493700.hsps.tsv": {
+      "bytes": 827,
+      "sha256": "e0ec136e940de641be050ba1a00d15ada589dffdc1653a903c64f10a551abef4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0493700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0493700.query.fa": {
+      "bytes": 796,
+      "sha256": "eb8391f2ddd7d0a473d11dd50145e4e8962ba8fb234b4f959811f72b9cc16f08"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623600.genome.fa": {
+      "bytes": 22304,
+      "sha256": "66a55b3996e4f0435107900bc8be16b348f88dc4a4333ac3073b50d0d14e5b78"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623600.hsps.tsv": {
+      "bytes": 4839,
+      "sha256": "8158fb8b625b2452710f434037d11822c9d8c00b643784a43de52ae36e60ff3b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623600.query.fa": {
+      "bytes": 2689,
+      "sha256": "fb0803f2ee8625233fd56c597eca7388c8ff578f929281eb96d1ca7147bd8af3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623800.genome.fa": {
+      "bytes": 29495,
+      "sha256": "a41bc8bbc399df121008293b6c7fd1a6394d724309a450f6492de6bf3c7b9a10"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623800.hsps.tsv": {
+      "bytes": 3215,
+      "sha256": "052bc90c0133899c4ef767b1285e2ef638157fa191a3fad76d0d3c406ec004f0"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G0623800.query.fa": {
+      "bytes": 2057,
+      "sha256": "73cba3b9c20b25841805e41f4169fd4b1375a66135d5a63d2f9ae547ed212b1c"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1132100.genome.fa": {
+      "bytes": 10517,
+      "sha256": "50895cf6754cd834a5e3b56b9e3027ccb929269e14319046f0e26c3b8ceb7d6f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1132100.hsps.tsv": {
+      "bytes": 139,
+      "sha256": "70e03c19d63071455cc026092fd5fdf5cc2aee03c42747726eb5badc5f7904f1"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1132100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1132100.query.fa": {
+      "bytes": 481,
+      "sha256": "b82398f3993097c850bbeaaae4830c8f8e101c1bfd7009c004d299f5424f0420"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1154800.genome.fa": {
+      "bytes": 31375,
+      "sha256": "b38a847a9a5477ecc19882705fc86fb275240f583f1c95608fd884185fda966a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1154800.hsps.tsv": {
+      "bytes": 1372,
+      "sha256": "723ac848aef574f4bf189d6e27b6d48fc644aff4d9bec33635873ce8f9ca8a9b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1154800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1154800.query.fa": {
+      "bytes": 628,
+      "sha256": "a6a659040505c3f7fd1540ebe5c7aaf45f21a90f317cda495180e0f02856f05f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1332100.genome.fa": {
+      "bytes": 11546,
+      "sha256": "79c31c3634c3abc21e5f33de2307fb4a691485cb8672e4cbce7649d047f6431b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1332100.hsps.tsv": {
+      "bytes": 412,
+      "sha256": "26e2f93bc6ef2994a6e822750e0cb3128e8c1939c609c370699d8dd75ac8b3a6"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1332100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5B03G1332100.query.fa": {
+      "bytes": 334,
+      "sha256": "0885527639084a191980654d0194e2a977b85e1f955aface22cbc12d9f001697"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0456300.genome.fa": {
+      "bytes": 13192,
+      "sha256": "1812daf42769b9f3d97aa3de9011d7ddc30b6d803492f6eee5ceb53097d7fd11"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0456300.hsps.tsv": {
+      "bytes": 749,
+      "sha256": "eaf95d0a3be943fe61d0486894cd0f3800cb192dc57a52afb16e1ee8c4125320"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0456300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0456300.query.fa": {
+      "bytes": 796,
+      "sha256": "70726e4175245a2f5ee64ccc495ffd42e9e095a0e0caa9257b039f7512c3c0fe"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570000.genome.fa": {
+      "bytes": 22549,
+      "sha256": "99204c4aea8b671c2e9faa4fa0332f0382c4a13bc9b43a60e748ef3bcdb27cb3"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570000.hsps.tsv": {
+      "bytes": 3770,
+      "sha256": "f8ff25d0407ac572ec9ad834b7a6ecb92772022329ebf87ee47be0d9ae0e7465"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570000.query.fa": {
+      "bytes": 2051,
+      "sha256": "acc8e33031e30ff43f095e37889c38bf20bb689e7bc9c6289974eda364e46a55"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570200.genome.fa": {
+      "bytes": 29341,
+      "sha256": "37f236c2cfd3f76a74ce77a7d2df83468d71526f7a92e7d60ff81ec564a65294"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570200.hsps.tsv": {
+      "bytes": 3421,
+      "sha256": "bf2d7993348ebab36bc2369f14bd3461c547775f84774e5ed67efc030421da03"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G0570200.query.fa": {
+      "bytes": 2105,
+      "sha256": "f1df071ebf6fd6dd9ab1792e2ca38c021eabb6c5b6dcf9fe2f8297e86dbe7918"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G1169300.genome.fa": {
+      "bytes": 12034,
+      "sha256": "1dcd5ca3c0b27ba60db8528c1fbfcd5fad7ea4a4f820fe9567a4897dfef787f4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G1169300.hsps.tsv": {
+      "bytes": 444,
+      "sha256": "d9913d0b622a2ba2272c7863df65f99f3c99b24d18342e06f2252e203999b8ec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G1169300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS5D03G1169300.query.fa": {
+      "bytes": 634,
+      "sha256": "1fcb5328c42038971b5b7a6d51c809caf29adce66691d4d5f9ca5c3871f6025f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0042800.genome.fa": {
+      "bytes": 11592,
+      "sha256": "4bc1d6a4bb9c550e4f45b80252b85464e2b1a257b9210012a84ccaf887ff9207"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0042800.hsps.tsv": {
+      "bytes": 295,
+      "sha256": "1011aaccc31439d4793bfdcdedea052d697ad9ed10f6d921d8828f0228ca8d1e"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0042800.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0042800.query.fa": {
+      "bytes": 179,
+      "sha256": "89b5a5477bbaa292c15c1785f61a79f95dfec9d3c2cf0c8ac5daf245df2f7c81"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0597700.genome.fa": {
+      "bytes": 14489,
+      "sha256": "595bbbab77bbfc53efd4d33c15835c04e28fd9169ee68b2a0530e347330941de"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0597700.hsps.tsv": {
+      "bytes": 724,
+      "sha256": "3ef766fffd2169eb8287e6f22ac70d4f58d32504fa332956b9740351045435f2"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0597700.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6A03G0597700.query.fa": {
+      "bytes": 994,
+      "sha256": "0f21051e2407a0eb5e94d226c437971ec26f3f6ac617c47cc9725bc36a5018ec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6B03G0727500.genome.fa": {
+      "bytes": 14218,
+      "sha256": "d25e504f2f4236408244e588a77e32812e6ac3534fbf98a6da781c5189378383"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6B03G0727500.hsps.tsv": {
+      "bytes": 947,
+      "sha256": "6acffe0fbc87662b578aee2ae9b9a7c52cd93d0743dd74dda5ba259ec6bb07f4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6B03G0727500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6B03G0727500.query.fa": {
+      "bytes": 1317,
+      "sha256": "184c413d3ecb0efe5ae87698c3e2023c210151053dcd436893bcf64da4e6f5ec"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6D03G0498200.genome.fa": {
+      "bytes": 14368,
+      "sha256": "6a9ecbb1440066446b502217b37953db6893740853440b23afcba434daf7d58b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6D03G0498200.hsps.tsv": {
+      "bytes": 785,
+      "sha256": "159365e3001f68f71e28d42a6447070a58b3460357f05eb3163650805c3d7ef4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6D03G0498200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS6D03G0498200.query.fa": {
+      "bytes": 994,
+      "sha256": "d97c919970bf7beecb2926cbeae9e8f0d41817fd6e844b6e455be05b62e52fb6"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0264200.genome.fa": {
+      "bytes": 11180,
+      "sha256": "5586a03001b75bfdcfdfc8eab4b883e88c0bf4147fcbc57bf17fd7f3f0fb4f30"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0264200.hsps.tsv": {
+      "bytes": 349,
+      "sha256": "ea52d773741b1bc7ddbf2d7ba2e2effe8707e9a052c45298d7d129ab7a09949a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0264200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0264200.query.fa": {
+      "bytes": 586,
+      "sha256": "55e91015ad8357c9c64f205212da033247080e0ef6cf2701aa2494eeebab448a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0269600.genome.fa": {
+      "bytes": 11682,
+      "sha256": "ed9c6d62631d1a7de03d349e806dbf5ece75588d62ce3a3651182a51e7027e71"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0269600.hsps.tsv": {
+      "bytes": 554,
+      "sha256": "e205975222ad52ba1610f4c21fc5bf9f93aacc8d5f2b382caa548337c8162762"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0269600.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7A03G0269600.query.fa": {
+      "bytes": 672,
+      "sha256": "8067e3b11a7628e3311b07d62acd62936468d50ce44a9a0dbbced8b6dde07d0d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0106300.genome.fa": {
+      "bytes": 11522,
+      "sha256": "3e9754d54374a8d5cabae3539fcaaf4605799db0bef97a387b955dc3dd53c0aa"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0106300.hsps.tsv": {
+      "bytes": 553,
+      "sha256": "87913be1b420bd03c5b614b5ed08906f4a7ea64d9dd9a6003d7ee97e1c872f73"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0106300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0106300.query.fa": {
+      "bytes": 602,
+      "sha256": "b936c218808b64a2ec4dcf30800b996d68754670db494603d86dd243140902a7"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0125100.genome.fa": {
+      "bytes": 12102,
+      "sha256": "7436af9948cf4486e849ae600d6a2591d75916ee7245522a49c2e19d33517048"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0125100.hsps.tsv": {
+      "bytes": 638,
+      "sha256": "609b646dc0aaf55df328cedaaedd868c3100658830831a259446156370b81893"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0125100.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0125100.query.fa": {
+      "bytes": 1176,
+      "sha256": "4a378b5883b4337e6e06e54f5c9bf23fe6bd32719d05494c657e6c70aeaf0a96"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0246000.genome.fa": {
+      "bytes": 10417,
+      "sha256": "1f7efc2c369d97124bb5d52cd672152516cc200a7733ece03accf3cc2d785f92"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0246000.hsps.tsv": {
+      "bytes": 140,
+      "sha256": "e28289c5d4d9872651e1bf1a87bdac8a17af304ef2342f287b4d4eb7b61f684b"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0246000.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G0246000.query.fa": {
+      "bytes": 435,
+      "sha256": "9edffddf92fba459c4263f39e9638cf316d7b9192364367b149745915e2a2962"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1147200.genome.fa": {
+      "bytes": 13517,
+      "sha256": "64a452da5a218a1f02383bf82486a898b61a9ee3538693895ca44949a2c66acb"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1147200.hsps.tsv": {
+      "bytes": 453,
+      "sha256": "61056d16d5558ae37c6271c99604ac9461ff87ef98e62e141cf80fd7f081e27d"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1147200.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1147200.query.fa": {
+      "bytes": 531,
+      "sha256": "73c6954352ea94672b04e42e17d9b842077da6e2cf445905a0f37545e5dfcc87"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1218300.genome.fa": {
+      "bytes": 11831,
+      "sha256": "2ae65f2de7f6d0e81cf0a298ab0587badeacf595c19a7aafb7c9eaf316720e8a"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1218300.hsps.tsv": {
+      "bytes": 211,
+      "sha256": "3d0d53b22fa72de441cb054675fd9513414e4e27c998481cff7d844fe2b0ebf1"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1218300.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCS7D03G1218300.query.fa": {
+      "bytes": 1133,
+      "sha256": "8d2e35411986a0ddd53220c06271430cc950a8ef441315f101cb7a82eb0da4b4"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCSU03G0103500.genome.fa": {
+      "bytes": 11607,
+      "sha256": "8e161d0b642585c7ae4d6ac452fc673b94b52966a6caf87ee4235684f95b3697"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCSU03G0103500.hsps.tsv": {
+      "bytes": 277,
+      "sha256": "fd1b6a181af5962a466ce815fec08fa0e548058c80c7ebd7317e4b23c880aa8f"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCSU03G0103500.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "projects/SDR/phase03a1/runs/model_genome/TraesCSU03G0103500.query.fa": {
+      "bytes": 592,
+      "sha256": "d2c9b488b94fe4c63336d5a13954d7726106d80ece2cad5b16c38399d8fc3f90"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR108E/local_nj_bootstrap.nwk": {
+      "bytes": 1741,
+      "sha256": "a2b6d297caac80178958a2c0fbf9643d3bce69454f3da42d373d6f9dc21bad0a"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR108E/panel.afa": {
+      "bytes": 1441537,
+      "sha256": "951438925e62794a484a2cb200e3d59b68c2d48fe3644a93278e954310d22668"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR108E/panel.fasta": {
+      "bytes": 153684,
+      "sha256": "07a5d8f97968ae64df80f449a315209553a187c288b0dbfdd177609d525c76c7"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR108E/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR110C/local_nj_bootstrap.nwk": {
+      "bytes": 1574,
+      "sha256": "b955bd98aaec3501d25a01df24ede85a21c12134a193cb0bd7b399e4ffc7b5c0"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR110C/panel.afa": {
+      "bytes": 56640,
+      "sha256": "ccd9ec3e79b8364ee37d5acf38a7ef7b5f4db4c26b6b52f92df12df3657e0daa"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR110C/panel.fasta": {
+      "bytes": 29037,
+      "sha256": "11a82b42698eb0b561adb2cd621547f84157cbe18021cad9fb7c47ce1b256c01"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR110C/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR12C/local_nj_bootstrap.nwk": {
+      "bytes": 1671,
+      "sha256": "03b348459e964f93d79fd5d5dd4abea69a5fc2256f49a3dba33170dc8089c563"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR12C/panel.afa": {
+      "bytes": 93945,
+      "sha256": "f3725ada6b0684d245beca1ed6f83c70c7e20dbc9e2cd1485aefe29b04d54c9d"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR12C/panel.fasta": {
+      "bytes": 31575,
+      "sha256": "98a9ddef209dd2350d2f5cae8f047a462d0c39ac2aee1853df3c79621e6a4785"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR12C/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR1E/local_nj_bootstrap.nwk": {
+      "bytes": 1765,
+      "sha256": "a6c9c0c0daf64645cca0c8746028b8129b1739b1e0ba16f1e2c0f20b28d93dad"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR1E/panel.afa": {
+      "bytes": 139193,
+      "sha256": "ddcb4e604d8a2c0fa6b426c174a4f52cc9fb60d330f1bea9cf98d8fd08ab778f"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR1E/panel.fasta": {
+      "bytes": 31935,
+      "sha256": "f71927a567b62f12bc2d9149a72c0822f9cb1a35573fabf6c1014d479cc40d25"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR1E/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR50E/local_nj_bootstrap.nwk": {
+      "bytes": 1619,
+      "sha256": "36d315e64a57a06ee89a1ff6fbdcd5b3a5812203a38ec1a4063bebf3b55c7ebf"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR50E/panel.afa": {
+      "bytes": 59240,
+      "sha256": "181e1b5d7ea2b08737bc6c8e290be987a44bab989400254e42fce06b8d3fafbe"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR50E/panel.fasta": {
+      "bytes": 16908,
+      "sha256": "0a52f42d3d580dd6640b2f025799d8f750a5c6958441a810dbda1ae86cdadf13"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR50E/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR65C/local_nj_bootstrap.nwk": {
+      "bytes": 1662,
+      "sha256": "e69317f1a492329c17254507fdea535fe44e54e194b0cfcc8d0117c47ec6d80d"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR65C/panel.afa": {
+      "bytes": 51849,
+      "sha256": "6ceb1b854ae40d7ea114175e66dcf4cca7da88b607e2a900b088b9906677374f"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR65C/panel.fasta": {
+      "bytes": 23446,
+      "sha256": "115ccb702e755998a501b4be294ef5cfc26f0a5c9544a10a465dbdc0e80a24ce"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR65C/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR7C/local_nj_bootstrap.nwk": {
+      "bytes": 1576,
+      "sha256": "ca10bfd9ca811178d5efaf89548ec0acd592c456d9145ac981b5e7edec59b094"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR7C/panel.afa": {
+      "bytes": 59358,
+      "sha256": "97936919fdf45ef3ec678f3fa9aca72bb24da466cd7ba2495db4c9b6fea0fc27"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR7C/panel.fasta": {
+      "bytes": 23642,
+      "sha256": "cf334869305b5738472e6812bf6d1829a8b2986da354fcc2f4f14df0db509581"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR7C/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR93E/local_nj_bootstrap.nwk": {
+      "bytes": 1009,
+      "sha256": "328f6d5b55fcd659e382c93a5a28c729202a4ab2a89ff6f0c6d508496f99c5cc"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR93E/panel.afa": {
+      "bytes": 26051,
+      "sha256": "ab8065c4801c03caa61767230479063e4183b27e548928d40f14980a94bebcfd"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR93E/panel.fasta": {
+      "bytes": 9428,
+      "sha256": "24dd2e84ecdc09c8847da628452ebcdcdfabf9e05c74ef9254de5fd7a9e9fe86"
+    },
+    "projects/SDR/phase03a1/runs/families/SDR93E/panel.log": {
+      "bytes": 350,
+      "sha256": "aa96564f0d1f3e0092a1d2d458b2c51d59557146fbc430499120b78de9df22c3"
+    }
+  }
+}
