@@ -1,0 +1,31 @@
+{
+   "tracks" : [
+      {
+         "compress" : 0,
+         "trackType" : null,
+         "key" : "all_gene",
+         "urlTemplate" : "tracks/all_gene/{refseq}/trackData.json",
+         "type" : "FeatureTrack",
+         "style" : {
+            "className" : "feature"
+         },
+         "label" : "all_gene",
+         "storeClass" : "JBrowse/Store/SeqFeature/NCList"
+      },
+      {
+         "type" : "SequenceTrack",
+         "key" : "Reference sequence",
+         "urlTemplate" : "seq/{refseq_dirpath}/{refseq}-",
+         "chunkSize" : 20000,
+         "storeClass" : "JBrowse/Store/Sequence/StaticChunked",
+         "label" : "DNA",
+         "seqType" : "dna",
+         "category" : "Reference sequence"
+      }
+   ],
+   "formatVersion" : 1,
+   "names" : {
+      "type" : "Hash",
+      "url" : "names/"
+   }
+}

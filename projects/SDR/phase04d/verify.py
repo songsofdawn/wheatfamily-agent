@@ -1,9 +1,10 @@
 """Phase 04D 输入、运行产物和交付文件的 SHA-256。"""
+import argparse
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
-from pathlib import Path
-import sys
+import json
 
-from base import BASE, C, CORE, OUT, P, R, RUN, SPECIES, emit, git, sha, tsv
+from base import BASE, C, CORE, OUT, P, R, RUN, SPECIES, check_history, emit, git, manifest_scopes, sha, tsv, verify_entry
 
 
 def save():
@@ -35,18 +36,32 @@ def save():
     check()
 
 
-def check():
+def check(repository_only=False):
+    check_history()
+    receipt=json.loads((OUT/"baseline.json").read_text(encoding="utf-8"))
+    if receipt["base_commit"]!=BASE or receipt["parent"]!=git("rev-parse",BASE+"^").decode().strip():
+        raise RuntimeError("baseline.json 的历史提交来源与 Git 不一致")
     rows=list(tsv(OUT/"sha256_manifest.tsv"))
-    def verify(r):
-        p=Path(r["path"])
-        if p.stat().st_size!=int(r["bytes"]) or sha(p)!=r["sha256"]:
-            raise RuntimeError(r["path"])
+    if not rows or len(rows)!=len({r["path"] for r in rows}):
+        raise RuntimeError("SHA-256 清单为空或含重复路径")
+    index,scope=manifest_scopes(rows)
+    counts=Counter(scope.values())
+    selected=[r for r in rows if not repository_only or scope[r["path"]]!="ignored_local"]
     with ThreadPoolExecutor(max_workers=4) as pool:
-        list(pool.map(verify,rows))
-    if git("rev-parse","HEAD").decode().strip()!=BASE or git("diff","--name-only",BASE,"--"):
-        raise RuntimeError("历史文件状态与第 14 次提交不一致")
-    print(f"通过 {len(rows)} 个文件的大小和 SHA-256 核验，已跟踪历史文件与第 14 次提交一致。")
+        normalized=sum(pool.map(lambda row: verify_entry(row,index,scope),selected))
+    print(f"通过 {len(selected)} 个文件的大小和 SHA-256 核验。"
+          f"已跟踪历史输入 {counts['tracked_historical_input']}，已跟踪交付 {counts['tracked_delivery']}，"
+          f"本地 ignored 证据 {'跳过' if repository_only else '核验'} {counts['ignored_local']}，"
+          f"Git 换行等价核验 {normalized}。第 14 次提交为 HEAD 的祖先，受保护 Phase 04 文件一致。")
 
 
 if __name__=="__main__":
-    (check if "--check" in sys.argv else save)()
+    parser=argparse.ArgumentParser(description=__doc__)
+    modes=parser.add_mutually_exclusive_group()
+    modes.add_argument("--repository",action="store_true",help="检查历史和 Git 已跟踪清单文件")
+    modes.add_argument("--local","--check",action="store_true",help="同时逐字节核验 ignored 本地证据")
+    args=parser.parse_args()
+    if args.repository or args.local:
+        check(repository_only=args.repository)
+    else:
+        save()

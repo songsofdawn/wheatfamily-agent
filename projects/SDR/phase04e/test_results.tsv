@@ -1,0 +1,28 @@
+test	expected_exit	observed_exit	status	seconds	observed
+original_commit15_verify_clean	1	1	PASS	0.095	RuntimeError: projects/SDR/phase03b2/config/v03_execution_snapshot.yaml
+original_commit15_tests_clean	1	1	PASS	0.227	ModuleNotFoundError: No module named 'ahocorasick'
+clean_checkout_actual_eol_LF	0	0	PASS	0.036	"i/lf    w/lf    attr/                 	projects/SDR/phase03b2/config/v03_execution_snapshot.yaml"
+clean_commit15_repository_LF	0	0	PASS	1.186	通过 161 个文件的大小和 SHA-256 核验。已跟踪历史输入 51，已跟踪交付 110，本地 ignored 证据 跳过 52，Git 换行等价核验 41。第 14 次提交为 HEAD 的祖先，受保护 Phase 04 文件一致。
+clean_commit15_unittest_LF	0	0	PASS	1.364	Ran 10 tests in 1.127s | OK
+clean_checkout_actual_eol_CRLF	0	0	PASS	0.037	"i/lf    w/crlf  attr/                 	projects/SDR/phase03b2/config/v03_execution_snapshot.yaml"
+clean_commit15_repository_CRLF	0	0	PASS	1.258	通过 161 个文件的大小和 SHA-256 核验。已跟踪历史输入 51，已跟踪交付 110，本地 ignored 证据 跳过 52，Git 换行等价核验 107。第 14 次提交为 HEAD 的祖先，受保护 Phase 04 文件一致。
+clean_commit15_unittest_CRLF	0	0	PASS	1.429	Ran 10 tests in 1.171s | OK
+clean_commit15_local_missing	1	1	PASS	1.23	RuntimeError: 证据文件缺失 [ignored_local] projects/SDR/phase04/runs/Aet.dmnd
+reject_protected_unstaged_change	1	1	PASS	0.304	RuntimeError: Phase 04 受保护文件发生修改 projects/SDR/phase04/prepare.py
+reject_protected_index_change_reversed_in_worktree	1	1	PASS	0.297	RuntimeError: Phase 04 受保护文件发生修改 projects/SDR/phase04/prepare.py
+reject_HEAD_without_historical_ancestor	1	1	PASS	0.104	"raise RuntimeError(""第 14 次提交不在当前 HEAD 的祖先链上"") | RuntimeError: 第 14 次提交不在当前 HEAD 的祖先链上"
+original_commit15_verify_with_local_evidence	1	1	PASS	0.396	"raise RuntimeError(""历史文件状态与第 14 次提交不一致"") | RuntimeError: 历史文件状态与第 14 次提交不一致"
+original_commit15_tests_with_local_evidence	1	1	PASS	0.687	FAIL: test_baseline_files_are_preserved (__main__.Phase04DTests.test_baseline_files_are_preserved) | Ran 10 tests in 0.446s
+workspace_repository	0	0	PASS	1.161	通过 161 个文件的大小和 SHA-256 核验。已跟踪历史输入 51，已跟踪交付 110，本地 ignored 证据 跳过 52，Git 换行等价核验 0。第 14 次提交为 HEAD 的祖先，受保护 Phase 04 文件一致。
+workspace_local	0	0	PASS	1.431	通过 213 个文件的大小和 SHA-256 核验。已跟踪历史输入 51，已跟踪交付 110，本地 ignored 证据 核验 52，Git 换行等价核验 0。第 14 次提交为 HEAD 的祖先，受保护 Phase 04 文件一致。
+workspace_unittest_with_local	0	0	PASS	1.688	Ran 10 tests in 1.134s | OK
+original_real_pyhmmer_GA_regression	0	0	PASS	0.253	test_pyhmmer_real_search_ga_score_requirements (test_phase02.Phase02Test.test_pyhmmer_real_search_ga_score_requirements) ... ok | Ran 1 test in 0.023s | OK
+fresh_model_search	0	0	PASS	3.059	PyHMMER 0.12.3：26 条参考、122 条麦族候选、7 个原始 HMM。
+calibration_output_repeatability_and_counts	0	0	PASS	NA	6 个生成文件复跑 SHA-256 完全一致，122 个候选冻结严格状态为 False
+test_genome_cds_and_isoform_differences	0	0	PASS	0.001	通过
+test_genome_complete_rna_libraries	0	0	PASS	0.0	通过
+test_genome_contiguous_rna_distinct_from_splice	0	0	PASS	0.0	通过
+test_genome_orthology_and_bracket_outputs	0	0	PASS	0.002	通过
+test_genome_protected_history_scope	0	0	PASS	0.075	通过
+test_genome_synthetic_splice_counters	0	0	PASS	0.0	通过
+test_genome_windows_match_archived_hash	0	0	PASS	0.002	通过

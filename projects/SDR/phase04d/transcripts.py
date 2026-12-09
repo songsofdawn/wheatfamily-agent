@@ -18,10 +18,11 @@ OLD=OUT.parent/"phase03b23/splice"
 COMP=bytes.maketrans(b"ACGT",b"TGCA")
 CIGAR=re.compile(r"(\d+)([MIDNSHP=X])")
 sys.path.insert(0,str((RUN/"deps").resolve()))
-import ahocorasick
 
 
 def matcher(patterns):
+    import ahocorasick
+
     engine=ahocorasick.Automaton()
     for s in patterns:
         engine.add_word(s.decode("ascii"),s)

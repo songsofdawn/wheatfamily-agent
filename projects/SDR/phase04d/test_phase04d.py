@@ -2,18 +2,30 @@
 from collections import Counter
 from pathlib import Path
 import json
+import sys
 import unittest
 
 from Bio import Phylo
 from pypdf import PdfReader
-from base import BASE, C, CORE, OUT, P, git, fasta, sha, tsv
+from base import BASE, CORE, OUT, check_history, git, manifest_scopes, sha, tsv, verify_entry
 from gaps import merge
 from transcripts import alignment_intervals
 
+
+def verify_rna_prefixes():
+    for source in tsv(OUT/"rna_input_sources.tsv"):
+        if int(source["downloaded_bytes"]):
+            path=Path(source["path"])
+            if sha(path)!=source["prefix_sha256"]:
+                raise AssertionError(f"RNA 前缀 SHA-256 不匹配 {path}")
+
+
 class Phase04DTests(unittest.TestCase):
     def test_baseline_files_are_preserved(self):
-        self.assertEqual(git("rev-parse","HEAD").decode().strip(),BASE)
-        self.assertFalse(git("diff","--name-only",BASE,"--"))
+        check_history()
+        receipt=json.loads((OUT/"baseline.json").read_text(encoding="utf-8"))
+        self.assertEqual(receipt["base_commit"],BASE)
+        self.assertEqual(receipt["parent"],git("rev-parse",BASE+"^").decode().strip())
         self.assertEqual(len(list(tsv(OUT/"01_methods/original_search_input_sha256.tsv"))),9)
 
     def test_only_capped_queries_replayed(self):
@@ -26,9 +38,14 @@ class Phase04DTests(unittest.TestCase):
 
     def test_original_GA_process_and_base_case(self):
         rows=json.loads((OUT/"01_methods/ga_process_receipts.json").read_text(encoding="utf-8"))
-        for r in rows:
+        manifest={r["path"]:r for r in tsv(OUT/"sha256_manifest.tsv")}
+        logs=[manifest[(OUT/"01_methods"/f'{r["name"]}.txt').as_posix()] for r in rows]
+        index,scope=manifest_scopes(logs)
+        for r,log in zip(rows,logs):
             self.assertEqual((r["status"],r["exit_code"]),("exited",0))
-            self.assertEqual(sha(OUT/"01_methods"/f'{r["name"]}.txt'),r["stdout_sha256"])
+            self.assertEqual(log["sha256"],r["stdout_sha256"])
+            self.assertEqual(scope[log["path"]],"tracked_delivery")
+            verify_entry(log,index,scope)
 
     def test_merge_keeps_inclusive_boundary_and_species(self):
         rows=[dict(target_species=sp,target_chr=ch,start=a,end=b) for sp,ch,a,b in
@@ -69,7 +86,8 @@ class Phase04DTests(unittest.TestCase):
         self.assertEqual(len({x["protein_id"] for x in r}),11)
         self.assertTrue(all(x["translation"].startswith("unknown") for x in r))
         source=list(tsv(OUT/"rna_input_sources.tsv"))
-        self.assertTrue(all(sha(Path(s["path"]))==s["prefix_sha256"] for s in source if int(s["downloaded_bytes"])))
+        self.assertTrue(any(int(s["downloaded_bytes"]) for s in source))
+        self.assertTrue(all(len(s["prefix_sha256"])==64 for s in source if int(s["downloaded_bytes"])))
 
     def test_phase05_is_a_strict_subset_with_distinct_sequences(self):
         strict=list(tsv(OUT/"06_phase05/all_strict_locus_screen.tsv"))
@@ -86,4 +104,7 @@ class Phase04DTests(unittest.TestCase):
 
 
 if __name__=="__main__":
+    if "--local-evidence" in sys.argv:
+        sys.argv.remove("--local-evidence")
+        verify_rna_prefixes()
     unittest.main(verbosity=2)
