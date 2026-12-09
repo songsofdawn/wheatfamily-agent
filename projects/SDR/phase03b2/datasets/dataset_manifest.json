@@ -1,0 +1,91 @@
+{
+  "protocol": "v0.3_provisional",
+  "datasets": {
+    "strict_comparison_set": {
+      "loci": 316,
+      "path": "projects/SDR/phase03b2/datasets/strict_comparison_set.tsv",
+      "sha256": "500aef4bb9c7d55ec3f7bcaa49827977d4b9189675ee263c217011fe368c5976",
+      "by_species": {
+        "Ta": 95,
+        "Td": 61,
+        "Tdic": 29,
+        "Tu": 29,
+        "Aet": 20,
+        "Hv": 41,
+        "Sc": 41
+      }
+    },
+    "provisional_accepted_set": {
+      "loci": 2547,
+      "path": "projects/SDR/phase03b2/datasets/provisional_accepted_set.tsv",
+      "sha256": "e3aba3d996c43ca7c5d33f27f57a64d8cfebda398790b314b66541f35a363e08",
+      "by_species": {
+        "Ta": 726,
+        "Td": 447,
+        "Tdic": 424,
+        "Tu": 237,
+        "Aet": 211,
+        "Hv": 241,
+        "Sc": 261
+      }
+    },
+    "unresolved_candidate_set": {
+      "loci": 3364,
+      "path": "projects/SDR/phase03b2/datasets/unresolved_candidate_set.tsv",
+      "sha256": "1dc2465c9582adcd3b1d6601f97d62cc6a515cfeede333cde429151cbe45a25f",
+      "by_species": {
+        "Ta": 773,
+        "Td": 630,
+        "Tdic": 716,
+        "Tu": 304,
+        "Aet": 408,
+        "Hv": 270,
+        "Sc": 263
+      }
+    }
+  },
+  "strict_subset_of_provisional": true,
+  "unresolved_can_overlap_provisional": true,
+  "sequence_collections": {
+    "accepted": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_accepted_proteins.fasta",
+      "sha256": "9cc161a8c1a8787e457dee5b2af7c91e5177e53aa2df4c706109b464a8131c9a",
+      "records": 5481
+    },
+    "high_confidence": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_high_confidence_proteins.fasta",
+      "sha256": "3c5e3264c9746f33193e4303ad65a1f54ff2823576b35243947958aea6a1db0b",
+      "records": 3253
+    },
+    "probable": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_probable_proteins.fasta",
+      "sha256": "07a7f7995c356530091656168b81fad0e7cd4fb79829f50e96f521f3890d28c4",
+      "records": 2228
+    },
+    "ambiguous": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_ambiguous_proteins.fasta",
+      "sha256": "d1f308905266333378143602cc257218cea3aea76fae9dfa2102ddd6a75012a1",
+      "records": 6525
+    },
+    "rejected": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_rejected_proteins.fasta",
+      "sha256": "d95ce5e06292738d22e13add479366700a5c3a2af94be2aed800e0e54361285f",
+      "records": 110
+    },
+    "representative": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_representative_proteins.fasta",
+      "sha256": "456faa63b12aaea05cb134e70c1fd51b25951e8922fd8900683817adbc24c0d6",
+      "records": 5291
+    },
+    "evidence": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_evidence_proteins.fasta",
+      "sha256": "8378bfce60ff1b11d9d68b3d89471a49f5e490d4880b568e571546836061127a",
+      "records": 2050
+    },
+    "evidence_CDS": {
+      "path": "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_evidence_CDS.fasta",
+      "sha256": "4a70881d6e8d532f351e1a54232f4e2e68a164b20c1027a6d5fc4a90f9db82df",
+      "records": 2050
+    }
+  }
+}

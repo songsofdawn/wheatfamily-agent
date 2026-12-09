@@ -1,0 +1,7 @@
+coverage: all_official_protein_isoforms
+sequence_identity: exact_normalized_fasta_residues
+normalization: uppercase_and_remove_fasta_line_wrap_only
+benchmark: native_target_database_statistics
+representative_policy: projects/SDR/phase03bt/config/transcript_selection.yaml
+historical_ta: original_v03_and_separate_phase03a1_overlay
+production_dedup_policy: require_reported_hits_and_classification_equivalence_in_both_trials

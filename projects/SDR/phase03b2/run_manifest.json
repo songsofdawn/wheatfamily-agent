@@ -1,0 +1,1358 @@
+{
+  "screening_status": "COMPLETE",
+  "integration_status": "COMPLETE",
+  "dedup_equivalence_status": "FAILED_NATIVE_SEARCH_SPACE",
+  "biological_validation_status": "PARTIAL",
+  "family_catalog_status": "PROVISIONAL",
+  "overall_status": "PARTIAL",
+  "execution_status": "completed",
+  "protocol": "v0.3_provisional",
+  "generated_at": "2026-12-09T19:42:10+08:00",
+  "initial_commit": "ef2066b25faed9d1db784377ec7188cdbea9b018",
+  "current_commit": "ef2066b25faed9d1db784377ec7188cdbea9b018",
+  "reference_species": [
+    "Ta",
+    "Td",
+    "Tdic",
+    "Tu",
+    "Aet",
+    "Hv",
+    "Sc"
+  ],
+  "new_species": [
+    "Td",
+    "Tu",
+    "Sc"
+  ],
+  "snapshot_sha256": "cd0bfb0c88c1bef51baaf6b920fa11dcba747192ba162063ed0c5f0b61738540",
+  "historical_inputs_sha256": "2656ea1e98657f909086645b8953d48352811f45e74f478b0f2d6b43ecae278d",
+  "verified_historical_files": 1986,
+  "engine_versions": {
+    "python": "3.13.13",
+    "biopython": "1.88",
+    "numpy": "2.5.5",
+    "pyhmmer": "0.12.3",
+    "pyyaml": "6.0.4",
+    "blastp": "blastp: 2.17.0+",
+    "mafft": "v7.526 (2024/Apr/26)"
+  },
+  "search": {
+    "Td": {
+      "status": "complete",
+      "started_at": "2026-12-09T19:28:51+08:00",
+      "mode": "all_official_isoforms",
+      "snapshot_sha256": "cd0bfb0c88c1bef51baaf6b920fa11dcba747192ba162063ed0c5f0b61738540",
+      "target_fasta_sha256": "3d2d3d73e8a298fd5f3a3e4ff12ca3ae9b3e8e7ba507575af25a72dd1dac1715",
+      "target_proteins": 196105,
+      "blast_target_residues": 90322833,
+      "hmm_target_residues": 90322833,
+      "targets_failed": 0,
+      "threads_per_engine": 4,
+      "hmm_elapsed_seconds": 44.269,
+      "blast_elapsed_seconds": 70.326,
+      "finished_at": "2026-12-09T19:30:03+08:00",
+      "elapsed_seconds": 71.52,
+      "evidence_sha256": {
+        "expanded_positive/blast.raw.tsv": "7eee64106a645cf25dbaaf50bcb251523143d5a9bfc8caa5c902d030f8c7cecd",
+        "expanded_positive/blast.tsv": "a20cbf07e83ea7f43eefa8a6198f5b2dabe7278f9bcf1036084bc2e23edd73dd",
+        "family.reported.raw.tsv": "a79aadcad31dfc2cdfd66007dcdca8c3825eae6a10ee07c7590aadb58c9fbc2a",
+        "family.tsv": "df2584b7937ae61e855aa14774cf9c6aabfc1ffcd8f074b940fd5cb2ac66da13",
+        "far.gathering.raw.tsv": "f9d8442fa8f4cad9f9dc07d2c4730f8d9df0ba9f91a7ef283a55724d2dacbfae",
+        "far.reported.raw.tsv": "fc3d85ac91880599683d4be1a4fdaf627c42f6b77add14b11d1b66e2d62af9aa",
+        "far.tsv": "913e06228727d5b1241da66fd78c51307d33cba5ef9645434664a63618c24a91",
+        "multi.gathering.raw.tsv": "81462f38811eb345529cea9b38610f29963666858b6d5044c0d5079fd2dc001d",
+        "multi.reported.raw.tsv": "2ae6866da7513c9656449bfe229101db9862d0745ca6d909437c093ff938c86e",
+        "multi.tsv": "34dd50e37cf2fff0bcbf5ce0a0e5d2a2f550774ded20db20906eb0a77bfc692c",
+        "old_hmm.reported.raw.tsv": "388250c9ff5bdccfec2398e6e3e187be99d4bc483a90078859645e9b1f197fe9",
+        "old_hmm.tsv": "e8ddc7629f1a5579261e12954674ede7a10a10c0d1997085aae1d8889df04f00",
+        "pfam_sensitivity_ga.tsv": "4481851f7b07426b9a7dbad0620cab4c47fc7eff552ce92ffe4a4b365e736d4d",
+        "supplemental_negative/blast.raw.tsv": "dc7f09c28c9b9b61e9eed39eefbb8e8c3e3eb0a3b03bce5435f7057f872ab734",
+        "supplemental_negative/blast.tsv": "aa98cf0dabab8fad9869182c50088f2c6825ffd9279aa60117a331561261551d",
+        "v03_negative/blast.raw.tsv": "062b36cbdf72f2a74fe30b7a557e48342fa9ed2086ee81c21592cc7b8d706942",
+        "v03_negative/blast.tsv": "68d1bf2e6ff20f23dbd0e8f6a0a469977b84a15ecd668e7fe8a022a404698def"
+      },
+      "blast_commands": {
+        "expanded_positive": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "196105",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ],
+        "v03_negative": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "196105",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ],
+        "supplemental_negative": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "196105",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ]
+      }
+    },
+    "Tu": {
+      "status": "complete",
+      "started_at": "2026-12-09T19:30:46+08:00",
+      "mode": "all_official_isoforms",
+      "snapshot_sha256": "cd0bfb0c88c1bef51baaf6b920fa11dcba747192ba162063ed0c5f0b61738540",
+      "target_fasta_sha256": "03697e61942e21e4140b548f5256dab1b2fae8b9f054f225363aa7a9c100662f",
+      "target_proteins": 61696,
+      "blast_target_residues": 20766201,
+      "hmm_target_residues": 20766201,
+      "targets_failed": 0,
+      "threads_per_engine": 4,
+      "hmm_elapsed_seconds": 10.574,
+      "blast_elapsed_seconds": 21.618,
+      "finished_at": "2026-12-09T19:31:08+08:00",
+      "elapsed_seconds": 21.939,
+      "evidence_sha256": {
+        "expanded_positive/blast.raw.tsv": "2af307f00e11ea5536eddf73b50d7eed60e613f6b67475308cb583174d6c70d3",
+        "expanded_positive/blast.tsv": "421f1a44d57b33db4fd276246b8cd689b9fa5ce71efad52e7dbc35fb0d312286",
+        "family.reported.raw.tsv": "a090bdb8f88fb5b847e1f1b9eac33fe597a56d09b2c0d8e66b5b53a9c9806dee",
+        "family.tsv": "9493bfc728746dc38f2b6d9f68833bc6eec00f9da6e2ccd4b3d277e91f0bc096",
+        "far.gathering.raw.tsv": "081a24e6607dd0482ab521e61161b4a231ead70f69b565f5d171363742d6b8ad",
+        "far.reported.raw.tsv": "5e50a65e107b36a195caa69b7214e1cb50f87d0e63f7c0c32199ca025739a2ca",
+        "far.tsv": "fe6b8bcb3261e98f8608ed9e32e9e082648fb37a5f2ff5411c63a38f4feff5a2",
+        "multi.gathering.raw.tsv": "5c6bcb581a80ccb7454f3bf1341485051dc1f6745df6a25de5aa5c236dda46e8",
+        "multi.reported.raw.tsv": "1fcbeecd45c013504cae08dd33a1d0e094ab2ee4cc4a401c01dd7b740ac34834",
+        "multi.tsv": "796265be72640ea292bdae81be0ee0af9ddbb2913abcc2160f6453320b0294e0",
+        "old_hmm.reported.raw.tsv": "01d9cafdac0d7aca1c0cc811cc1583051ea854f50c4c9495916d915700826d7f",
+        "old_hmm.tsv": "1a3a2d8fcbe38996a2a48c9c1493115b77b6afee00b3468ac36449d26c687336",
+        "pfam_sensitivity_ga.tsv": "55e0611cb0ed95fdfa9f90f84857e763d87c05b554df1e6a1361c24a6db1e9b2",
+        "supplemental_negative/blast.raw.tsv": "9249e6b0c6618fa91f9302491702c7c581587ef2e237d2a8f29d96389d27bd1b",
+        "supplemental_negative/blast.tsv": "27155e72f39c78001c38fdddac7d7ec524f5fa55278bfb0a3e744206f2e6767b",
+        "v03_negative/blast.raw.tsv": "e3aad0d19757b47be1ed888cc89fd2309da8fa5ee86a57355c123256dd266e73",
+        "v03_negative/blast.tsv": "d984f185a7f9975e71cd62ec4154625aecf4e64444bea851265f8bf243a5c74b"
+      },
+      "blast_commands": {
+        "expanded_positive": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "61696",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ],
+        "v03_negative": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "61696",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ],
+        "supplemental_negative": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "61696",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ]
+      }
+    },
+    "Sc": {
+      "status": "complete",
+      "started_at": "2026-12-09T19:31:44+08:00",
+      "mode": "all_official_isoforms",
+      "snapshot_sha256": "cd0bfb0c88c1bef51baaf6b920fa11dcba747192ba162063ed0c5f0b61738540",
+      "target_fasta_sha256": "8b6d767432cc2f9e020dd1946e568d15ac899a542001ad382924769920af98e7",
+      "target_proteins": 34441,
+      "blast_target_residues": 14693100,
+      "hmm_target_residues": 14693100,
+      "targets_failed": 0,
+      "threads_per_engine": 4,
+      "hmm_elapsed_seconds": 7.876,
+      "blast_elapsed_seconds": 17.265,
+      "finished_at": "2026-12-09T19:32:01+08:00",
+      "elapsed_seconds": 17.461,
+      "evidence_sha256": {
+        "expanded_positive/blast.raw.tsv": "ac4adf4d94ecb9940128ac1625815a9e35bac5ea62f16a6b0168e054fa4a4a4e",
+        "expanded_positive/blast.tsv": "ddab445596f9da3a5704e6811416aab72b15a7828362097febedb51bfa65af84",
+        "family.reported.raw.tsv": "8115d0f5c1ea2f7396c23384b1521f095e8667547f3b64dfd592e482437edf11",
+        "family.tsv": "919a96edef2b7d6a2727349bf5104488b1ef99b9e40484436a202fda9860fae7",
+        "far.gathering.raw.tsv": "551c84dc94bfc7683a66e0af305728e58ca192666870ae2532e2b5aed698c256",
+        "far.reported.raw.tsv": "a9d1c3aa463cc592655ca8010afe937b093b0bf840936928e449c93888afa462",
+        "far.tsv": "9358c6f2ce7a438737e87073b40d5ebd394cff51f2568fbe1eeb74fc344ee1b2",
+        "multi.gathering.raw.tsv": "7833a06c1beb43d9a0d3a28efb0c813499b7176732f40e720104d6074e4efa32",
+        "multi.reported.raw.tsv": "e6372cb128caf573d8f190d462ea6ce9402b8692b8a383c437848dcac95ef3ba",
+        "multi.tsv": "d1285e406c70d0db05ee87d47d483b61ffc4ec0d457d16f440112f2796fa6d9a",
+        "old_hmm.reported.raw.tsv": "b179aa26fa90c79b4885fc210c146b0731758e90fc25afae225aa8b83ece972e",
+        "old_hmm.tsv": "6907e5c4e1bd5d3873af2cfefd3164119709c41ecf603a9e068a759d61945b08",
+        "pfam_sensitivity_ga.tsv": "1c4042c203955962f35a948e134dc249159f05a0756709a410370f89ca990c0d",
+        "supplemental_negative/blast.raw.tsv": "44583a691976eb0e8b9f343d92dcc60f005370069ba7a0fa1793a2cfc1e7854e",
+        "supplemental_negative/blast.tsv": "9ddf193b80eaa14ea8791d11ca9943f74c30ceb0d8e029b41f7cb0acc76338d4",
+        "v03_negative/blast.raw.tsv": "f77b9f92d708ccbc866f80e56d3532f692ec3991e63746f280d8c9b6c0403df1",
+        "v03_negative/blast.tsv": "2e7a031ba1212bf6fa66ba4fb69b31c0a5b7899de16c07fcfaa20567af8143bc"
+      },
+      "blast_commands": {
+        "expanded_positive": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "34441",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ],
+        "v03_negative": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "34441",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ],
+        "supplemental_negative": [
+          [
+            "makeblastdb.exe",
+            "-in",
+            "proteome.fasta",
+            "-dbtype",
+            "prot",
+            "-out",
+            "protein_db"
+          ],
+          [
+            "blastp.exe",
+            "-task",
+            "blastp",
+            "-query",
+            "blast_queries.fasta",
+            "-db",
+            "protein_db",
+            "-evalue",
+            "0.001",
+            "-num_threads",
+            "4",
+            "-max_target_seqs",
+            "34441",
+            "-outfmt",
+            "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+            "-out",
+            "blast.raw.tsv"
+          ]
+        ]
+      }
+    },
+    "Aet": {
+      "species": "Aet",
+      "started_at": "2026-12-09T18:06:50+08:00",
+      "status": "complete",
+      "target_proteins": 258680,
+      "hmm_elapsed_seconds": 40.972,
+      "blast_elapsed_seconds": 69.483,
+      "finished_at": "2026-12-09T18:08:13+08:00",
+      "elapsed_seconds": 82.67,
+      "input_qc": {
+        "species": "Aet",
+        "official_isoforms": 258680,
+        "protein_coding_loci": 39614,
+        "mapped_loci": 43362,
+        "gff_gene_features": 39630,
+        "translation_counts": {
+          "terminal_stop_only": 213404,
+          "exact": 40965,
+          "alternative_start": 3847,
+          "terminal_incomplete_codon": 458,
+          "alternative_start_and_terminal_incomplete_codon": 6
+        },
+        "internal_stop_isoforms": 0,
+        "protein_ids_unique": true,
+        "cds_ids_unique": true,
+        "ids_matched": true
+      },
+      "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+      "execution_script_sha256": "85892b7028a28d2196db46c7908bb3c0eeb41c6c35779cc8042da513ca2891d3",
+      "threads_per_engine": 4,
+      "cohort_counts": {
+        "expanded_positive": 292,
+        "v03_negative": 1,
+        "supplemental_negative": 19
+      }
+    },
+    "Tdic": {
+      "species": "Tdic",
+      "started_at": "2026-12-09T18:08:13+08:00",
+      "status": "complete",
+      "target_proteins": 295286,
+      "hmm_elapsed_seconds": 47.391,
+      "blast_elapsed_seconds": 77.571,
+      "finished_at": "2026-12-09T18:09:45+08:00",
+      "elapsed_seconds": 92.593,
+      "input_qc": {
+        "species": "Tdic",
+        "official_isoforms": 295286,
+        "protein_coding_loci": 62569,
+        "mapped_loci": 67375,
+        "gff_gene_features": 62569,
+        "translation_counts": {
+          "terminal_stop_only": 247777,
+          "exact": 42567,
+          "alternative_start": 4942
+        },
+        "internal_stop_isoforms": 0,
+        "protein_ids_unique": true,
+        "cds_ids_unique": true,
+        "ids_matched": true
+      },
+      "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+      "execution_script_sha256": "85892b7028a28d2196db46c7908bb3c0eeb41c6c35779cc8042da513ca2891d3",
+      "threads_per_engine": 4,
+      "cohort_counts": {
+        "expanded_positive": 292,
+        "v03_negative": 1,
+        "supplemental_negative": 19
+      }
+    },
+    "Hv": {
+      "species": "Hv",
+      "started_at": "2026-12-09T18:09:45+08:00",
+      "status": "complete",
+      "target_proteins": 37961,
+      "hmm_elapsed_seconds": 8.235,
+      "blast_elapsed_seconds": 17.453,
+      "finished_at": "2026-12-09T18:10:05+08:00",
+      "elapsed_seconds": 19.766,
+      "input_qc": {
+        "species": "Hv",
+        "official_isoforms": 37961,
+        "protein_coding_loci": 35825,
+        "mapped_loci": 35826,
+        "gff_gene_features": 35826,
+        "translation_counts": {
+          "terminal_stop_only": 37941,
+          "terminal_incomplete_codon": 9,
+          "exact": 11
+        },
+        "internal_stop_isoforms": 0,
+        "protein_ids_unique": true,
+        "cds_ids_unique": true,
+        "ids_matched": true
+      },
+      "snapshot_sha256": "55e6811cc2183885fb5744ce0a9b87074909cdda07f08ee8f0eba770438f77e7",
+      "execution_script_sha256": "85892b7028a28d2196db46c7908bb3c0eeb41c6c35779cc8042da513ca2891d3",
+      "threads_per_engine": 4,
+      "cohort_counts": {
+        "expanded_positive": 292,
+        "v03_negative": 1,
+        "supplemental_negative": 19
+      }
+    },
+    "Ta": {
+      "source": "projects/SDR/phase03a/run_manifest.json",
+      "scope": "historical_full_proteome_v03",
+      "target_proteins": 131813,
+      "reference_comparison": [
+        {
+          "ta_cohort": "expanded_blast",
+          "other_species_cohort": "expanded_positive",
+          "ta_queries": 292,
+          "other_queries": 292,
+          "shared_ids": 291,
+          "shared_ids_with_exact_sequence": 291,
+          "only_ta": "Q42850",
+          "only_other_species": "historical:783"
+        },
+        {
+          "ta_cohort": "negative_blast",
+          "other_species_cohort": "v03_negative",
+          "ta_queries": 1,
+          "other_queries": 1,
+          "shared_ids": 1,
+          "shared_ids_with_exact_sequence": 1,
+          "only_ta": "NA",
+          "only_other_species": "NA"
+        },
+        {
+          "ta_cohort": "hard_negative",
+          "other_species_cohort": "supplemental_negative",
+          "ta_queries": 19,
+          "other_queries": 19,
+          "shared_ids": 19,
+          "shared_ids_with_exact_sequence": 19,
+          "only_ta": "NA",
+          "only_other_species": "NA"
+        }
+      ]
+    }
+  },
+  "figures": {
+    "matplotlib": "3.10.8",
+    "format": [
+      "svg",
+      "png"
+    ],
+    "protocol": "v0.3_provisional",
+    "files": [
+      "01_species_classification.png",
+      "01_species_classification.svg",
+      "01_species_classification.tsv",
+      "02_provisional_family_heatmap.png",
+      "02_provisional_family_heatmap.svg",
+      "02_provisional_family_heatmap.tsv",
+      "03_strict_and_provisional.png",
+      "03_strict_and_provisional.svg",
+      "03_strict_and_provisional.tsv",
+      "04_protein_isoforms.png",
+      "04_protein_isoforms.svg",
+      "04_protein_isoforms.tsv",
+      "05_nonrepresentative_support.png",
+      "05_nonrepresentative_support.svg",
+      "05_nonrepresentative_support.tsv",
+      "06_exact_sequence_dedup.png",
+      "06_exact_sequence_dedup.svg",
+      "06_exact_sequence_dedup.tsv",
+      "07_polyploid_subgenomes.png",
+      "07_polyploid_subgenomes.svg",
+      "07_polyploid_subgenomes.tsv",
+      "08_focal_family_evidence.png",
+      "08_focal_family_evidence.svg",
+      "08_focal_family_evidence.tsv"
+    ]
+  },
+  "tests": {
+    "suites": [
+      {
+        "suite": "base",
+        "command": [
+          "-B",
+          "-X",
+          "utf8",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "tests_run": 19,
+        "passed": 19,
+        "failed": 0,
+        "errors": 0,
+        "elapsed_seconds": 0.345,
+        "log": "projects/SDR/phase03b2/runs/tests/base.log"
+      },
+      {
+        "suite": "phase02c",
+        "command": [
+          "-B",
+          "-X",
+          "utf8",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "projects/SDR/phase02c/tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "tests_run": 8,
+        "passed": 8,
+        "failed": 0,
+        "errors": 0,
+        "elapsed_seconds": 1.123,
+        "log": "projects/SDR/phase03b2/runs/tests/phase02c.log"
+      },
+      {
+        "suite": "phase03b1",
+        "command": [
+          "-B",
+          "-X",
+          "utf8",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "projects/SDR/phase03b1/tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "tests_run": 4,
+        "passed": 4,
+        "failed": 0,
+        "errors": 0,
+        "elapsed_seconds": 0.301,
+        "log": "projects/SDR/phase03b2/runs/tests/phase03b1.log"
+      },
+      {
+        "suite": "phase03bt",
+        "command": [
+          "-B",
+          "-X",
+          "utf8",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "projects/SDR/phase03bt/tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "tests_run": 9,
+        "passed": 9,
+        "failed": 0,
+        "errors": 0,
+        "elapsed_seconds": 11.241,
+        "log": "projects/SDR/phase03b2/runs/tests/phase03bt.log"
+      },
+      {
+        "suite": "phase03b2",
+        "command": [
+          "-B",
+          "-X",
+          "utf8",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "projects/SDR/phase03b2/tests",
+          "-v"
+        ],
+        "exit_code": 0,
+        "tests_run": 11,
+        "passed": 11,
+        "failed": 0,
+        "errors": 0,
+        "elapsed_seconds": 32.148,
+        "log": "projects/SDR/phase03b2/runs/tests/phase03b2.log"
+      }
+    ],
+    "all_suites_run": true,
+    "passed": 51,
+    "failed": 0,
+    "errors": 0
+  },
+  "datasets": {
+    "strict_comparison_set": {
+      "loci": 316,
+      "path": "projects/SDR/phase03b2/datasets/strict_comparison_set.tsv",
+      "sha256": "500aef4bb9c7d55ec3f7bcaa49827977d4b9189675ee263c217011fe368c5976",
+      "by_species": {
+        "Ta": 95,
+        "Td": 61,
+        "Tdic": 29,
+        "Tu": 29,
+        "Aet": 20,
+        "Hv": 41,
+        "Sc": 41
+      }
+    },
+    "provisional_accepted_set": {
+      "loci": 2547,
+      "path": "projects/SDR/phase03b2/datasets/provisional_accepted_set.tsv",
+      "sha256": "e3aba3d996c43ca7c5d33f27f57a64d8cfebda398790b314b66541f35a363e08",
+      "by_species": {
+        "Ta": 726,
+        "Td": 447,
+        "Tdic": 424,
+        "Tu": 237,
+        "Aet": 211,
+        "Hv": 241,
+        "Sc": 261
+      }
+    },
+    "unresolved_candidate_set": {
+      "loci": 3364,
+      "path": "projects/SDR/phase03b2/datasets/unresolved_candidate_set.tsv",
+      "sha256": "1dc2465c9582adcd3b1d6601f97d62cc6a515cfeede333cde429151cbe45a25f",
+      "by_species": {
+        "Ta": 773,
+        "Td": 630,
+        "Tdic": 716,
+        "Tu": 304,
+        "Aet": 408,
+        "Hv": 270,
+        "Sc": 263
+      }
+    }
+  },
+  "candidate_loci": 5291,
+  "catalog_isoforms": 17142,
+  "artifacts": {
+    "projects/SDR/phase03b2/.gitignore": {
+      "bytes": 580,
+      "sha256": "292aa8b07294eec880a142e3175df6b87106d715200481089dca2b848561daa6"
+    },
+    "projects/SDR/phase03b2/audit_members.py": {
+      "bytes": 17672,
+      "sha256": "fb06990669b4cd3f5ade22c7c488829140eb75a1f9b95de1a348de0030ed7011"
+    },
+    "projects/SDR/phase03b2/benchmark_dedup.py": {
+      "bytes": 17041,
+      "sha256": "44f0675e3847ea6cc00bbd352c289d1354a3957eab830861266f94f948d364c7"
+    },
+    "projects/SDR/phase03b2/environment.json": {
+      "bytes": 1110,
+      "sha256": "43ff0e2200832d62fbb5c943c09a54c498ff7691a67bb39b1ff96beea384d88e"
+    },
+    "projects/SDR/phase03b2/evidence.py": {
+      "bytes": 5744,
+      "sha256": "4ba0927c5589cb9cb3a4205a35977a71e71062e54ece4585d9c8a3958c43773d"
+    },
+    "projects/SDR/phase03b2/historical_checksum_discrepancies.tsv": {
+      "bytes": 28,
+      "sha256": "f603e5de185d83ef8a3d51ea1daf8465819883f5801c95ca0810b8c89a103d68"
+    },
+    "projects/SDR/phase03b2/input_manifest.tsv": {
+      "bytes": 464313,
+      "sha256": "2656ea1e98657f909086645b8953d48352811f45e74f478b0f2d6b43ecae278d"
+    },
+    "projects/SDR/phase03b2/integrate.py": {
+      "bytes": 28841,
+      "sha256": "f044ca9cb2576ae9eb780a2430438ba01b9cfa988d50e8fa07298f37344a9f7c"
+    },
+    "projects/SDR/phase03b2/publish.py": {
+      "bytes": 18342,
+      "sha256": "35dcb9a5d965144f58975f319a64473f02c80d3eee039ab5c0f338f205ea5676"
+    },
+    "projects/SDR/phase03b2/search_coverage.tsv": {
+      "bytes": 585,
+      "sha256": "fb047a92f4c875c24e2b275caeb99f45f0086a663ac374ae278c5b71892209d2"
+    },
+    "projects/SDR/phase03b2/species_inventory.tsv": {
+      "bytes": 5054,
+      "sha256": "6f17189b5ee5fd90e8543da14ff19c4ae725aa7f0d0340595a302ed3140b7666"
+    },
+    "projects/SDR/phase03b2/stage.py": {
+      "bytes": 17632,
+      "sha256": "76c819b3cb37da2f14757de4d0c3dc4b5ccd2f9fd7877e1936670ef9d22def35"
+    },
+    "projects/SDR/phase03b2/test_results.json": {
+      "bytes": 2326,
+      "sha256": "d9438d8f85b2cf398191470e89cd119f5c9bee6f756ac2e6e437348a4de24fb4"
+    },
+    "projects/SDR/phase03b2/test_runner.py": {
+      "bytes": 2645,
+      "sha256": "7a436febe749331eb6e4fc76043256830e7c1b336875cf0d89afe4bf9ecc8436"
+    },
+    "projects/SDR/phase03b2/audit/classification_changes.tsv": {
+      "bytes": 37333,
+      "sha256": "23edeec8cf656294caa316f6cad545da3529be30e75335848ad813526ecd2b7b"
+    },
+    "projects/SDR/phase03b2/audit/hard_negative_audit.tsv": {
+      "bytes": 219376,
+      "sha256": "92ac016563c9063513760291904bdc82b80f3d8795fe6ab6ec0e27f7b29707db"
+    },
+    "projects/SDR/phase03b2/audit/hard_negative_isoform_evidence.tsv": {
+      "bytes": 225015,
+      "sha256": "ebc1ddc80608928efa547029008aa0f7e293cad4869282025ab4860792d15563"
+    },
+    "projects/SDR/phase03b2/audit/hard_negative_review_queue.tsv": {
+      "bytes": 219376,
+      "sha256": "92ac016563c9063513760291904bdc82b80f3d8795fe6ab6ec0e27f7b29707db"
+    },
+    "projects/SDR/phase03b2/audit/hard_negative_summary.tsv": {
+      "bytes": 208,
+      "sha256": "754d3dbc477fefa1ac46392e4f9e06ba517acf6b811d186684404f5a1e2c76a2"
+    },
+    "projects/SDR/phase03b2/audit/isoform_family_conflict_audit.tsv": {
+      "bytes": 21863,
+      "sha256": "daf0ff1d9ce411735165271eb44683ba04633db45ec523eebd953fb1060319ee"
+    },
+    "projects/SDR/phase03b2/audit/isoform_specific_member_audit.tsv": {
+      "bytes": 287751,
+      "sha256": "e5ff76540f5cbfd52c61e6d4509c74fdbce7c67930e459d840777d60c54ce37d"
+    },
+    "projects/SDR/phase03b2/audit/remaining_manual_review_queue.tsv": {
+      "bytes": 65075,
+      "sha256": "2cc8a3fef35685a8bbbb5cf496ad1bbe1011e2c446142969d0e81ae886c2b216"
+    },
+    "projects/SDR/phase03b2/audit/representative_isoform_discordance.tsv": {
+      "bytes": 333935,
+      "sha256": "f40c50a4654a5821c6191ea5d604c1ffed219f157f2f3687b1f1578b32a6405b"
+    },
+    "projects/SDR/phase03b2/benchmark/aet_panel_selection.tsv": {
+      "bytes": 4318,
+      "sha256": "18901029281cf884934a75155f40646dc6320a3c0bbbc66098f7ca40c682798d"
+    },
+    "projects/SDR/phase03b2/benchmark/dedup_equivalence_summary.tsv": {
+      "bytes": 499,
+      "sha256": "5206d5db913959de638812151387f79777ce93021fff59ffff64834f6178548d"
+    },
+    "projects/SDR/phase03b2/benchmark/dedup_gene_classification_comparison.tsv": {
+      "bytes": 99653,
+      "sha256": "6951a88516ade17f3d824bba18b0473450332b2e9859f7697a673e2fbef2a6a0"
+    },
+    "projects/SDR/phase03b2/benchmark/dedup_module_comparison.tsv": {
+      "bytes": 849,
+      "sha256": "aa3f3d77ab3aad41d191a84b5b808ef9b19bb010d511e53ef5b52e6dae681790"
+    },
+    "projects/SDR/phase03b2/benchmark/dedup_rescue_comparison.tsv": {
+      "bytes": 3254,
+      "sha256": "b1eda94a3ce9f1d93ee49c87f1108b00cf2977d3960f02a88bca8b2df3096a60"
+    },
+    "projects/SDR/phase03b2/benchmark/dedup_search_discrepancies.tsv": {
+      "bytes": 8394254,
+      "sha256": "f244d79598e048dfca623565ec48adfb5e29d0d564b6e7bcc0b782bdc1eefb9c"
+    },
+    "projects/SDR/phase03b2/benchmark/production_decision.json": {
+      "bytes": 283,
+      "sha256": "554f71cf4659ec89a983e02adf118ca032e630b8254e86de73b9e2820bffcca3"
+    },
+    "projects/SDR/phase03b2/benchmark/sequence_to_gene_mapping.tsv": {
+      "bytes": 6202041,
+      "sha256": "4c97540f535f3d8e65d0fdca0cc61c3e25e2e8aaa9b25e842e0bc47ec10949e3"
+    },
+    "projects/SDR/phase03b2/benchmark/sequence_to_protein_mapping.tsv": {
+      "bytes": 4135426,
+      "sha256": "f979ab31321fe5d9a01fa0ca599faed93590c58b6edf3b7929be7299671205c1"
+    },
+    "projects/SDR/phase03b2/benchmark/sequence_to_transcript_mapping.tsv": {
+      "bytes": 5207292,
+      "sha256": "68115fcb1178e0f6a914a665c9c05f548f3aa289c96155689b731d604f22f1d4"
+    },
+    "projects/SDR/phase03b2/benchmark/unique_proteins.fasta": {
+      "bytes": 17149633,
+      "sha256": "67e24bbcea3a5dc6ca491dfe33a45c6943d0b570d4bce0ebd0f0c1652c55a2c6"
+    },
+    "projects/SDR/phase03b2/comparison/family_accepted_proportions.tsv": {
+      "bytes": 6976,
+      "sha256": "4d614bce9cc162c25509d3b101ffb02d95449146821d27a9c85b523135760d8a"
+    },
+    "projects/SDR/phase03b2/comparison/family_ambiguous_matrix.tsv": {
+      "bytes": 1069,
+      "sha256": "357ab030a8596b187f84018aa99f2dd98c79b6b43dcc2886a27853157eab9880"
+    },
+    "projects/SDR/phase03b2/comparison/family_bounded_comparison_matrix.tsv": {
+      "bytes": 1071,
+      "sha256": "c5eb1a305c789bce9a64d018fb14c14d4d5917dc7c48e3707c9793bc74935edf"
+    },
+    "projects/SDR/phase03b2/comparison/family_high_confidence_matrix.tsv": {
+      "bytes": 1089,
+      "sha256": "4c0cf30d779523f490fb9c13f3f58a1c494b89c9f700a85563ddbbfa43d45800"
+    },
+    "projects/SDR/phase03b2/comparison/family_presence_status_matrix.tsv": {
+      "bytes": 7198,
+      "sha256": "09707cc62b60c0c57b5ed49b50da3c1e1fdbc79986d0e1eba2c79b91ea1061d1"
+    },
+    "projects/SDR/phase03b2/comparison/family_provisional_accepted_matrix.tsv": {
+      "bytes": 1136,
+      "sha256": "62b78cfd3d3658a01a4fb7ea44e36dcf6de6538c5344636240e79c4f9b8cb4ff"
+    },
+    "projects/SDR/phase03b2/comparison/family_strict_comparison_matrix.tsv": {
+      "bytes": 1082,
+      "sha256": "bc7e0c76749d3c31f3a694d1a3456b41b3fe13dc9fff4a921d5168a1939c0374"
+    },
+    "projects/SDR/phase03b2/comparison/historical_reference_panel_comparison.tsv": {
+      "bytes": 292,
+      "sha256": "7b32b32499ec81eb6c1429d898dc5cbfc014fc915d79ad06aaa99d1a40779dfa"
+    },
+    "projects/SDR/phase03b2/comparison/SDR108E_SDR115E_boundary_evidence.tsv": {
+      "bytes": 12778,
+      "sha256": "4d3fa7e1fb013b5bfbd51934b583516fc6376f318d62f2c072c154131434a85a"
+    },
+    "projects/SDR/phase03b2/comparison/species_SDR_summary.tsv": {
+      "bytes": 1466,
+      "sha256": "f81497632e091d2e77231f51f94ea6c639788dc2341b5e7a3f56e013f0da0653"
+    },
+    "projects/SDR/phase03b2/comparison/subgenome_family_distribution.tsv": {
+      "bytes": 10856,
+      "sha256": "0adeffd0255c5cc6bff4041ce2c0d168f4f517121e1c5b4d78e5bf7767b3fad1"
+    },
+    "projects/SDR/phase03b2/config/expanded_positive.fasta": {
+      "bytes": 92281,
+      "sha256": "996698e42dbeab04261a3cd5fdd088f6773ba5583f3da436b75b589451b6e892"
+    },
+    "projects/SDR/phase03b2/config/hmm_model_policy.tsv": {
+      "bytes": 16445,
+      "sha256": "9d9bb8e89445f08176170d164833ee75ccf233df44d794492a94bbaec9543852"
+    },
+    "projects/SDR/phase03b2/config/isoform_processing_policy.yaml": {
+      "bytes": 424,
+      "sha256": "9984bd8c1c273ed48be157e7658e4a43f5dcf7db8a98c6a6fc5aa9864cbd384e"
+    },
+    "projects/SDR/phase03b2/config/pfam_versions.tsv": {
+      "bytes": 2661,
+      "sha256": "bd8e54e0316f436cb5abc6845b7f284ce023eeb12c0d7051d100d6092ebf1237"
+    },
+    "projects/SDR/phase03b2/config/query_reference_metadata.tsv": {
+      "bytes": 87226,
+      "sha256": "7f6e32620352e68faa0bcc0907fdd3ab52595476d00811d8c859ca6e643a2223"
+    },
+    "projects/SDR/phase03b2/config/supplemental_negative.fasta": {
+      "bytes": 7866,
+      "sha256": "2e0dedafa806b3e7746652abbf8bacb85226434c29beb493a6f60a6c188438e9"
+    },
+    "projects/SDR/phase03b2/config/v03_execution_snapshot.yaml": {
+      "bytes": 17283,
+      "sha256": "cd0bfb0c88c1bef51baaf6b920fa11dcba747192ba162063ed0c5f0b61738540"
+    },
+    "projects/SDR/phase03b2/config/v03_negative.fasta": {
+      "bytes": 328,
+      "sha256": "4a760a85718f13988695ffab0718f662e70e454bc245e8fb69c677e753705b37"
+    },
+    "projects/SDR/phase03b2/datasets/dataset_manifest.json": {
+      "bytes": 3290,
+      "sha256": "c05a3afbaa2db563e6d6a378925c9e4818eb5eac232dd9f6ae51bb5192860e43"
+    },
+    "projects/SDR/phase03b2/datasets/dataset_membership_audit.tsv": {
+      "bytes": 1198194,
+      "sha256": "8b73a474e37b45604a42b2799252571fd1e193e6ff1349ecc20cd3dc9fbb4d02"
+    },
+    "projects/SDR/phase03b2/datasets/provisional_accepted_set.tsv": {
+      "bytes": 2085666,
+      "sha256": "e3aba3d996c43ca7c5d33f27f57a64d8cfebda398790b314b66541f35a363e08"
+    },
+    "projects/SDR/phase03b2/datasets/strict_comparison_set.tsv": {
+      "bytes": 267997,
+      "sha256": "500aef4bb9c7d55ec3f7bcaa49827977d4b9189675ee263c217011fe368c5976"
+    },
+    "projects/SDR/phase03b2/datasets/unresolved_candidate_set.tsv": {
+      "bytes": 2328188,
+      "sha256": "1dc2465c9582adcd3b1d6601f97d62cc6a515cfeede333cde429151cbe45a25f"
+    },
+    "projects/SDR/phase03b2/figures/01_species_classification.png": {
+      "bytes": 49374,
+      "sha256": "89c52d92a5eebe2acae0291f8419d602f46369a02ddfb5d0fcae01758d0efbc6"
+    },
+    "projects/SDR/phase03b2/figures/01_species_classification.svg": {
+      "bytes": 85333,
+      "sha256": "e89010e38aabb7db41e6fa799aaee46c0ac0f7b99ff1b96f97b06d5e34626a15"
+    },
+    "projects/SDR/phase03b2/figures/01_species_classification.tsv": {
+      "bytes": 172,
+      "sha256": "7a4c5031ff9c9203c62a4aae6f95364d6e03382018f14cfd2493725b95e35155"
+    },
+    "projects/SDR/phase03b2/figures/02_provisional_family_heatmap.png": {
+      "bytes": 165156,
+      "sha256": "527d1e356b7a7b9017f185a94bc5c2a7d73414b1a6a042cdabfd7f2cc6117d9c"
+    },
+    "projects/SDR/phase03b2/figures/02_provisional_family_heatmap.svg": {
+      "bytes": 167346,
+      "sha256": "6d96c80d9d6dbfe5a9fb7c3c00f81a8a32c8b529f6735efc5106aa047a8deebd"
+    },
+    "projects/SDR/phase03b2/figures/02_provisional_family_heatmap.tsv": {
+      "bytes": 882,
+      "sha256": "f8c7228931f326c37b703991aedeafd8a554d0ce0d36e45c5d2461681b167d69"
+    },
+    "projects/SDR/phase03b2/figures/03_strict_and_provisional.png": {
+      "bytes": 127818,
+      "sha256": "d476d3eeabfcbe707e044cd4579059b87a3e9b76fbff7c3f4fd5284f7866afae"
+    },
+    "projects/SDR/phase03b2/figures/03_strict_and_provisional.svg": {
+      "bytes": 114998,
+      "sha256": "eaeea714fd97366cb0e6e8e790f4456ca79d3abfb57cef3500d997c28f402aac"
+    },
+    "projects/SDR/phase03b2/figures/03_strict_and_provisional.tsv": {
+      "bytes": 487,
+      "sha256": "003fba7d54c0dacb03e841e96316a2229605a7952b064145798c2ee1d01b0b2a"
+    },
+    "projects/SDR/phase03b2/figures/04_protein_isoforms.png": {
+      "bytes": 44646,
+      "sha256": "196b7a0d4cefea1f39ac2816a372876b8fc6d2253ef9efb90a194b661d7b5147"
+    },
+    "projects/SDR/phase03b2/figures/04_protein_isoforms.svg": {
+      "bytes": 74950,
+      "sha256": "43a65858e60a7d52a1fce965109949333abb57c901b85ccbd1ed742f512b00b6"
+    },
+    "projects/SDR/phase03b2/figures/04_protein_isoforms.tsv": {
+      "bytes": 635,
+      "sha256": "870510de9edec790aefaaa98d65f1b6c28139589c8d3ed67f20c2b9cd86378fd"
+    },
+    "projects/SDR/phase03b2/figures/05_nonrepresentative_support.png": {
+      "bytes": 49841,
+      "sha256": "7322cfbefbb191aa85316416668a0d4afdcf6dad7fbeeb03e5bb6299a6a8243e"
+    },
+    "projects/SDR/phase03b2/figures/05_nonrepresentative_support.svg": {
+      "bytes": 90225,
+      "sha256": "6701168a53cace2061a875096b65501b1ce94a4e1a576bb2b27e1f262d0512d8"
+    },
+    "projects/SDR/phase03b2/figures/05_nonrepresentative_support.tsv": {
+      "bytes": 88,
+      "sha256": "e28cef19aa673897f8341c36606d0a84a7571150098f301cf234bba6662f058b"
+    },
+    "projects/SDR/phase03b2/figures/06_exact_sequence_dedup.png": {
+      "bytes": 53860,
+      "sha256": "eaabdba1849064e44062692f6cd74d7e1c2da55302377c016fa961906395791e"
+    },
+    "projects/SDR/phase03b2/figures/06_exact_sequence_dedup.svg": {
+      "bytes": 82506,
+      "sha256": "731fdcbe7ef7808fbddbc2c1caceecf33df7c9c62b515a028f75cec0130b8745"
+    },
+    "projects/SDR/phase03b2/figures/06_exact_sequence_dedup.tsv": {
+      "bytes": 275,
+      "sha256": "ffe4969d041820a578f77e01aabf377b0a05c61da34af7fafe9e811c1b62555f"
+    },
+    "projects/SDR/phase03b2/figures/07_polyploid_subgenomes.png": {
+      "bytes": 47825,
+      "sha256": "cfc4a74db50ee8490e02d3d3874b216f93a40c76c403874dabd89bb9f63ad6ef"
+    },
+    "projects/SDR/phase03b2/figures/07_polyploid_subgenomes.svg": {
+      "bytes": 71733,
+      "sha256": "85e0fefaae73cc31d0c469299e066f088ffccbf152d296b588eced5345bada93"
+    },
+    "projects/SDR/phase03b2/figures/07_polyploid_subgenomes.tsv": {
+      "bytes": 87,
+      "sha256": "a330f923d70f197824a7b737453b70340421f4c947c8046593f0cf6f856157b4"
+    },
+    "projects/SDR/phase03b2/figures/08_focal_family_evidence.png": {
+      "bytes": 59482,
+      "sha256": "b5bbf510965d172cdd3ad914d865413bcc9474605af893125afecc99bcf53d06"
+    },
+    "projects/SDR/phase03b2/figures/08_focal_family_evidence.svg": {
+      "bytes": 90195,
+      "sha256": "e1f22ba4846f7cdb2f63b5d8fec3aac1ca5a79784d8b5d39f8abc83583dd3f13"
+    },
+    "projects/SDR/phase03b2/figures/08_focal_family_evidence.tsv": {
+      "bytes": 168,
+      "sha256": "579575830a7bbdc99e33402cbde1e8363691e874dbd05cd7be4a16af5568255a"
+    },
+    "projects/SDR/phase03b2/figures/figure_manifest.json": {
+      "bytes": 1030,
+      "sha256": "6cc986f05e2d9356f29059734152fa108d69a38ac8c44037e3cfeceba1654282"
+    },
+    "projects/SDR/phase03b2/figures/plot.py": {
+      "bytes": 9263,
+      "sha256": "251b73c98f19515cc4c36fb136f267c2842ff178e4903f160a97e33d9dd3cfac"
+    },
+    "projects/SDR/phase03b2/integration/field_dictionary.tsv": {
+      "bytes": 2280,
+      "sha256": "ff0a0ebcde3b6e73bcfb0871346049f64a71b534255c1aeb55c29a24b0049512"
+    },
+    "projects/SDR/phase03b2/integration/outgroup_benchmark_index.tsv": {
+      "bytes": 396,
+      "sha256": "d2f04a86996af72176740872ed0e481e4a39ea84f83532bdbca08d837d2b3854"
+    },
+    "projects/SDR/phase03b2/integration/SDR_family_registry.tsv": {
+      "bytes": 5045,
+      "sha256": "f46b4b11e7ca5175ba3252d23bbaccae24561846e2a24d95c5e100f9c843217e"
+    },
+    "projects/SDR/phase03b2/integration/Triticeae_SDR_gene_catalog.tsv": {
+      "bytes": 3907109,
+      "sha256": "6dc9457f0b7116418448fe62dcec499592c7b130e2ae763814b7fed636760090"
+    },
+    "projects/SDR/phase03b2/integration/Triticeae_SDR_isoform_evidence.tsv": {
+      "bytes": 24275803,
+      "sha256": "0ec5beac13cd80e41aeebe8c0b9b82ec3792fab059323f4afc2fc5b406137772"
+    },
+    "projects/SDR/phase03b2/inventory/dedup_summary.tsv": {
+      "bytes": 443,
+      "sha256": "5f490e34c71736fb0d86e8ac869cf5e67365d381d3d2b149affa1a8c6d9df8c3"
+    },
+    "projects/SDR/phase03b2/inventory/gene_transcript_mapping.tsv": {
+      "bytes": 99786516,
+      "sha256": "05bb2bf9237148cc763fc94edec038723ce44ca1bcb8ccc1c6ea05200a2bd854"
+    },
+    "projects/SDR/phase03b2/inventory/isoform_count_distribution.tsv": {
+      "bytes": 22714,
+      "sha256": "f176664073cc13dd144503376bc45ef2413729e30e59fdc2589b637917bf4a14"
+    },
+    "projects/SDR/phase03b2/inventory/max_isoform_loci.tsv": {
+      "bytes": 792254,
+      "sha256": "f8ce764e7169177aa78d38fce1c7d637e8c2ecfeefd31e88197a6cc8ddd33924"
+    },
+    "projects/SDR/phase03b2/inventory/protein_sequence_dedup.tsv": {
+      "bytes": 108452757,
+      "sha256": "34504831ebe7b172d25a69f4e78f33dad04488ab4871e87b581df70e387b6112"
+    },
+    "projects/SDR/phase03b2/inventory/transcript_biotypes.tsv": {
+      "bytes": 299,
+      "sha256": "3f520df8dc9fadc72bcbebf9269825ba32e6ca8189617cc6acc22a0b3118bc4d"
+    },
+    "projects/SDR/phase03b2/inventory/transcript_inventory.tsv": {
+      "bytes": 622787,
+      "sha256": "094bb6e47a6fd3b513711b4cd1780693be3bce775b6d009bf1b8e96c36f99095"
+    },
+    "projects/SDR/phase03b2/inventory/translation_consistency.tsv": {
+      "bytes": 91536657,
+      "sha256": "0c885bc0337b4d027ee37128c2465c497b3f4a5b336796aa5c5231262aaa6a62"
+    },
+    "projects/SDR/phase03b2/inventory/unique_proteins.fasta": {
+      "bytes": 209139370,
+      "sha256": "75e54b847ad5be57796b3bb082a58d513eed820633c67afe7756058961c1ed04"
+    },
+    "projects/SDR/phase03b2/reports/Cross_Species_Negative_Audit_Report.md": {
+      "bytes": 1407,
+      "sha256": "3eb77a98a6b434c97d07ac11f1414b389ce467aaf4ed8ff661a3a2a07f3fd9cc"
+    },
+    "projects/SDR/phase03b2/reports/Dedup_Equivalence_Report.md": {
+      "bytes": 1826,
+      "sha256": "927d30afc7f70d9149492b41e55732a28a33291cad0e1704712d8a1769726d30"
+    },
+    "projects/SDR/phase03b2/reports/Figure_Index.md": {
+      "bytes": 1613,
+      "sha256": "de6e16f5cd237ea2b220f60ed7a83125ff85d9b54a19c242a6c4dbc598dd893f"
+    },
+    "projects/SDR/phase03b2/reports/Phase03B2_Handoff.md": {
+      "bytes": 2555,
+      "sha256": "a28c3d024e51058a00ac227c6a85ae48d2cd00a0951f8f0c1203db96523363d6"
+    },
+    "projects/SDR/phase03b2/reports/Phase03B2_Report.md": {
+      "bytes": 3191,
+      "sha256": "64cfd0755614f9bbc4f0e64249cc8d1be4a30e423d4f5f5888c10d76e18f0ded"
+    },
+    "projects/SDR/phase03b2/reports/Protocol_Snapshot_Report.md": {
+      "bytes": 1068,
+      "sha256": "88ac5ce0ad6f9e705575e18ed663d82a60d90011ab6d5f2a91425687e45875fa"
+    },
+    "projects/SDR/phase03b2/reports/Species_Input_QC_Report.md": {
+      "bytes": 1111,
+      "sha256": "497eee9ed4afed852c37b7d92fd05939f7d48413c8f95fe107524db5e378c9c6"
+    },
+    "projects/SDR/phase03b2/reports/Triticeae_Integration_Report.md": {
+      "bytes": 4346,
+      "sha256": "5ca97de627a96ed26e7fc96dca21a30441e1f1cb600a2214ce2fea7a4a0c2480"
+    },
+    "projects/SDR/phase03b2/representative/representative_proteins.fasta": {
+      "bytes": 106802834,
+      "sha256": "f792f51ee4ac39ade842df819164ca4f79b01653381850ebde7691a04c7a5fee"
+    },
+    "projects/SDR/phase03b2/representative/representative_selection_audit.tsv": {
+      "bytes": 55045750,
+      "sha256": "09b4f0922743813a504b6250a32d375b2cc7703295b2cd20b526d2d67e96366d"
+    },
+    "projects/SDR/phase03b2/representative/representative_sequence_dedup.tsv": {
+      "bytes": 50481795,
+      "sha256": "0848ad5adcb78e4bd9d67880e0624473732bfd1a72a368a43db05e0f14c9d256"
+    },
+    "projects/SDR/phase03b2/representative/representative_transcripts.tsv": {
+      "bytes": 49934910,
+      "sha256": "852e59c7104f1ad01332b5e5b849f0ea8e022230c2961dba24a8696ce11f4ed9"
+    },
+    "projects/SDR/phase03b2/tests/test_phase03b2.py": {
+      "bytes": 14273,
+      "sha256": "c3d0241f6f9426be62019ed8ac4248c4b7aa91b67305f51fdfcd70904993ef9e"
+    },
+    "projects/SDR/phase03b2/results/Sc/blastp_hits.tsv": {
+      "bytes": 3291116,
+      "sha256": "16825f72a14df922841279d53a12f08b36e1f97a8e747110050218a47a5c5e2e"
+    },
+    "projects/SDR/phase03b2/results/Sc/candidate_proteins.fasta": {
+      "bytes": 205498,
+      "sha256": "575db1d385a06271f3a9660f7e4274bae37effac38a7e68c9ca9d03698b65ad4"
+    },
+    "projects/SDR/phase03b2/results/Sc/candidate_union.tsv": {
+      "bytes": 101706,
+      "sha256": "ad4adff768d11d8f084bcb462ad98db7be7aee39d9cc0914e91f61c430a47ada"
+    },
+    "projects/SDR/phase03b2/results/Sc/far_hits.tsv": {
+      "bytes": 40978,
+      "sha256": "ff818cfb96bbadc2f3fdd963f480f972cff722fcc52be21a3559ee572caa619b"
+    },
+    "projects/SDR/phase03b2/results/Sc/final_classification.tsv": {
+      "bytes": 561765,
+      "sha256": "754b46e8a35807f2632ee515fd89ca291fe59cd18d80af8a6a5df95f1dd455b3"
+    },
+    "projects/SDR/phase03b2/results/Sc/hmm_hits.tsv": {
+      "bytes": 2022079,
+      "sha256": "78eed89049a8483e7e367a0b9332cf685c8c14f20d12ea6d82d6ab1dc0c66ffb"
+    },
+    "projects/SDR/phase03b2/results/Sc/isoform_evidence.tsv": {
+      "bytes": 782154,
+      "sha256": "071826b98119e7b705c567655edd81178980a179e050cd3d90578ab9836567c4"
+    },
+    "projects/SDR/phase03b2/results/Sc/member_evidence.tsv": {
+      "bytes": 782154,
+      "sha256": "071826b98119e7b705c567655edd81178980a179e050cd3d90578ab9836567c4"
+    },
+    "projects/SDR/phase03b2/results/Sc/pfam_hits.tsv": {
+      "bytes": 289222,
+      "sha256": "68ee35eb9a9ec8c1d18703e1af433c5f5b04e386251a7dfc01133a5fdad473ff"
+    },
+    "projects/SDR/phase03b2/results/Sc/quality_control.json": {
+      "bytes": 1037,
+      "sha256": "1e88ff11b6badbdeb50905c197fb2016da590db0eee47edc915bccc26a01946a"
+    },
+    "projects/SDR/phase03b2/results/Td/blastp_hits.tsv": {
+      "bytes": 13878543,
+      "sha256": "fa6c85cebd90e1e66f3a399b1638ed416a00ef463123e959574ea194fcc4b463"
+    },
+    "projects/SDR/phase03b2/results/Td/candidate_proteins.fasta": {
+      "bytes": 1142156,
+      "sha256": "db17541d5541e0014b20433bcf47ec444a3e22b8c7573601e3502b2559362b3e"
+    },
+    "projects/SDR/phase03b2/results/Td/candidate_union.tsv": {
+      "bytes": 270371,
+      "sha256": "44e903c9a111b3de7817f615955e5cc45891ee0743606b59f89cc1daff7e12a6"
+    },
+    "projects/SDR/phase03b2/results/Td/far_hits.tsv": {
+      "bytes": 232506,
+      "sha256": "3d876098d5ff4bd171c5cb6110e69780147a92b6f59b65fdfea452e6b27244ab"
+    },
+    "projects/SDR/phase03b2/results/Td/final_classification.tsv": {
+      "bytes": 1140312,
+      "sha256": "68c87d112d0287d769e0366da8158d1808fd73c0bff64031bd5f0f5facbb7c46"
+    },
+    "projects/SDR/phase03b2/results/Td/hmm_hits.tsv": {
+      "bytes": 9576825,
+      "sha256": "3d83d76ca4e5171415ab6a64408b8ca1271500150b6125defbf9606cb5c9cf06"
+    },
+    "projects/SDR/phase03b2/results/Td/isoform_evidence.tsv": {
+      "bytes": 4649269,
+      "sha256": "e50ecab35959726f6b1920ecd3b499cb4feef859154bb512426d2db4dc03892c"
+    },
+    "projects/SDR/phase03b2/results/Td/member_evidence.tsv": {
+      "bytes": 4199586,
+      "sha256": "90a4a853b26dc3fca136eeb286c1c64e857552492fe29760936ef62415d3123f"
+    },
+    "projects/SDR/phase03b2/results/Td/pfam_hits.tsv": {
+      "bytes": 1399799,
+      "sha256": "85aa04449ca9feaa44203c8059ea0bd92b65c1c76784ddd314611726684e41df"
+    },
+    "projects/SDR/phase03b2/results/Td/quality_control.json": {
+      "bytes": 1117,
+      "sha256": "cd61e3a615aebf83cb3d8d37ddf141382249ba31a071e4de968ddd82d165ba75"
+    },
+    "projects/SDR/phase03b2/results/Tu/blastp_hits.tsv": {
+      "bytes": 4010352,
+      "sha256": "3c9a0517f4fdad9acbb390b37f99a715ad1254a3ebf0d19365bde3cd7fb988ce"
+    },
+    "projects/SDR/phase03b2/results/Tu/candidate_proteins.fasta": {
+      "bytes": 283892,
+      "sha256": "fa5e2e217056a5e2d198d6df95d919c19899a9e0c12c00940700d4724bae4e88"
+    },
+    "projects/SDR/phase03b2/results/Tu/candidate_union.tsv": {
+      "bytes": 124734,
+      "sha256": "00faad67f1205885440e962e6085c5f7936e84889fb4f0ae05b2e9921f1eac81"
+    },
+    "projects/SDR/phase03b2/results/Tu/far_hits.tsv": {
+      "bytes": 51910,
+      "sha256": "0f533261471d6334b906f1cb4d8e372b5a9f6eec50c5c500bc55605cae96e1d1"
+    },
+    "projects/SDR/phase03b2/results/Tu/final_classification.tsv": {
+      "bytes": 577011,
+      "sha256": "579397b7dea3cdd7b608be1b1e2e240c72b2ff499f9d55a0c746bd47e99ae79f"
+    },
+    "projects/SDR/phase03b2/results/Tu/hmm_hits.tsv": {
+      "bytes": 2524128,
+      "sha256": "ca25d7b8a62f9fea3fe8f07f0c021e405766e12ebefcff83a23a2378ea0b9b6b"
+    },
+    "projects/SDR/phase03b2/results/Tu/isoform_evidence.tsv": {
+      "bytes": 1147907,
+      "sha256": "be9b24d7d8f9704eb10a93a49f306314107f06d80b91051fccff9f96b76e9f4d"
+    },
+    "projects/SDR/phase03b2/results/Tu/member_evidence.tsv": {
+      "bytes": 1090965,
+      "sha256": "702371b948582a311dffe2b7248c489e4122fd2c47218d14746df2c4191ee1c0"
+    },
+    "projects/SDR/phase03b2/results/Tu/pfam_hits.tsv": {
+      "bytes": 390285,
+      "sha256": "8192e588f5e0b477814a6627c93e0a1f1700849f1cc47d7ec2593b5c007e5720"
+    },
+    "projects/SDR/phase03b2/results/Tu/quality_control.json": {
+      "bytes": 1175,
+      "sha256": "04e8f3e3982de55fc7a39d7ecd9a1671cd5063e410c8364fdbe01b8c9e0edfab"
+    },
+    "projects/SDR/phase03b2/integration/sequences/sequence_id_mapping.tsv": {
+      "bytes": 8350184,
+      "sha256": "f9bc6203eebee5e8dbaefe70ac88b469d96682de5a33a9b436669604d04fe507"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_accepted_proteins.fasta": {
+      "bytes": 1942001,
+      "sha256": "9cc161a8c1a8787e457dee5b2af7c91e5177e53aa2df4c706109b464a8131c9a"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_ambiguous_proteins.fasta": {
+      "bytes": 2941507,
+      "sha256": "d1f308905266333378143602cc257218cea3aea76fae9dfa2102ddd6a75012a1"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_evidence_CDS.fasta": {
+      "bytes": 2160915,
+      "sha256": "4a70881d6e8d532f351e1a54232f4e2e68a164b20c1027a6d5fc4a90f9db82df"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_evidence_proteins.fasta": {
+      "bytes": 775135,
+      "sha256": "8378bfce60ff1b11d9d68b3d89471a49f5e490d4880b568e571546836061127a"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_high_confidence_proteins.fasta": {
+      "bytes": 1188224,
+      "sha256": "3c5e3264c9746f33193e4303ad65a1f54ff2823576b35243947958aea6a1db0b"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_probable_proteins.fasta": {
+      "bytes": 753777,
+      "sha256": "07a7f7995c356530091656168b81fad0e7cd4fb79829f50e96f521f3890d28c4"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_rejected_proteins.fasta": {
+      "bytes": 44347,
+      "sha256": "d95ce5e06292738d22e13add479366700a5c3a2af94be2aed800e0e54361285f"
+    },
+    "projects/SDR/phase03b2/integration/sequences/Triticeae_SDR_representative_proteins.fasta": {
+      "bytes": 2226079,
+      "sha256": "456faa63b12aaea05cb134e70c1fd51b25951e8922fd8900683817adbc24c0d6"
+    }
+  }
+}

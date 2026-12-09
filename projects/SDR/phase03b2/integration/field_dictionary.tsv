@@ -1,0 +1,26 @@
+field	meaning	scope
+stable_locus_key	物种|组装 accession|官方基因 ID	基因座及异构体
+cross_species_sequence_id	物种|组装 accession|官方蛋白 ID，CDS 输出另加 |CDS	异构体及 FASTA
+representative_protein_id	Phase 03B-T 注释优先级选出的通用代表	基因座
+original_evidence_protein	原 v0.3 基因座汇总的来源蛋白	基因座
+evidence_protein_id	与家族标签一致的接纳异构体优先，再按 v0.3 身份、家族和模型证据选择	基因座
+exact_sequence_group	按官方大写氨基酸序列计算的物种内 SHA-256 组，保留所有星号	异构体
+shared_search_id	实际搜索目标 ID。采用原始全异构体时等于原蛋白 ID	异构体
+original_identity_status	来源阶段的原 v0.3 身份调用	基因座
+audited_identity_status	同口径困难阴性叠加后的身份	基因座
+phase03a1_identity_status	普通小麦历史审计结论	基因座
+identity_status	原单异构体 v0.3 判定。审计身份另存于座级字段	异构体
+SDR_family	可报告的正式编号家族。座级冲突留 NA，原调用及争议候选另存	基因座及异构体
+family_confidence	家族证据层级，独立于 SDR 身份	基因座及异构体
+historical_family_group	保留原命名的历史参考分组	基因座及异构体
+isoform_conflict	同座已接纳异构体存在不同家族调用	基因座
+model_integrity	结构域覆盖、截短、融合或注释模型完整性类别	基因座及异构体
+pfam_evidence	模型:目标起止:模型覆盖:域分数:通过门槛	异构体
+hmm_evidence	模型:目标起止:序列分数:域分数:通过门槛	异构体
+blast_sdr	最佳正参考:百分比一致性:参考覆盖:目标覆盖:位分:期望值:目标起止	异构体
+blast_v03_negative	同一格式的 v0.3 阴性 HSP	异构体
+blast_supplemental_negative	同一格式的困难阴性 HSP	异构体
+source_record_id	精确关联来源证据表的蛋白 ID	异构体
+non_SDR_conflict	至少一个异构体具有非 SDR 竞争域或优势竞争性参考	基因座及异构体
+bounded_comparison	有额外家族复核或相符的 v0.3 局部树证据，且归属和模型无主要冲突	基因座
+evidence_fasta_eligible	身份已接纳、家族有标签、CDS 完整且无重要竞争或模型异常	基因座
