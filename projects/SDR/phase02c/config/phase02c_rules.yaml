@@ -1,0 +1,14 @@
+status: provisional
+base_rules: projects/SDR/phase02b/config/rules.yaml
+cluster_identity: 70
+cluster_reciprocal_coverage: 0.75
+target_fragment_identity: 95
+target_fragment_min_length: 80
+calibration_min_target_clusters: 3
+classification:
+  admission_statuses: [high_confidence, probable]
+  unresolved_status: ambiguous
+transfer:
+  species: Hv
+  background_loci: 48
+  representative_seed_limit_per_family: 3
