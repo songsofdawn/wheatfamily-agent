@@ -1,0 +1,10 @@
+species	scientific_name	taxonomic_group	ploidy	genome_composition	assembly_version	genome_n_fraction	representative_role	decision	rationale
+At	Arabidopsis thaliana	Camelineae	2x	NA	GCA_000001735.1	0.001552114082532679	outgroup	outgroup	十字花科，保留为潜在外群
+Ta	Triticum aestivum	Triticeae	6x	AABBDD	GCA_018294505.1	0.01733141686614276	baseline	baseline	普通小麦六倍体审计基线，复用 Phase 03A.1
+Td	Triticum turgidum subsp. durum	Triticeae	4x	AABB	GCA_900231445.1	0.015496014204299979	AB_allotetraploid	deferred	同为 AABB，栽培材料作为第二轮对照。本轮优先野生祖先背景
+Tdic	Triticum dicoccoides	Triticeae	4x	AABB	GCA_002162155.1	0.014929661361337467	AB_allotetraploid	selected	野生二粒小麦的 AABB 四倍体代表，保留与普通小麦祖先近缘的两个亚基因组
+Tu	Triticum urartu	Triticeae	2x	AA	GCA_003073215.1	0.006242012422502079	A_diploid	deferred	AA 二倍体有代表性，本轮用四倍体覆盖 A/B 背景，优先补齐独立的 D 背景
+Aet	Aegilops tauschii	Triticeae	2x	DD	GCA_002575655.1	0.022704946029506217	D_diploid	selected	选作 DD 二倍体，代表普通小麦 D 亚基因组近缘来源
+Hv	Hordeum vulgare	Triticeae	2x	HH	GCA_904849725.1	0.0003137545090673794	distant_diploid	selected	HH 二倍体远缘麦族代表，主染色体验收通过，基因组 N 比例在远缘候选中较低
+Sc	Secale cereale	Triticeae	2x	RR	GCA_902687465.1	0.023124169605488503	distant_diploid	deferred	RR 二倍体可用于扩展迁移检验，本轮远缘席位优先主染色体质量及既有大麦病例可追溯性
+Os	Oryza sativa Japonica Group	Oryzeae	2x	AA	GCA_001433935.1	0.00031530522715167956	outgroup	outgroup	禾本科稻族，保留为潜在外群
