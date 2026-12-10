@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Ta|GCA_018294505.1|TraesCS2D03G0657700",
+        "TraesCS2D03G0657700.2"
+      ],
+      [
+        "Td|GCA_900231445.1|TRITD2Bv1G141660",
+        "TRITD2Bv1G141660.1"
+      ]
+    ],
+    "CDS_SHA256": [
+      "1ecfa4f63de7646e1c4080bb8a91e604b957ffd22159cae712462f12b50b0119",
+      "ec08f636fea64f0cfe41a5391bc7c976c1dc1e2d550957472232a3bddc9222fd"
+    ],
+    "protein_SHA256": [
+      "3b9e4363c3cb220b3a5a130ab767cc4e29d775a12730e8c3e6f51bc76c6d8ca5",
+      "20ea8a046059588f17b5ae7095d8dcde45fb282015fba24c94c4625eeb46d531"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 357,
+    "protein_A_aa": 356,
+    "protein_B_aa": 248,
+    "effective_codons": 247,
+    "comparable_amino_acids": 247,
+    "coverage_A": 0.6938202247191011,
+    "coverage_B": 0.9959677419354839,
+    "amino_acid_identity": 0.5708502024291497,
+    "gap_fraction": 0.15406162464985995,
+    "removed_columns": 110,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 267,
+    "observed_single_step_synonymous": 62,
+    "observed_single_step_nonsynonymous": 36,
+    "multihit_codons": 75,
+    "shortest_path_synonymous": 107.16666667,
+    "shortest_path_nonsynonymous": 159.83333333,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P1762",
+    "pair_key": "Ta|GCA_018294505.1|TraesCS2D03G0657700 <> Td|GCA_900231445.1|TRITD2Bv1G141660",
+    "scenario": "E",
+    "family": "SDR119C",
+    "layer": "C",
+    "focal_id": "NA",
+    "transcript_A": "TraesCS2D03G0657700.2",
+    "transcript_B": "TRITD2Bv1G141660.1",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P1762",
+    "layer_batch": "C",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "2;3;4;5;6;7;8;9;10;11;12;13;14;15;32;263;264;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308;309;310;311;312;313;314;315;316;317;318;319;320;321;322;323;324;325;326;327;328;329;330;331;332;333;334;335;336;337;338;339;340;341;342;343;344;345;346;347;348;349;350;351;352;353;354;355;356;357",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "relationship_review_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P1762/codon_alignment_filtered.fasta": "44c15989d7ef34067bb7242ca2d74bfc205767f37086729cfbc4678dcd5d33f7",
+    "projects/SDR/phase05c/full_analysis/runs/P1762/codon_alignment_raw.fasta": "883139255700e2440862ef1cc308e58973a85fa092f0625b37a74e1a6995af28",
+    "projects/SDR/phase05c/full_analysis/runs/P1762/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P1762/official_full_CDS.fasta": "204617390e194c5fbfce86ca479cfa77ee19f746a3f79ce4c430999fbefb708e",
+    "projects/SDR/phase05c/full_analysis/runs/P1762/processed_CDS.fasta": "299e57e226f414dda709c0b36323a8f2344413da84e9b9db0f447feecb16b987",
+    "projects/SDR/phase05c/full_analysis/runs/P1762/protein_alignment.fasta": "874d33ab39dcaf5d47bfb935f6b5d75eba56abbd896b36ac6b3eabd7ac4da62f"
+  }
+}

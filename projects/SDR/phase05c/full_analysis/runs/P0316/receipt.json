@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Aet|GCA_002575655.1|AET2Gv21137800",
+        "AET2Gv21137800.1"
+      ],
+      [
+        "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0205240",
+        "HORVU.MOREX.r3.2HG0205240.1"
+      ]
+    ],
+    "CDS_SHA256": [
+      "737a0154ec557865862118c5c3d9d326a9064df328c2f30683eb0fde749f42a7",
+      "96db5b585168eaf078a22e0e5de5938e9bfc1000b4e758bcecc50f8c7e618f55"
+    ],
+    "protein_SHA256": [
+      "ac7ff3c90c283f14bb5174228255a889a7d33109a97a3e27897009d8a2d61d21",
+      "08463a3fdb38f14bf150e92ec4d5cb69f1adc3ad094ab3c8ca5003cce8cb8918"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 308,
+    "protein_A_aa": 308,
+    "protein_B_aa": 211,
+    "effective_codons": 211,
+    "comparable_amino_acids": 211,
+    "coverage_A": 0.685064935064935,
+    "coverage_B": 1.0,
+    "amino_acid_identity": 0.8436018957345972,
+    "gap_fraction": 0.15746753246753248,
+    "removed_columns": 97,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 75,
+    "observed_single_step_synonymous": 23,
+    "observed_single_step_nonsynonymous": 20,
+    "multihit_codons": 13,
+    "shortest_path_synonymous": 33.16666667,
+    "shortest_path_nonsynonymous": 41.83333333,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P0316",
+    "pair_key": "Aet|GCA_002575655.1|AET2Gv21137800 <> Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0205240",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "C",
+    "focal_id": "NA",
+    "transcript_A": "AET2Gv21137800.1",
+    "transcript_B": "HORVU.MOREX.r3.2HG0205240.1",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P0316",
+    "layer_batch": "C",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "13;14;15;16;17;18;19;20;21;54;55;56;57;58;59;60;61;62;230;231;232;233;234;235;236;237;238;239;240;241;242;243;244;245;246;247;248;249;250;251;252;253;254;255;256;257;258;259;260;261;262;263;264;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "relationship_review_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P0316/codon_alignment_filtered.fasta": "b5fe0174bf613766bc5cbbc7e8539accb96ab56423b3863e91bb0bfbf44f16b3",
+    "projects/SDR/phase05c/full_analysis/runs/P0316/codon_alignment_raw.fasta": "ec792f518453e3a607a16ad265aed5ce277a64c387a05fa93993da4332e877b1",
+    "projects/SDR/phase05c/full_analysis/runs/P0316/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P0316/official_full_CDS.fasta": "3a1372f4223fab6d278988ccc64e2462247d5c0fae8bbf1d33fff97609a0f5b9",
+    "projects/SDR/phase05c/full_analysis/runs/P0316/processed_CDS.fasta": "40c76656051f9aeeaee4011635fbb43af18746ef1435398165b361b2774817f1",
+    "projects/SDR/phase05c/full_analysis/runs/P0316/protein_alignment.fasta": "6e34f5f976bca73d3c3765c2eaeb9e9ece2bd6e8d51186b81eb93be432af9fb9"
+  }
+}

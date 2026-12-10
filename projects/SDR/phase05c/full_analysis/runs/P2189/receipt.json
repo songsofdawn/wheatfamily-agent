@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Tdic|GCA_002162155.1|TRIDC2AG053670",
+        "TRIDC2AG053670.1"
+      ],
+      [
+        "Td|GCA_900231445.1|TRITD2Av1G221280",
+        "TRITD2Av1G221280.2"
+      ]
+    ],
+    "CDS_SHA256": [
+      "96f40aafc970e09463461c49cde79a5ef67559e41c125239c807114541a32922",
+      "19155434db796b624705cdab5b55962bd42ff7a859959d46baff2a70fce3c169"
+    ],
+    "protein_SHA256": [
+      "77cac62dcad7de4c6897ac87ba375ef4ab23283b0d86fbead1b42ae4000ddc86",
+      "c67e290d77978435ce9271a15bb06f026dfad4a83fef85e06656ea0f905aaa09"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 309,
+    "protein_A_aa": 308,
+    "protein_B_aa": 204,
+    "effective_codons": 203,
+    "comparable_amino_acids": 203,
+    "coverage_A": 0.6590909090909091,
+    "coverage_B": 0.9950980392156863,
+    "amino_acid_identity": 0.5123152709359606,
+    "gap_fraction": 0.1715210355987055,
+    "removed_columns": 106,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 225,
+    "observed_single_step_synonymous": 49,
+    "observed_single_step_nonsynonymous": 43,
+    "multihit_codons": 57,
+    "shortest_path_synonymous": 84.0,
+    "shortest_path_nonsynonymous": 141.0,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P2189",
+    "pair_key": "Tdic|GCA_002162155.1|TRIDC2AG053670 <> Td|GCA_900231445.1|TRITD2Av1G221280",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "P_sensitivity",
+    "focal_id": "NA",
+    "transcript_A": "TRIDC2AG053670.1",
+    "transcript_B": "TRITD2Av1G221280.2",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P2189",
+    "layer_batch": "P_sensitivity",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;39;40;41;42;43;44;45;46;47;48;49;50;51;52;53;54;55;56;57;58;59;60;61;62;63;64;65;66;67;68;69;70;71;72;73;74;75;76;77;78;79;80;81;82;83;84;85;86;87;88;89;90;91;92;93;94;95;96;97;98;99;100;101;102;103;104;194;227;228",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "provisional_sensitivity_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P2189/codon_alignment_filtered.fasta": "88c7c39ea9340a2b3d7efdbd3fb251143123d0df7260e938eb4c53b3d89a7440",
+    "projects/SDR/phase05c/full_analysis/runs/P2189/codon_alignment_raw.fasta": "dab5a3c175122019a64eaeffbf91921b6aebcb97dc92e75b3e88fa6359685a83",
+    "projects/SDR/phase05c/full_analysis/runs/P2189/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P2189/official_full_CDS.fasta": "d550eb22fcb86fd067e8120c33129e898d1dacac3731d989299b2fa79c37a601",
+    "projects/SDR/phase05c/full_analysis/runs/P2189/processed_CDS.fasta": "a6c3019786f9fa4b0f55aabc548c3d2a348979048cf80e57793694366f91aa16",
+    "projects/SDR/phase05c/full_analysis/runs/P2189/protein_alignment.fasta": "30550936bc6139cdc1ac831e1febd2d4c88a2028c286bd9bb34d1bc8984fef7b"
+  }
+}

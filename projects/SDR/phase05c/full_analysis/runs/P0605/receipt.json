@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0183980",
+        "HORVU.MOREX.r3.2HG0183980.1"
+      ],
+      [
+        "Tdic|GCA_002162155.1|TRIDC2AG053680",
+        "TRIDC2AG053680.2"
+      ]
+    ],
+    "CDS_SHA256": [
+      "6c2b6281e404bd19e76068571b57a492346cd0333cf11a424a1e63713d6a9358",
+      "761257f141b90b967fda29bf823de683881b35dda3172f762919e8759f30393c"
+    ],
+    "protein_SHA256": [
+      "4d94a18a68d1128aafed004fa0952db8d076b876eb52cf8b3f1093ba8938a7b7",
+      "e2625cae73f3719fdfd3e663eb5409356f5325abfbcc20a768621b4e038e98c4"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 323,
+    "protein_A_aa": 323,
+    "protein_B_aa": 188,
+    "effective_codons": 188,
+    "comparable_amino_acids": 188,
+    "coverage_A": 0.5820433436532507,
+    "coverage_B": 1.0,
+    "amino_acid_identity": 0.7127659574468085,
+    "gap_fraction": 0.2089783281733746,
+    "removed_columns": 135,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 125,
+    "observed_single_step_synonymous": 35,
+    "observed_single_step_nonsynonymous": 24,
+    "multihit_codons": 31,
+    "shortest_path_synonymous": 51.33333333,
+    "shortest_path_nonsynonymous": 73.66666667,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P0605",
+    "pair_key": "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0183980 <> Tdic|GCA_002162155.1|TRIDC2AG053680",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "P_sensitivity",
+    "focal_id": "NA",
+    "transcript_A": "HORVU.MOREX.r3.2HG0183980.1",
+    "transcript_B": "TRIDC2AG053680.2",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P0605",
+    "layer_batch": "P_sensitivity",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;39;40;41;42;43;44;45;46;47;48;49;50;51;52;53;54;55;56;57;58;59;60;61;62;63;64;65;66;67;68;69;70;71;72;73;74;75;76;77;78;79;80;81;82;83;84;85;86;87;88;89;90;91;92;93;94;95;96;97;98;99;100;101;102;103;104;105;106;107;108;109;110;111;112;113;114;115;116;117;118;119;120;121;122;123;124;125;126;127;128;129;130;131;132;133;134;135",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "provisional_sensitivity_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P0605/codon_alignment_filtered.fasta": "fd9194106b7cdbf286ae5eaabf030d8e3e705ca09360038a9475a5bbb8bad1c9",
+    "projects/SDR/phase05c/full_analysis/runs/P0605/codon_alignment_raw.fasta": "4dda6de84a4160e7ba182d4e6a9d7879d58c930ba52c5512a3bdb70c55b21419",
+    "projects/SDR/phase05c/full_analysis/runs/P0605/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P0605/official_full_CDS.fasta": "115f422d7b1ca6fc41f377f0151c285b4a567e5afea540ed787dbfeefbae8ba9",
+    "projects/SDR/phase05c/full_analysis/runs/P0605/processed_CDS.fasta": "e4b53172d8a6410657b294ff204fc0983d17d72c6b4d29cc3deb5694275ab9da",
+    "projects/SDR/phase05c/full_analysis/runs/P0605/protein_alignment.fasta": "43cc1d828302f40742f75af7ead780aee45c8cbf08327c3a7a0eed0cd59f0410"
+  }
+}

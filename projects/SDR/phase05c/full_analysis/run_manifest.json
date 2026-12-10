@@ -1,0 +1,84 @@
+{
+  "baseline": "130dde651412cef44bc11e0190878c003ba927b0",
+  "remote_main": "130dde651412cef44bc11e0190878c003ba927b0",
+  "genomic_inputs_preserved": true,
+  "state": {
+    "05C-2A": "COMPLETE",
+    "05C-2B": "COMPLETE",
+    "05C-2C": "COMPLETE",
+    "05C-2D": "COMPLETE",
+    "05D": "STARTED"
+  },
+  "software": {
+    "python": "3.13.13",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "paml": {
+      "tag": "v4.10.10",
+      "url": "https://github.com/abacus-gene/paml/releases/download/v4.10.10/paml-4.10.10-win-x86_64.tar.gz",
+      "release": "https://github.com/abacus-gene/paml/releases/tag/v4.10.10",
+      "sha256": "1de2cd4821391a9b5e32be1699d3afb87c2dc78104275c4dedcb0b3d64a1bdca",
+      "published_digest": "sha256:1de2cd4821391a9b5e32be1699d3afb87c2dc78104275c4dedcb0b3d64a1bdca",
+      "asset": "paml-4.10.10-win-x86_64.tar.gz"
+    },
+    "paml_executables": {
+      "codeml": {
+        "path": "projects/SDR/phase05c/pilot/tools/paml-4.10.10-win-x86_64/bin/codeml.exe",
+        "sha256": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+        "banner": "CODONML in paml version 4.10.10, 27 Jan 2026",
+        "release": "v4.10.10"
+      },
+      "yn00": {
+        "path": "projects/SDR/phase05c/pilot/tools/paml-4.10.10-win-x86_64/bin/yn00.exe",
+        "sha256": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c",
+        "banner": "YN00 in paml version 4.10.10, 27 Jan 2026",
+        "release": "v4.10.10"
+      }
+    },
+    "mafft": {
+      "version": "v7.526 (2024/Apr/26)",
+      "path": ".venv/phase02/mafft/mafft-win/mafft.bat",
+      "sha256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819"
+    }
+  },
+  "rules_sha": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+  "input_manifest_sha256": "2c41c630b7429b04f6ca9024d02d07d0d811c1672137751ee41fc58f89db2326",
+  "code_SHA256": {
+    "formal_compute.py": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+    "copy_evidence.py": "a38254b0d913bb427b22117b0cdb62c302159f83f7184d62fad1ee1e48ab284b",
+    "summarize_rates.py": "a59ada1e98a60e3640e88c6aa3d5f0edaca012b50ff29f65b0c431e79f3eae9a",
+    "plot_formal.py": "de70e612f5cc39ee104da53dc30ad400a417d5f9c45a87311a497f50b1c875fa",
+    "phase05d_inputs.py": "2cf7d6513e63816698294fc0cec9a4054fa59f2ef77caac66cef6984461e87e4",
+    "write_formal_reports.py": "01d7ec9db2cf5ad947d1f46d6095d60df7093f237d4eb90dde51977254e90aa6",
+    "validate_formal.py": "dbe605eb31c49c165844f70dd2e2721c40dc9124fb1702bad4fac4ff5950cbb2"
+  },
+  "commands": [
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/formal_compute.py",
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/copy_evidence.py",
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/summarize_rates.py",
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/plot_formal.py",
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/phase05d_inputs.py",
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/write_formal_reports.py",
+    "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/full_analysis/validate_formal.py seal"
+  ],
+  "worker_receipt": {
+    "seconds": 1128.5,
+    "workers": 8,
+    "completed_QC": 2053,
+    "estimate_method_rows": 4851,
+    "initialization_rows": 4854,
+    "exceptions": 0
+  },
+  "validation": {
+    "pair_registry": 2690,
+    "eligible_pairs": 2053,
+    "QC_complete": 2053,
+    "scenario_methods": 4851,
+    "copy_source_records": 3939,
+    "figures": 5,
+    "execution_exceptions": 0
+  },
+  "phase05D_manifest": "projects/SDR/phase05d/expression/sha256_manifest.tsv",
+  "phase05D_manifest_sha256": "7ad7ef8826e1d2c7220ef4ceaaba7e7f14d971715d004b64232a95ab456d7bd5",
+  "verification_seconds": 1.718
+}

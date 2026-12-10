@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0205240",
+        "HORVU.MOREX.r3.2HG0205240.1"
+      ],
+      [
+        "Ta|GCA_018294505.1|TraesCS2A03G1200700",
+        "TraesCS2A03G1200700.2"
+      ]
+    ],
+    "CDS_SHA256": [
+      "96db5b585168eaf078a22e0e5de5938e9bfc1000b4e758bcecc50f8c7e618f55",
+      "0b30b2957f1acd466625d9243040c412e5931974da93b941f0e7602a144526bf"
+    ],
+    "protein_SHA256": [
+      "08463a3fdb38f14bf150e92ec4d5cb69f1adc3ad094ab3c8ca5003cce8cb8918",
+      "f86c1c341dc8471fecd8eb415e2ddfbf645cb9cfa10409f1f8b0bdc8c93fe50d"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 304,
+    "protein_A_aa": 211,
+    "protein_B_aa": 282,
+    "effective_codons": 189,
+    "comparable_amino_acids": 189,
+    "coverage_A": 0.8957345971563981,
+    "coverage_B": 0.6702127659574468,
+    "amino_acid_identity": 0.7936507936507936,
+    "gap_fraction": 0.18914473684210525,
+    "removed_columns": 115,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 84,
+    "observed_single_step_synonymous": 21,
+    "observed_single_step_nonsynonymous": 24,
+    "multihit_codons": 15,
+    "shortest_path_synonymous": 31.5,
+    "shortest_path_nonsynonymous": 52.5,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P0771",
+    "pair_key": "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0205240 <> Ta|GCA_018294505.1|TraesCS2A03G1200700",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "C",
+    "focal_id": "NA",
+    "transcript_A": "HORVU.MOREX.r3.2HG0205240.1",
+    "transcript_B": "TraesCS2A03G1200700.2",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P0771",
+    "layer_batch": "C",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "5;6;7;8;9;50;51;52;53;54;55;56;57;58;91;92;93;94;95;96;97;98;99;100;101;102;103;104;105;106;107;108;109;110;111;112;226;227;228;229;230;231;232;233;234;235;236;237;238;239;240;241;242;243;244;245;246;247;248;249;250;251;252;253;254;255;256;257;258;259;260;261;262;263;264;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "relationship_review_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P0771/codon_alignment_filtered.fasta": "69f387efcbbf9a832420db7e14bbab15085be36575254c4ac2b26d06567bbbbf",
+    "projects/SDR/phase05c/full_analysis/runs/P0771/codon_alignment_raw.fasta": "4f9277fc7967e28621fc902ced465bf9b2f21ddec47097698f0a57e0b2bbd610",
+    "projects/SDR/phase05c/full_analysis/runs/P0771/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P0771/official_full_CDS.fasta": "a73509001785bd8c197d06c458ac13cbc25d24c542b935521fd4d62a514d3847",
+    "projects/SDR/phase05c/full_analysis/runs/P0771/processed_CDS.fasta": "51b6f158e59d37406595c443b62084302ec2304c27ff9d1dd42ee7daa841cf1c",
+    "projects/SDR/phase05c/full_analysis/runs/P0771/protein_alignment.fasta": "25a244cc830f9628d0d30af937407059a23f1753f6b0afad658d29e28025a528"
+  }
+}

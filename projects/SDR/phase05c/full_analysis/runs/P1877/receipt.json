@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Ta|GCA_018294505.1|TraesCS2D03G0842700",
+        "TraesCS2D03G0842700.3"
+      ],
+      [
+        "Td|GCA_900231445.1|TRITD2Bv1G183490",
+        "TRITD2Bv1G183490.3"
+      ]
+    ],
+    "CDS_SHA256": [
+      "429cc2ef575560f4b3bc3ffa975fe5c25d8b8756c210c71c4be76ebaad948345",
+      "aeb249aaca003e795739baddfb9b1fbfe3abb5dd162b8e74813af3cdf7fa129e"
+    ],
+    "protein_SHA256": [
+      "0a93828568ba6ade4008f3b173e756a675c16db6131a7f9a7a9f21416aa5980d",
+      "3edfb536c19b4c835594d6b557e4840890ed01e4ab1409525559a80ee6b5903e"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 309,
+    "protein_A_aa": 298,
+    "protein_B_aa": 201,
+    "effective_codons": 190,
+    "comparable_amino_acids": 190,
+    "coverage_A": 0.6375838926174496,
+    "coverage_B": 0.945273631840796,
+    "amino_acid_identity": 0.5631578947368421,
+    "gap_fraction": 0.1925566343042071,
+    "removed_columns": 119,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 230,
+    "observed_single_step_synonymous": 59,
+    "observed_single_step_nonsynonymous": 23,
+    "multihit_codons": 63,
+    "shortest_path_synonymous": 103.16666667,
+    "shortest_path_nonsynonymous": 126.83333333,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P1877",
+    "pair_key": "Ta|GCA_018294505.1|TraesCS2D03G0842700 <> Td|GCA_900231445.1|TRITD2Bv1G183490",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "C",
+    "focal_id": "NA",
+    "transcript_A": "TraesCS2D03G0842700.3",
+    "transcript_B": "TRITD2Bv1G183490.3",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P1877",
+    "layer_batch": "C",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "105;106;112;113;114;115;116;117;118;119;120;121;122;204;205;206;207;208;209;210;211;212;213;214;215;216;217;218;219;220;221;222;223;224;225;226;227;228;229;230;231;232;233;234;235;236;237;238;239;240;241;242;243;244;245;246;247;248;249;250;251;252;253;254;255;256;257;258;259;260;261;262;263;264;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308;309",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "relationship_review_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P1877/codon_alignment_filtered.fasta": "3e51a6c831c953d752a24149316248bf4620c900581114f29b90592b4e48a96c",
+    "projects/SDR/phase05c/full_analysis/runs/P1877/codon_alignment_raw.fasta": "95ff4bb130af788a51dfe4ba284322153700dd177c1137ea7e8506bcadfa73b9",
+    "projects/SDR/phase05c/full_analysis/runs/P1877/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P1877/official_full_CDS.fasta": "fb7c1f397e9e13fcc5407f889ee405236f2f9907cd6cba6c9273dc33eb31955a",
+    "projects/SDR/phase05c/full_analysis/runs/P1877/processed_CDS.fasta": "e07c520608a46756c6295f95000c786ca3ef4be5a836dd41ff7b02db74910d5b",
+    "projects/SDR/phase05c/full_analysis/runs/P1877/protein_alignment.fasta": "74a11ff9198239345735039029087571400725392b6fec95d634e8d37c405275"
+  }
+}

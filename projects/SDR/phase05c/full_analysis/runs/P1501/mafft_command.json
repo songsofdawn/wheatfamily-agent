@@ -1,0 +1,15 @@
+{
+  "executable": ".venv/phase02/mafft/mafft-win/mafft.bat",
+  "args": [
+    "--quiet",
+    "--globalpair",
+    "--maxiterate",
+    "1000",
+    "--thread",
+    "1",
+    "--out",
+    "protein_alignment.fasta",
+    "proteins.fasta"
+  ],
+  "exit_code": 0
+}

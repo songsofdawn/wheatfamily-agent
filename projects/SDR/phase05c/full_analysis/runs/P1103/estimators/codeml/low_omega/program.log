@@ -1,0 +1,60 @@
+
+CODONML in paml version 4.10.10, 27 Jan 2026
+
+----------------------------------------------
+Phe F TTT | Ser S TCT | Tyr Y TAT | Cys C TGT
+      TTC |       TCC |       TAC |       TGC
+Leu L TTA |       TCA | *** * TAA | *** * TGA
+      TTG |       TCG |       TAG | Trp W TGG
+----------------------------------------------
+Leu L CTT | Pro P CCT | His H CAT | Arg R CGT
+      CTC |       CCC |       CAC |       CGC
+      CTA |       CCA | Gln Q CAA |       CGA
+      CTG |       CCG |       CAG |       CGG
+----------------------------------------------
+Ile I ATT | Thr T ACT | Asn N AAT | Ser S AGT
+      ATC |       ACC |       AAC |       AGC
+      ATA |       ACA | Lys K AAA | Arg R AGA
+Met M ATG |       ACG |       AAG |       AGG
+----------------------------------------------
+Val V GTT | Ala A GCT | Asp D GAT | Gly G GGT
+      GTC |       GCC |       GAC |       GGC
+      GTA |       GCA | Glu E GAA |       GGA
+      GTG |       GCG |       GAG |       GGG
+----------------------------------------------
+Nice code, uuh?
+ns = 2  	ls = 1164
+Reading sequences, sequential format..
+Reading seq # 1: A       Reading seq # 2: B       
+Sequences read..
+Counting site patterns..  0:00
+Compressing,    126 patterns at    388 /    388 sites (100.0%),  0:00
+Collecting fpatt[] & pose[],    126 patterns at    388 /    388 sites (100.0%),  0:00
+Counting codons..
+
+
+pairwise comparison (Goldman & Yang 1994).
+
+   2 vs.   1
+  npatt=120 
+Iterating by ming2
+Initial: fx=  1982.189551
+x=  0.26395  1.50239  0.38156
+
+  1 h-m-p  0.0000 0.0062  83.3956 ++++YYYYYCCCC  1974.329233  8 0.0027    22 | 0/3
+  2 h-m-p  0.0003 0.0015 142.1333 CYCYC  1970.438575  4 0.0007    35 | 0/3
+  3 h-m-p  0.0109 2.5286   8.6918 ++CYCCC  1966.053744  4 0.1467    50 | 0/3
+  4 h-m-p  1.3513 6.7565   0.0498 YYC    1964.779216  2 1.0352    58 | 0/3
+  5 h-m-p  0.6932 8.0000   0.0744 CC     1964.688676  1 0.8042    69 | 0/3
+  6 h-m-p  1.1106 8.0000   0.0539 YC     1964.671873  1 1.9025    79 | 0/3
+  7 h-m-p  1.6000 8.0000   0.0008 Y      1964.671818  0 0.9719    88 | 0/3
+  8 h-m-p  1.6000 8.0000   0.0001 Y      1964.671818  0 0.9097    97 | 0/3
+  9 h-m-p  1.6000 8.0000   0.0000 C      1964.671818  0 1.6000   106 | 0/3
+ 10 h-m-p  1.6000 8.0000   0.0000 --Y    1964.671818  0 0.0250   117
+
+
+t_NG = 0.31335	MLEs:  0.33578 2.66962 0.14543
+Nucleotide-based analysis (approximate MLEs; use baseml to get proper MLEs):
+
+dHKY (123-4):  0.06912  0.03556  0.20389  0.19160
+kHKY (123-4):  2.20703  1.48632  5.44000  7.49027 (167 four-fold sites)

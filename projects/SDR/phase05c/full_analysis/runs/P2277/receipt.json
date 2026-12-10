@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Tdic|GCA_002162155.1|TRIDC2BG014490",
+        "TRIDC2BG014490.4"
+      ],
+      [
+        "Tu|GCA_003073215.1|TuG1812G0200001009.01",
+        "TuG1812G0200001009.01.T02"
+      ]
+    ],
+    "CDS_SHA256": [
+      "08e65f972cb13e96e2880444b0bce0fef106ae11dd62b24425599eecdc13178a",
+      "5a0ad1a70535e9885ebca7442a4d95f765713898ad39a6b328a2ab5a6f6a31ab"
+    ],
+    "protein_SHA256": [
+      "ce4db59be926608c79fefb96cb87c90b449896b94415396beff90ec1fd6ff7b4",
+      "948f58ac6c75bec3ccf2271806d6a39d8296b266115e9cb4ad44ba9b54ecfe08"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 378,
+    "protein_A_aa": 306,
+    "protein_B_aa": 257,
+    "effective_codons": 185,
+    "comparable_amino_acids": 185,
+    "coverage_A": 0.6045751633986928,
+    "coverage_B": 0.7198443579766537,
+    "amino_acid_identity": 0.6432432432432432,
+    "gap_fraction": 0.2552910052910053,
+    "removed_columns": 193,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 151,
+    "observed_single_step_synonymous": 36,
+    "observed_single_step_nonsynonymous": 30,
+    "multihit_codons": 37,
+    "shortest_path_synonymous": 60.25,
+    "shortest_path_nonsynonymous": 90.75,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P2277",
+    "pair_key": "Tdic|GCA_002162155.1|TRIDC2BG014490 <> Tu|GCA_003073215.1|TuG1812G0200001009.01",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "C",
+    "focal_id": "NA",
+    "transcript_A": "TRIDC2BG014490.4",
+    "transcript_B": "TuG1812G0200001009.01.T02",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P2277",
+    "layer_batch": "C",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "1;2;3;4;5;6;7;8;9;10;11;12;13;14;15;16;17;18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38;39;40;41;42;43;44;45;46;47;48;49;50;51;52;53;54;55;56;57;58;59;60;61;62;63;64;65;66;67;68;69;70;251;252;258;259;260;261;262;263;264;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308;309;310;311;312;313;314;315;316;317;318;319;320;321;322;323;324;325;326;327;328;329;330;331;332;333;334;335;336;337;338;339;340;341;342;343;344;345;346;347;348;349;350;351;352;353;354;355;356;357;358;359;360;361;362;363;364;365;366;367;368;369;370;371;372;373;374;375;376;377;378",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "relationship_review_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P2277/codon_alignment_filtered.fasta": "1191c16b4eec4d47dc1fce0194112795309f22c46a9096f499c4ab7151c9cf92",
+    "projects/SDR/phase05c/full_analysis/runs/P2277/codon_alignment_raw.fasta": "bcdf1fce85c68e57fbf2ff303ffe7515a101f6e93fb1fb371d8d4088f4950ae1",
+    "projects/SDR/phase05c/full_analysis/runs/P2277/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P2277/official_full_CDS.fasta": "88f0ec5fcadcbe2bc94f0feff9af0193872c49e9839f0c26247392dd5d786ecc",
+    "projects/SDR/phase05c/full_analysis/runs/P2277/processed_CDS.fasta": "b06a7b77abeb4eaf8891a4f6bc3b43a8e03bab692e8c4364735ae9952d742a7e",
+    "projects/SDR/phase05c/full_analysis/runs/P2277/protein_alignment.fasta": "c736788a8a74c8a7cd154be95d3c55cb35866431c64cf3f1ccbe3e744354f9d5"
+  }
+}

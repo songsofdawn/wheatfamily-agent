@@ -1,0 +1,85 @@
+{
+  "inputs": {
+    "ends": [
+      [
+        "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0205240",
+        "HORVU.MOREX.r3.2HG0205240.1"
+      ],
+      [
+        "Ta|GCA_018294505.1|TraesCS2B03G1369800",
+        "TraesCS2B03G1369800.1"
+      ]
+    ],
+    "CDS_SHA256": [
+      "96db5b585168eaf078a22e0e5de5938e9bfc1000b4e758bcecc50f8c7e618f55",
+      "aefe811443f962314ba81d2e52dc06b0f0c899f501b2cb9f97d4093a3706e89f"
+    ],
+    "protein_SHA256": [
+      "08463a3fdb38f14bf150e92ec4d5cb69f1adc3ad094ab3c8ca5003cce8cb8918",
+      "de91851525c1a4eb0ee9811e6317186a600183e25f0d93753560382c7af5cfaa"
+    ],
+    "rules_sha256": "41af714c8919a8f7c581bfe9a7fc375ea47ccd763ca50ca95e19ef5168f7c274",
+    "mafft_SHA256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819",
+    "PAML_SHA256": {
+      "codeml": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+      "yn00": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c"
+    },
+    "code_sha256": {
+      "runner": "5e3f11f3f7f21ca261f382c7c5aa2fa5cdc1789689988ec073a746139da7e92a",
+      "alignment": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+      "estimation": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398"
+    },
+    "genetic_code": 1
+  },
+  "qc": {
+    "alignment_aa_columns": 308,
+    "protein_A_aa": 211,
+    "protein_B_aa": 308,
+    "effective_codons": 211,
+    "comparable_amino_acids": 211,
+    "coverage_A": 1.0,
+    "coverage_B": 0.685064935064935,
+    "amino_acid_identity": 0.8388625592417062,
+    "gap_fraction": 0.15746753246753248,
+    "removed_columns": 97,
+    "ambiguous_codons": 0,
+    "internal_stops": 0,
+    "frameshift": 0,
+    "backtranslation_ok": true,
+    "identical_full_CDS": false,
+    "identical_comparable_CDS": false,
+    "observed_nt_differences": 78,
+    "observed_single_step_synonymous": 24,
+    "observed_single_step_nonsynonymous": 21,
+    "multihit_codons": 13,
+    "shortest_path_synonymous": 34.66666667,
+    "shortest_path_nonsynonymous": 43.33333333,
+    "no_viable_path_codons": 0,
+    "pair_codon_qc": "below_grid",
+    "pair_id": "P0772",
+    "pair_key": "Hv|GCA_904849725.1|HORVU.MOREX.r3.2HG0205240 <> Ta|GCA_018294505.1|TraesCS2B03G1369800",
+    "scenario": "E",
+    "family": "SDR114C",
+    "layer": "C",
+    "focal_id": "NA",
+    "transcript_A": "HORVU.MOREX.r3.2HG0205240.1",
+    "transcript_B": "TraesCS2B03G1369800.1",
+    "run_dir": "projects/SDR/phase05c/full_analysis/runs/P0772",
+    "layer_batch": "C",
+    "analysis_origin": "full",
+    "removed_alignment_columns": "13;14;15;16;17;18;19;20;21;54;55;56;57;58;59;60;61;62;230;231;232;233;234;235;236;237;238;239;240;241;242;243;244;245;246;247;248;249;250;251;252;253;254;255;256;257;258;259;260;261;262;263;264;265;266;267;268;269;270;271;272;273;274;275;276;277;278;279;280;281;282;283;284;285;286;287;288;289;290;291;292;293;294;295;296;297;298;299;300;301;302;303;304;305;306;307;308",
+    "full_CDS_equal": false,
+    "coding_differences_excluded": false,
+    "phylogeny_review": "relationship_review_only"
+  },
+  "rates": [],
+  "starts": [],
+  "fingerprints": {
+    "projects/SDR/phase05c/full_analysis/runs/P0772/codon_alignment_filtered.fasta": "422d7d3675616ddcbbcadabfa3585a46bb8322e21a92c9c41bf3c848a76b8d47",
+    "projects/SDR/phase05c/full_analysis/runs/P0772/codon_alignment_raw.fasta": "fd901c04a6762cc2e71340b623303194e12e0f46b06d587770a7dbae087878a3",
+    "projects/SDR/phase05c/full_analysis/runs/P0772/mafft_command.json": "b6334f77b6227dbf550ad15cfb065678b8245a44cc5ae834bca753139d12dd61",
+    "projects/SDR/phase05c/full_analysis/runs/P0772/official_full_CDS.fasta": "f90649e116b8b61090418af22e3cdd86fbee8096639e5164347562415bc7d4bb",
+    "projects/SDR/phase05c/full_analysis/runs/P0772/processed_CDS.fasta": "dc6bfd79cd4193e3785da1745caae9b1badb10caf0c5b817eb6e0a1e29e0e0e4",
+    "projects/SDR/phase05c/full_analysis/runs/P0772/protein_alignment.fasta": "f7eee6ebec15c78211a380d45c210b80259dd5bc89d22c35ec47a7dcf0ba1927"
+  }
+}

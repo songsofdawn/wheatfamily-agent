@@ -1,0 +1,137 @@
+      2    726
+
+A                               ATG GAA GGA GCC ATC CCC AGC CTG CCA AAC ACG AGG GTC GCC GTC GTC ACC GGA GGG AAC AAG GGG ATC GGC TTC GAG GTG TGC CGG CAG CTT GCC AGC GGC GGA ATT GCC GTC GTC CTG ACG GCC CGG GAT GAG ATG AGG GGC GGG GAG GCC GTC GAG AGG CTC AAT GCG CTG GGG CTC TCT CAT GTC GTC TTC CAT CAG CTG GAG ATC ACG GAC GCT TCG AGC GCC GCT GCG CTA GCT GGT TTT CTC AAG GCC CGC TTC GGC AAG CTT GAT ATT CTG GTG AAT GGC CAA GAG TTC GAT AAG AGA GTT GAG TGG ATG CTG AAG AAT GCC CGG GAG CCC ATC GAC AGC GCG AAG AAC AGC GTG AAG ACG AAC TAC TAC GGC ACG AAG CAT GTA ATC GAA GCC CTG CTG CCT CTG CTT CAA GCT TCG TCC GAG GGA AGA ATA GTG AAC GTC TCC TCC AAT TAT GGA CTC CTA AGA CAT ATC GGC AAC GAG GAG GTG AGG CAG GAG CTC AAC GAC GTC GAC AAC CTG ACA GAG GAG AGG TTG GAC GAG CTG CTG GAC AAA TTC ATG AAA GAC TTC GAG GCC GGC GCG CTG GAG CCG CAC GGG TGG CCC ACG AAG TTC TCC GCG TAC AAG GTG GCC AAG ACC GCC ATG AAC GCC TAC TCG AGG ATC CTG GCG AGG AGG CAC CCT GAG CTG CGC GTC AAC TGC GCG CAC CCA GGC TTC GTC AAG ACC GAC 
+B                               ATG GAA GGA GCC ATC TCC AGC GTG CCA AAC ACG AGG ATT GCC GTC GTC ACC GGC GGG AAC AAG GGG ATC GGC TTC GAG GTG TGC TGG CAA CTA GCC AGC GGT GGA ATC ACG GTC GTT CTG ACG GCC CGG GAC GAG ACG AGG GGC GCG GAG GCA GTC GAG AAG CTC ATA GCG CTC GGG GTC ACC AAC GTC GTC TTC CAT CAG CTG GAT GTC ACG GAC ACT TCC AGC ATT GCT ACA CTG GTC GAT TTC CTG AAG ACA CGC TTT GGC AAA CTA GAT ATT CTG TTC GCT GGC ATG GAT TTC GAC CAG ATG CTT GAA TGG ATG GTG AAG AAC GTC CGT GAG CGC ATC GAC AGT GCA AAG AAA GGC GTG CAG ACG AAC TAC TAC GGC ACA AAG CAT GTA ACA GAG GCC GTG TTG CCT CTG CTG CAA TCT TCC TCC GAG GGA AGA ATT GTG AAC GTC TCC TCC ATA TTT GGG CTG CTA AGG CTT ATC AGC AAC GAG AAG GTG AGG CGG GAG CTC AGT GAC ATC GAC AAC ATG ACA GAG GAG AGG CTG GAC GAG CTG CTG AAC AGG TTC CTC AGG GAC TTC GAG GCC GAC GCG CTG GAG GCG TGC GGG TGG CCC ATG GGG TGC TCG GCG TAC AAG GTG GCC AAG GCC GCC ATG AAC GCG TAC TCG AGG ATG TTG GCG AGG AGG CAC CCC GCG CTG CGC GTC AAT TGC GCG CAC CCA GGC TAC TCA AGA CGG ACA 
+
+
+
+Printing out site pattern counts
+
+
+         2        393  P
+
+A                               AAA AAC AAC AAC AAC AAG AAG AAG AAG AAG AAT AAT AAT ACA ACC ACC ACC ACG ACG ACG AGA AGA AGA AGC AGC AGC AGG AGG ATA ATC ATC ATC ATC ATG ATG ATG ATT ATT CAA CAA CAC CAC CAG CAG CAG CAT CAT CAT CCA CCC CCC CCC CCG CCT CCT CGC CGG CGG CGG CTA CTA CTC CTC CTC CTG CTG CTG CTG CTG CTT CTT GAA GAA GAC GAC GAC GAG GAG GAG GAG GAG GAT GAT GCC GCC GCC GCC GCC GCC GCC GCG GCG GCG GCT GCT GCT GCT GGA GGA GGA GGC GGC GGC GGC GGG GGG GGT GTA GTC GTC GTC GTC GTC GTG GTG GTT TAC TAT TCC TCC TCG TCG TCT TGC TGG TTC TTC TTC TTC TTG TTT 
+B                               .GG ..A ... ..T .GT ..A ... .GA C.. GG. ..C .TA GC. ... ... CGG G.. ..A ... .T. ... ..G .TG ... ..T G.. .A. ... ..T .CA ... ..G G.. .C. ... C.C ..C ... ATG ... ... TG. ..A ... .G. A.C ... .T. ... ... .G. T.. G.. ..C ... ... ... ..T T.. ... ..G ... ..G G.. A.. ..C ... G.. T.. ..A ..G ... ..G A.. ACA ... A.. ..A ... ..T .C. ..C ... A.A A.G ATT ..A ... ..G .T. A.A ..A ... A.. ... .TC T.. ... ..C ..G A.. .A. ... ..T .C. ... .A. ... A.. A.T ... ..T TCA ... T.C C.. ... .T. ... ..G ..C ... A.C ... ... .A. .G. ... ..T C.. ..C 
+
+    2    1    7    1    1    1    7    1    2    1    1    2    1    1    1
+    1    1    1    4    1    1    1    1    3    1    1    1    7    1    1
+    4    1    1    1    3    1    1    1    1    1    2    1    1    1    1
+    1    2    1    2    1    1    1    1    1    1    2    1    1    1    1
+    1    2    2    1    1    1    8    3    2    2    1    1    1    1    1
+    6    1    1   13    2    1    2    1    1    1    1    1    8    1    1
+    1    1    5    1    1    1    1    3    1    1    1    1    6    1    1
+    4    1    1    1    1    8    1    1    5    1    1    4    1    3    1
+    2    1    1    2    2    1    1    5    1    1    1
+
+CODONML (in paml version 4.10.10, 27 Jan 2026)  pair.phy
+Model: One dN/dS ratio, 
+Codon frequency model: F3x4
+ns =   2  ls = 242
+
+Codon usage in sequences
+----------------------------------------------------------------------
+Phe TTT   1   2 | Ser TCT   1   1 | Tyr TAT   1   0 | Cys TGT   0   0
+    TTC   8   7 |     TCC   4   6 |     TAC   4   5 |     TGC   2   4
+Leu TTA   0   0 |     TCA   0   1 | *** TAA   0   0 | *** TGA   0   0
+    TTG   1   2 |     TCG   3   2 |     TAG   0   0 | Trp TGG   2   3
+----------------------------------------------------------------------
+Leu CTT   3   2 | Pro CCT   2   1 | His CAT   4   2 | Arg CGT   0   1
+    CTC   5   4 |     CCC   3   2 |     CAC   3   2 |     CGC   2   3
+    CTA   2   3 |     CCA   2   2 | Gln CAA   2   2 |     CGA   0   0
+    CTG  15  13 |     CCG   1   0 |     CAG   3   3 |     CGG   3   3
+----------------------------------------------------------------------
+Ile ATT   2   4 | Thr ACT   0   1 | Asn AAT   4   1 | Ser AGT   0   2
+    ATC   7   6 |     ACC   3   2 |     AAC  10  10 |     AGC   5   4
+    ATA   1   2 |     ACA   1   6 | Lys AAA   2   2 | Arg AGA   3   2
+Met ATG   5   8 |     ACG   6   6 |     AAG  12   9 |     AGG   8  10
+----------------------------------------------------------------------
+Val GTT   1   1 | Ala GCT   4   2 | Asp GAT   3   4 | Gly GGT   1   1
+    GTC  12  12 |     GCC  14   9 |     GAC   8   9 |     GGC   9   8
+    GTA   1   1 |     GCA   0   2 | Glu GAA   2   2 |     GGA   5   3
+    GTG   6   8 |     GCG   7   9 |     GAG  18  14 |     GGG   5   6
+----------------------------------------------------------------------
+
+Codon position x base (3x4) table for each sequence.
+
+#1: A              
+position  1:    T:0.11157    C:0.20661    A:0.28512    G:0.39669
+position  2:    T:0.28926    C:0.21074    A:0.31405    G:0.18595
+position  3:    T:0.11157    C:0.40909    A:0.08678    G:0.39256
+Average         T:0.17080    C:0.27548    A:0.22865    G:0.32507
+
+#2: B              
+position  1:    T:0.13636    C:0.17769    A:0.30992    G:0.37603
+position  2:    T:0.30992    C:0.21488    A:0.26860    G:0.20661
+position  3:    T:0.10331    C:0.38430    A:0.11570    G:0.39669
+Average         T:0.18320    C:0.25895    A:0.23140    G:0.32645
+
+Sums of codon usage counts
+------------------------------------------------------------------------------
+Phe F TTT       3 | Ser S TCT       2 | Tyr Y TAT       1 | Cys C TGT       0
+      TTC      15 |       TCC      10 |       TAC       9 |       TGC       6
+Leu L TTA       0 |       TCA       1 | *** * TAA       0 | *** * TGA       0
+      TTG       3 |       TCG       5 |       TAG       0 | Trp W TGG       5
+------------------------------------------------------------------------------
+Leu L CTT       5 | Pro P CCT       3 | His H CAT       6 | Arg R CGT       1
+      CTC       9 |       CCC       5 |       CAC       5 |       CGC       5
+      CTA       5 |       CCA       4 | Gln Q CAA       4 |       CGA       0
+      CTG      28 |       CCG       1 |       CAG       6 |       CGG       6
+------------------------------------------------------------------------------
+Ile I ATT       6 | Thr T ACT       1 | Asn N AAT       5 | Ser S AGT       2
+      ATC      13 |       ACC       5 |       AAC      20 |       AGC       9
+      ATA       3 |       ACA       7 | Lys K AAA       4 | Arg R AGA       5
+Met M ATG      13 |       ACG      12 |       AAG      21 |       AGG      18
+------------------------------------------------------------------------------
+Val V GTT       2 | Ala A GCT       6 | Asp D GAT       7 | Gly G GGT       2
+      GTC      24 |       GCC      23 |       GAC      17 |       GGC      17
+      GTA       2 |       GCA       2 | Glu E GAA       4 |       GGA       8
+      GTG      14 |       GCG      16 |       GAG      32 |       GGG      11
+------------------------------------------------------------------------------
+
+
+Codon position x base (3x4) table, overall
+
+position  1:    T:0.12397    C:0.19215    A:0.29752    G:0.38636
+position  2:    T:0.29959    C:0.21281    A:0.29132    G:0.19628
+position  3:    T:0.10744    C:0.39669    A:0.10124    G:0.39463
+Average         T:0.17700    C:0.26722    A:0.23003    G:0.32576
+
+Codon frequencies under model, for use in evolver (TTT TTC TTA TTG ... GGG):
+  0.00407310  0.01503914  0.00383811  0.01496081
+  0.00289331  0.01068297  0.00272638  0.01062733
+  0.00396074  0.01462426  0.00000000  0.00000000
+  0.00266858  0.00985323  0.00000000  0.00980191
+  0.00631330  0.02331066  0.00594908  0.02318925
+  0.00448462  0.01655861  0.00422589  0.01647237
+  0.00613914  0.02266761  0.00578496  0.02254955
+  0.00413630  0.01527250  0.00389767  0.01519296
+  0.00977544  0.03609393  0.00921147  0.03590594
+  0.00694393  0.02563914  0.00654332  0.02550560
+  0.00950577  0.03509823  0.00895736  0.03491543
+  0.00640460  0.02364775  0.00603510  0.02352458
+  0.01269449  0.04687198  0.01196212  0.04662785
+  0.00901747  0.03329527  0.00849723  0.03312185
+  0.01234430  0.04557896  0.01163213  0.04534157
+  0.00831708  0.03070923  0.00783725  0.03054928
+
+
+
+Nei & Gojobori 1986. dN/dS (dN, dS)
+(Note: This matrix is not used in later ML. analysis.
+Use runmode = -2 for ML pairwise comparison.)
+
+A                   
+B                    0.3703 (0.1497 0.4042)
+
+pairwise comparison, codon frequencies: F3x4.
+
+
+2 (B) ... 1 (A)
+lnL =-1396.329014
+  0.71854  2.68394  0.20671
+SEs for parameters:
+  0.07652  0.53654  0.04331
+
+t= 0.7185  S=   139.0  N=   587.0  dN/dS=  0.2067  dN = 0.1381  dS = 0.6679
+dN = 0.13806 +- 0.01750   dS = 0.66793 +- 0.11111 (by method 1)
+dN = 0.13806 +- 0.01750   dS = 0.66793 +- 0.11111 (by method 2)

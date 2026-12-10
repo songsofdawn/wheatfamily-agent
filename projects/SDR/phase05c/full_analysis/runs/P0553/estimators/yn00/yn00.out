@@ -1,0 +1,111 @@
+YN00        pair.phy
+
+ns =   2	ls = 285
+
+Codon position x base (3x4) table for each sequence.
+
+A                   
+position  1:    T:0.16140    C:0.16491    A:0.29474    G:0.37895
+position  2:    T:0.28070    C:0.22807    A:0.31579    G:0.17544
+position  3:    T:0.20351    C:0.29825    A:0.15088    G:0.34737
+
+B                   
+position  1:    T:0.13333    C:0.19649    A:0.28772    G:0.38246
+position  2:    T:0.25965    C:0.25614    A:0.28421    G:0.20000
+position  3:    T:0.08421    C:0.41404    A:0.07719    G:0.42456
+
+Average
+position  1:    T:0.14737    C:0.18070    A:0.29123    G:0.38070
+position  2:    T:0.27018    C:0.24211    A:0.30000    G:0.18772
+position  3:    T:0.14386    C:0.35614    A:0.11404    G:0.38596
+
+Codon usage for each species
+----------------------------------------------------------------------
+Phe TTT   4   2 | Ser TCT   1   0 | Tyr TAT   4   0 | Cys TGT   1   0
+    TTC   6  10 |     TCC   6   8 |     TAC   4   7 |     TGC   2   3
+Leu TTA   1   0 |     TCA   5   2 | *** TAA   0   0 | *** TGA   0   0
+    TTG   6   1 |     TCG   4   2 |     TAG   0   0 | Trp TGG   2   3
+----------------------------------------------------------------------
+Leu CTT   6   1 | Pro CCT   4   0 | His CAT   2   1 | Arg CGT   0   1
+    CTC   7   3 |     CCC   2   5 |     CAC   1   3 |     CGC   2   3
+    CTA   4   2 |     CCA   0   1 | Gln CAA   2   0 |     CGA   0   2
+    CTG   7  20 |     CCG   4   3 |     CAG   5   8 |     CGG   1   3
+----------------------------------------------------------------------
+Ile ATT   2   1 | Thr ACT   1   3 | Asn AAT   9   1 | Ser AGT   2   0
+    ATC   3  14 |     ACC   5   7 |     AAC   7  11 |     AGC   4   6
+    ATA   2   0 |     ACA   4   3 | Lys AAA   5   3 | Arg AGA   4   0
+Met ATG   8   5 |     ACG   5   8 |     AAG  12  11 |     AGG  11   9
+----------------------------------------------------------------------
+Val GTT   1   3 | Ala GCT   6   5 | Asp GAT  12   6 | Gly GGT   3   0
+    GTC  15   7 |     GCC   7   8 |     GAC   6   8 |     GGC   8  15
+    GTA   2   0 |     GCA   4   4 | Glu GAA   8   3 |     GGA   2   2
+    GTG   6   5 |     GCG   7  14 |     GAG  13  19 |     GGG   8  10
+----------------------------------------------------------------------
+
+
+Sums
+------------------------------------------------------
+Phe TTT   6 | Ser TCT   1 | Tyr TAT   4 | Cys TGT   1
+    TTC  16 |     TCC  14 |     TAC  11 |     TGC   5
+Leu TTA   1 |     TCA   7 | *** TAA   0 | *** TGA   0
+    TTG   7 |     TCG   6 |     TAG   0 | Trp TGG   5
+------------------------------------------------------
+Leu CTT   7 | Pro CCT   4 | His CAT   3 | Arg CGT   1
+    CTC  10 |     CCC   7 |     CAC   4 |     CGC   5
+    CTA   6 |     CCA   1 | Gln CAA   2 |     CGA   2
+    CTG  27 |     CCG   7 |     CAG  13 |     CGG   4
+------------------------------------------------------
+Ile ATT   3 | Thr ACT   4 | Asn AAT  10 | Ser AGT   2
+    ATC  17 |     ACC  12 |     AAC  18 |     AGC  10
+    ATA   2 |     ACA   7 | Lys AAA   8 | Arg AGA   4
+Met ATG  13 |     ACG  13 |     AAG  23 |     AGG  20
+------------------------------------------------------
+Val GTT   4 | Ala GCT  11 | Asp GAT  18 | Gly GGT   3
+    GTC  22 |     GCC  15 |     GAC  14 |     GGC  23
+    GTA   2 |     GCA   8 | Glu GAA  11 |     GGA   4
+    GTG  11 |     GCG  21 |     GAG  32 |     GGG  18
+------------------------------------------------------
+
+
+
+(A) Nei-Gojobori (1986) method
+
+
+
+Nei & Gojobori 1986. dN/dS (dN, dS)
+(Note: This matrix is not used in later ML. analysis.
+Use runmode = -2 for ML pairwise comparison.)
+
+A                   
+B                    0.1608 (0.2819 1.7534)
+
+
+(B) Yang & Nielsen (2000) method
+
+Yang Z, Nielsen R (2000) Estimating synonymous and nonsynonymous substitution rates under realistic evolutionary models. Mol. Biol. Evol. 17:32-43
+
+(equal weighting of pathways)
+
+seq. seq.     S       N        t   kappa   omega     dN +- SE    dS +- SE
+
+   2    1   191.3   663.7   3.1492  3.1376  0.0735 0.2747 +- 0.0239  3.7385 +- 4.6065
+
+
+(C) LWL85, LPB93 & LWLm methods
+
+Li W.-H., C.-I. Wu, Luo (1985) A new method for estimating synonymous and nonsynonymous rates of nucleotide substitutions considering the relative likelihood of nucleotide and codon changes. Mol. Biol. Evol. 2: 150-174.
+Li W-H (1993) Unbiased estimation of the rates of synonymous and nonsynonymous substitution. J. Mol. Evol. 36:96-99
+Pamilo P, Bianchi NO (1993) Evolution of the Zfx and Zfy genes - rates and interdependence between the genes. Mol. Biol. Evol. 10:271-281
+Yang Z (2006) Computational Molecular Evolution. Oxford University Press, Oxford. Eqs. 2.12 & 2.13
+
+2 (B) vs. 1 (A)
+
+L(i):      543.5     168.0     143.5  sum=    855.0
+Ns(i):   73.5000   52.5000   40.0000  sum= 166.0000
+Nv(i):   56.5000   21.5000   50.0000  sum= 128.0000
+A(i):     0.1763    0.6252    0.8834
+B(i):     0.1165    0.1478    0.5968
+LWL85:  dS =  1.5912 dN =  0.2807 w = 0.1764 S =  199.5 N =  655.5
+LWL85m: dS =  1.3023 dN =  0.3010 w = 0.2311 S =  243.8 N =  611.2 (rho = 0.597)
+LPB93:  dS =  1.3410 dN =  0.3002 w = 0.2239
+
