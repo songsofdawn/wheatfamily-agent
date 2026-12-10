@@ -1,0 +1,44 @@
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/protect.py
+历史数据与交付指纹通过 947 项。
+退出码 0，耗时 9.628 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/integrate_pairs.py
+配对源记录 9720、唯一座对 2690、双方模型 QC 2053，先导 24。
+退出码 0，耗时 2.911 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/codon_alignment.py
+完成 41 个实际模型对账，生成 36 个比对场景。
+退出码 0，耗时 36.573 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/estimate_rates.py
+已运行 33 个实际比对场景、99 个方法级结果、99 次 CODEML 初值。
+退出码 0，耗时 3.488 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/prepare_handoff.py
+退出码 0，耗时 1.403 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/plot_pilot.py
+退出码 0，耗时 1.46 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/write_reports.py
+退出码 0，耗时 0.335 秒。
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05c/pilot/test_pilot.py
+test_boundaries (__main__.EdgeCases.test_boundaries) ... ok
+test_complete_gap_backtranslation (__main__.EdgeCases.test_complete_gap_backtranslation) ... ok
+test_frameshift_stop_ambiguity (__main__.EdgeCases.test_frameshift_stop_ambiguity) ... ok
+test_synthetic_method_diagnostics (__main__.EdgeCases.test_synthetic_method_diagnostics) ... ok
+test_all_fasta_alignment_receipts (__main__.TrueData.test_all_fasta_alignment_receipts) ... ok
+test_counts (__main__.TrueData.test_counts) ... ok
+test_frozen_selection (__main__.TrueData.test_frozen_selection) ... ok
+test_rates_use_qc_and_preserve_identity (__main__.TrueData.test_rates_use_qc_and_preserve_identity) ... FAIL
+test_tree_special (__main__.TrueData.test_tree_special) ... ok
+test_version_membership (__main__.TrueData.test_version_membership) ... ok
+
+======================================================================
+FAIL: test_rates_use_qc_and_preserve_identity (__main__.TrueData.test_rates_use_qc_and_preserve_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\23664\Desktop\wheatfamily-agent\projects\SDR\phase05c\pilot\test_pilot.py", line 104, in test_rates_use_qc_and_preserve_identity
+    self.assertNotEqual(r["dN"],NA)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: 'NA' == 'NA'
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.580s
+
+FAILED (failures=1)
+退出码 1，耗时 1.793 秒。

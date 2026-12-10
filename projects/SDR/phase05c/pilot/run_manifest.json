@@ -1,0 +1,160 @@
+{
+  "baseline": "841b60782436e04251279076e69dc25051db9d4f",
+  "stage": "05C-1",
+  "status": {
+    "05C-1A": "COMPLETE",
+    "05C-1B": "COMPLETE",
+    "05C-1C": "COMPLETE"
+  },
+  "overall_scientific_status": "PARTIAL",
+  "git": {
+    "head": "841b60782436e04251279076e69dc25051db9d4f",
+    "remote_main": "841b60782436e04251279076e69dc25051db9d4f",
+    "tracked_changes": 0,
+    "other_untracked_files": [],
+    "protected_fingerprints": 947,
+    "protected_paths": 946
+  },
+  "software": {
+    "python": "3.13.13",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "paml": {
+      "tag": "v4.10.10",
+      "url": "https://github.com/abacus-gene/paml/releases/download/v4.10.10/paml-4.10.10-win-x86_64.tar.gz",
+      "release": "https://github.com/abacus-gene/paml/releases/tag/v4.10.10",
+      "sha256": "1de2cd4821391a9b5e32be1699d3afb87c2dc78104275c4dedcb0b3d64a1bdca",
+      "published_digest": "sha256:1de2cd4821391a9b5e32be1699d3afb87c2dc78104275c4dedcb0b3d64a1bdca",
+      "asset": "paml-4.10.10-win-x86_64.tar.gz"
+    },
+    "paml_executables": {
+      "codeml": {
+        "path": "projects/SDR/phase05c/pilot/tools/paml-4.10.10-win-x86_64/bin/codeml.exe",
+        "sha256": "028add6e3ffdebecb2d77ec66d262ab473297d7484c22c1b9e069fc2e3071a1e",
+        "banner": "CODONML in paml version 4.10.10, 27 Jan 2026",
+        "release": "v4.10.10"
+      },
+      "yn00": {
+        "path": "projects/SDR/phase05c/pilot/tools/paml-4.10.10-win-x86_64/bin/yn00.exe",
+        "sha256": "0c70d3b173c9545dc917af0e06bd4c402ce2cb02ede44fc6a77b2a27c0c6c85c",
+        "banner": "YN00 in paml version 4.10.10, 27 Jan 2026",
+        "release": "v4.10.10"
+      }
+    },
+    "mafft": {
+      "version": "v7.526 (2024/Apr/26)",
+      "path": ".venv/phase02/mafft/mafft-win/mafft.bat",
+      "sha256": "705d28f1143ced805c2de187911c68a3ec409434cb6a4c07a80d95419dc27819"
+    }
+  },
+  "commands": [
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/protect.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 8.185
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/integrate_pairs.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.803
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/codon_alignment.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 37.721
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/estimate_rates.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 3.392
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/prepare_handoff.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.307
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/plot_pilot.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.431
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/write_reports.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.319
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05c/pilot/test_pilot.py"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.557
+    }
+  ],
+  "input_files": 71,
+  "input_manifest_sha256": "2d72f0833e60622592abf295edcd2682dbcd61283fa8184c8e1c43e7048ecf41",
+  "figures": 3,
+  "tests_passed": 11,
+  "rules_sha256": "612871a26c86121c9b34a3811377965c4bcbffb9d4238c6009308b6314b2c2be",
+  "selection_sha256": "0677cdb5cb3d57af7081095261195f169f117134311110d36396bda41b57001b",
+  "number_of_rate_results": 99,
+  "scenario_count": 33,
+  "code_sha256": {
+    "codon_alignment.py": "a34c795210bce690f3716cc727a59121b0c92b897a4a145d662960b96eb66334",
+    "estimate_rates.py": "ce496c1eb56522035f1cb8a64722d0f9d0a48338c4d8f83529c2420ad1d83398",
+    "integrate_pairs.py": "f6955c3fb1117a4ebef29ec3c82a7e2f72140f32cdda3d8be49d4759feaf39a0",
+    "pilot_common.py": "310a16ff222b92dbd5b2b19aabd271a6b59de9cc464079247a6a12cc18816b90",
+    "pipeline.py": "1ee6f0d925c545a28feb9a61bc72784553b8d0e251b455e262831c5ad2677024",
+    "plot_pilot.py": "f36465318725b5377f7e8c4751efe1d34fd0effc537d860f69a32312463d838b",
+    "prepare_handoff.py": "32db56407493442cb68fbdbc4163bea39d7131ea8b725bbf161a6104fc026afe",
+    "protect.py": "27163db814716ce41c33bb6a80eb1ecc073948c9ecb1981800df5f83577ad5c9",
+    "test_pilot.py": "8cddbed817ea9569a642ccaa40a46dd977f45326aa23623013db45054f4facc7",
+    "write_reports.py": "2a2633d33922280e468b97dd7fd5c105b1b1d66aa19cf8dbf745c59894d7d9bf"
+  }
+}
