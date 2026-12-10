@@ -1,0 +1,82 @@
+{
+  "phase": "05B-2",
+  "baseline": "1c1ad1eaec78a26c3dfc8d5174250e6997533b53",
+  "head": "1c1ad1eaec78a26c3dfc8d5174250e6997533b53",
+  "status": "COMPLETE",
+  "blocked_species": [],
+  "command": "python -B -X utf8 projects/SDR/phase05b/expansion/run_expansion.py",
+  "python": "3.13.13",
+  "biopython": "1.88",
+  "scope": "strict_316_only",
+  "input_manifest_sha256": "96df13f1580a1691ff049c61427d32872cb3433a972aea9dba1e4e4dfead23dd",
+  "frozen_sha256": "500aef4bb9c7d55ec3f7bcaa49827977d4b9189675ee263c217011fe368c5976",
+  "code_sha256": {
+    "adapters.py": "710d094a3727a681d4b1a288026f8944514d7c3c550e02c4fa6554363b8b39e4",
+    "historical.py": "09af29afb776392590ec066e93f12bd9a9edf3ee7b617816768163cd9a66a83f",
+    "pipeline.py": "a6839bb2d98f1877f40cd70658443bed14fcff46e0d922c1c84091a37600da83",
+    "plot_results.py": "4e7f0e5b98c4ab76ee8378dc5afd2dcff53b8c2082f5b8563205dd0a619efbe9",
+    "prepare_inputs.py": "c795f2cab5869e3f85f63362d8cf1af8206dd535157b22e4ad82fa4fbbd266d7",
+    "run_expansion.py": "18c86556a81b1ba316a0d6f0707e3bf27146725062cf54087ece7ff9c75e4ba7",
+    "shared.py": "f5da7262bdad24d65c377f11ed8b7a176d421682dac797a331c0d1a22ecfe997",
+    "statistics_tables.py": "66eb933ca89b953e010493918b9d53fb957e876f3b90d57e81a3cf5810a9b265",
+    "structure.py": "6ae13b0fa6fc8e3ee92bb2069e899f29820c664d40e30bb30e95f6decbcb5738",
+    "test_expansion.py": "2e521c9aa1f7fc9db389b8e7fdab4ff4762e5e5f93967d68a24b3648370d6c64"
+  },
+  "denominator": "Phase05B-1 gene ID dedup with CDS, protein and legal phase values, no phase continuity constraint",
+  "motif_matching": "Phase03C overlapping regex lookahead, MSA only for exact actual tree isoform",
+  "analysis_seconds": 1.14,
+  "table_rows": {
+    "locus_features": 316,
+    "isoform_features": 784,
+    "id_mapping_audit": 784,
+    "cds_reconstruction_audit": 784,
+    "protein_translation_audit": 784,
+    "tree_tip_reconciliation": 316,
+    "motif_domain_evidence": 784,
+    "chromosome_denominators": 116,
+    "isoform_sensitivity": 316,
+    "analysis_eligibility": 316,
+    "exceptions": 201,
+    "adapter_test_results": 24,
+    "species_adapter_audit": 7,
+    "domain_hits": 3216,
+    "motif_occurrences": 1739,
+    "family_distribution": 464,
+    "species_family_summary": 32,
+    "trait_statistics": 288,
+    "tree_auxiliary_tips": 12,
+    "homologous_motif_sites": 25
+  },
+  "pipeline_commands": [
+    {
+      "script": "projects/SDR/phase05b/expansion/prepare_inputs.py",
+      "exit_code": 0,
+      "elapsed_seconds": 5.245
+    },
+    {
+      "script": "projects/SDR/phase05b/expansion/run_expansion.py",
+      "exit_code": 0,
+      "elapsed_seconds": 1.357
+    },
+    {
+      "script": "projects/SDR/phase05b/expansion/plot_results.py",
+      "exit_code": 0,
+      "elapsed_seconds": 14.329
+    },
+    {
+      "script": "projects/SDR/phase05b/expansion/test_expansion.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.374
+    },
+    {
+      "script": "projects/SDR/phase05b/test_phase05b.py",
+      "exit_code": 0,
+      "elapsed_seconds": 0.254
+    }
+  ],
+  "matplotlib": "3.11.2",
+  "pyyaml": "6.0.4",
+  "psutil": "7.2.2",
+  "installed_memory_bytes": 33454538752,
+  "cpu_logical": 16
+}
