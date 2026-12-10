@@ -1,0 +1,97 @@
+{
+  "phase": "05D",
+  "git_baseline": "0c86698f63412a46ae338e0eee87ad0b0f9cea94",
+  "analytical_end_date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "software": {
+    "Python": "3.13.13",
+    "Biopython": "1.88",
+    "NumPy": "2.5.5",
+    "Matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "Pillow": "13.0.0",
+    "BLASTP": "blastp: 2.17.0+",
+    "curl": "curl 8.19.0 (Windows) libcurl/8.19.0 Schannel zlib/1.3.1 WinIDN WinLDAP",
+    "Git": "git version 2.55.0.windows.2"
+  },
+  "commands": [
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/phase_common.py",
+      "purpose": "启动指纹、历史归档、05C 局部合格簇计数",
+      "receipt": "projects/SDR/phase05d/final_analysis/startup.json"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/expression.py",
+      "purpose": "WheatOmics 与 GrainGenes 往返对账、表达矩阵及三元组",
+      "receipt": "projects/SDR/phase05d/final_analysis/expression.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/public_expression.py",
+      "purpose": "公共转录组资源审计与 Kronos 样本矩阵",
+      "receipt": "projects/SDR/phase05d/final_analysis/public_expression.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/promoters.py",
+      "purpose": "官方 GFF3 和基因组的双窗口提取",
+      "receipt": "projects/SDR/phase05d/final_analysis/promoters.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/scan_motifs.py",
+      "purpose": "JASPAR 植物 PSSM 双链扫描和位点 BH",
+      "receipt": "projects/SDR/phase05d/final_analysis/scan_motifs.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/download_annotations.py",
+      "purpose": "官方 BioMart 与 KEGG 来源创建本地快照",
+      "receipt": "projects/SDR/phase05d/final_analysis/download_annotations.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/annotate.py",
+      "purpose": "官方注释对账、背景和超几何 BH",
+      "receipt": "projects/SDR/phase05d/final_analysis/annotate.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/far_references.py",
+      "purpose": "三个前人构建体对官方全蛋白组 BLASTP",
+      "receipt": "projects/SDR/phase05d/final_analysis/far_references.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/figures.py",
+      "purpose": "正文及补充图 SVG、360 dpi PNG 与逐图数据",
+      "receipt": "projects/SDR/phase05d/final_analysis/figure_index.tsv"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/validate.py",
+      "purpose": "实测科学与技术验收",
+      "receipt": "projects/SDR/phase05d/final_analysis/validate.log"
+    },
+    {
+      "command": "& .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05d/final_analysis/seal.py",
+      "purpose": "生成输入、运行和交付清单，回读 SHA-256",
+      "receipt": "projects/SDR/phase05d/final_analysis/sha256_manifest.tsv"
+    }
+  ],
+  "source_manifests": [
+    "projects/SDR/phase05d/final_analysis/input_manifest.tsv",
+    "projects/SDR/phase05d/final_analysis/public_input_audit.tsv",
+    "projects/SDR/phase05d/final_analysis/annotation_resource_receipts.tsv"
+  ],
+  "figure_index": "projects/SDR/phase05d/final_analysis/figure_index.tsv",
+  "claim_index": "projects/SDR/phase05d/final_analysis/Manuscript_Claim_Evidence_Phase05D.tsv",
+  "scope_and_thresholds": "projects/SDR/phase05d/final_analysis/Phase05D_Analysis_Rules.md",
+  "local_only_inputs": [
+    "projects/SDR/phase05d/final_analysis/public_inputs/12870_2023_4369_MOESM2_ESM.xlsx",
+    "projects/SDR/phase05d/final_analysis/public_inputs/allIWGSC_correspondances.csv",
+    "projects/SDR/phase05d/final_analysis/public_inputs/Triticum_aestivum.IWGSC.pep.all.fa.gz",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_taes_release.tsv",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_taes_KO.tsv.gz",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_taes_pathway.tsv.gz",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_taes_pathway_names.tsv",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_taes_Entrez.tsv.gz",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_hvg_release.tsv",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_hvg_KO.tsv",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_hvg_pathway.tsv.gz",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_hvg_pathway_names.tsv",
+    "projects/SDR/phase05d/final_analysis/public_inputs/annotations/KEGG_hvg_Entrez.tsv.gz"
+  ]
+}
