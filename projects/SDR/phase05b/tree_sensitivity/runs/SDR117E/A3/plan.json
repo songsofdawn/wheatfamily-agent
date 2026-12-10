@@ -1,0 +1,43 @@
+{
+  "scenario": {
+    "family": "SDR117E",
+    "scenario": "A3",
+    "design": "A3",
+    "status": "PENDING",
+    "tips": 145,
+    "replaced": 1,
+    "model": "JTT+R4",
+    "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A3",
+    "mode": "realign"
+  },
+  "mafft": [
+    "mafft",
+    "--quiet",
+    "--auto",
+    "--thread",
+    "1",
+    "--out",
+    "alignment.fasta",
+    "input.fasta"
+  ],
+  "iqtree": [
+    "C:\\Users\\23664\\Desktop\\wheatfamily-agent\\.venv\\phase02\\iqtree2\\iqtree-2.4.0-Windows\\bin\\iqtree2.exe",
+    "-s",
+    "alignment.fasta",
+    "-st",
+    "AA",
+    "-m",
+    "JTT+R4",
+    "-alrt",
+    "1000",
+    "-B",
+    "1000",
+    "-seed",
+    "31523",
+    "-T",
+    "2",
+    "--prefix",
+    "ml"
+  ],
+  "input_sha256": "553fd71205fa649649027b7657e3a3beddece1722bd7e653073ce750d91367ad"
+}

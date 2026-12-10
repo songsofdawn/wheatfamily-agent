@@ -1,0 +1,249 @@
+{
+  "stage": "05B-3",
+  "status": "COMPLETE",
+  "subphases": {
+    "05B-3A": "COMPLETE",
+    "05B-3B": "COMPLETE"
+  },
+  "git": {
+    "head": "d71602ded4032b9f49efef71d8a3db7117632a8d",
+    "remote_main": "d71602ded4032b9f49efef71d8a3db7117632a8d",
+    "verified_raw_files": 49,
+    "verified_official_inputs": 126,
+    "verified_protected_records": 681,
+    "verified_protected_files": 680,
+    "tracked_git_changes": 0,
+    "allowed_new_paths": [
+      "projects/SDR/phase05b/sensitivity",
+      "projects/SDR/phase05b/tree_sensitivity",
+      "projects/SDR/phase05b/Phase05B_Final_Handoff.md"
+    ]
+  },
+  "tools": {
+    "python": "3.13.13",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "machine": "Windows",
+    "logical_cpu": 16
+  },
+  "commands": [
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/sensitivity/compute_structure.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/sensitivity/analyze_cohorts.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/sensitivity/orthology.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/sensitivity/plot_results.py"
+    ]
+  ],
+  "tests": [
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05b/sensitivity/test_sensitivity.py"
+      ],
+      "exit_code": 0,
+      "test_count": 8,
+      "seconds": 0.282
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05b/expansion/test_expansion.py"
+      ],
+      "exit_code": 0,
+      "test_count": 18,
+      "seconds": 0.377
+    },
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05b/test_phase05b.py"
+      ],
+      "exit_code": 0,
+      "test_count": 9,
+      "seconds": 0.228
+    }
+  ],
+  "figures": 8,
+  "input_manifest_sha256": "4cf531bdf57828d81ffb976d12cc85bcbf6e6f426ed844c30da06f798e6a26a8",
+  "code_sha256": {
+    "analyze_cohorts.py": "b4694c82726228444c039a267b1ea02f644694ba94adc44c40e010f381c63100",
+    "compute_structure.py": "014d84b0e26a68620a2afb45fdf65f6a9af6aff60742e9fd964279b9b922e121",
+    "orthology.py": "d81f2dcfb41c71923481010f4fde7b08b3e5c07a329069dc2ef87f55a7882a1d",
+    "plot_results.py": "c1c1b9673ead68e562fa61c1c4f38917c7f2ed1e515e19088eacbd9100a4c132",
+    "test_sensitivity.py": "fe8cfc1b2e9bfcb529222020ffb42ce5337d56708fa0fa500e2a7c2de11db987",
+    "validate_delivery.py": "65a2479a0ec9500f47de381729bfa2cd71d771ac4a0e6fa4b53d7448a48a96d3"
+  },
+  "species_runs": [
+    {
+      "species_id": "Ta",
+      "gff_duplicate_gene_ids": "0",
+      "gff_duplicate_transcript_ids": "0",
+      "cds_duplicate_ids": "0",
+      "protein_duplicate_ids": "0",
+      "gff3_seqids": "91588",
+      "genome_seqids": "91588",
+      "matched_gene_ids": "8",
+      "coding_loci": "106190",
+      "main_ena_matches": "21",
+      "main_chromosomes": "21",
+      "strict_loci": "8",
+      "input_status": "PASS",
+      "wall_seconds": "76.595",
+      "peak_rss_bytes": "380399616",
+      "genome_bp_per_second": "190175631",
+      "payload_sha256": "e446401bafbeba6614c754a5cdf01d8136cdc3abcd53bd7b5979f5cd7f99db39",
+      "detail": "NA",
+      "cache": "calculated",
+      "current_seconds": "76.595",
+      "target_loci": "8"
+    },
+    {
+      "species_id": "Td",
+      "gff_duplicate_gene_ids": "0",
+      "gff_duplicate_transcript_ids": "0",
+      "cds_duplicate_ids": "0",
+      "protein_duplicate_ids": "0",
+      "gff3_seqids": "15",
+      "genome_seqids": "15",
+      "matched_gene_ids": "10",
+      "coding_loci": "66545",
+      "main_ena_matches": "14",
+      "main_chromosomes": "14",
+      "strict_loci": "10",
+      "input_status": "PASS",
+      "wall_seconds": "62.902",
+      "peak_rss_bytes": "314855424",
+      "genome_bp_per_second": "166339037",
+      "payload_sha256": "bcdbeb8d339c5d8f586d197110d58687e4a38d5ff847b13c8ee69d4af20274fc",
+      "detail": "NA",
+      "cache": "calculated",
+      "current_seconds": "62.902",
+      "target_loci": "10"
+    },
+    {
+      "species_id": "Tdic",
+      "gff_duplicate_gene_ids": "0",
+      "gff_duplicate_transcript_ids": "0",
+      "cds_duplicate_ids": "0",
+      "protein_duplicate_ids": "0",
+      "gff3_seqids": "14",
+      "genome_seqids": "14",
+      "matched_gene_ids": "36",
+      "coding_loci": "62569",
+      "main_ena_matches": "14",
+      "main_chromosomes": "14",
+      "strict_loci": "36",
+      "input_status": "PASS",
+      "wall_seconds": "68.865",
+      "peak_rss_bytes": "537243648",
+      "genome_bp_per_second": "146359390",
+      "payload_sha256": "79b6648014b196e4cdc6a6edc9dea2ce1429bf104fe4bd1927d84830831471cb",
+      "detail": "NA",
+      "cache": "calculated",
+      "current_seconds": "68.865",
+      "target_loci": "36"
+    },
+    {
+      "species_id": "Tu",
+      "gff_duplicate_gene_ids": "0",
+      "gff_duplicate_transcript_ids": "0",
+      "cds_duplicate_ids": "0",
+      "protein_duplicate_ids": "0",
+      "gff3_seqids": "10284",
+      "genome_seqids": "10284",
+      "matched_gene_ids": "11",
+      "coding_loci": "41449",
+      "main_ena_matches": "7",
+      "main_chromosomes": "7",
+      "strict_loci": "11",
+      "input_status": "PASS",
+      "wall_seconds": "26.214",
+      "peak_rss_bytes": "380399616",
+      "genome_bp_per_second": "185087931",
+      "payload_sha256": "b6707d06353d7c9f36e1e27e02985ed5618e5790f52f13cf3d219aa109a8080e",
+      "detail": "NA",
+      "cache": "calculated",
+      "current_seconds": "26.214",
+      "target_loci": "11"
+    },
+    {
+      "species_id": "Aet",
+      "gff_duplicate_gene_ids": "0",
+      "gff_duplicate_transcript_ids": "0",
+      "cds_duplicate_ids": "0",
+      "protein_duplicate_ids": "0",
+      "gff3_seqids": "109583",
+      "genome_seqids": "109583",
+      "matched_gene_ids": "9",
+      "coding_loci": "39614",
+      "main_ena_matches": "7",
+      "main_chromosomes": "7",
+      "strict_loci": "9",
+      "input_status": "PASS",
+      "wall_seconds": "40.939",
+      "peak_rss_bytes": "522625024",
+      "genome_bp_per_second": "103200259",
+      "payload_sha256": "cd8c2a4de24794b66c721482a7c77c6390ddf87e53273144f23550f064a3601a",
+      "detail": "NA",
+      "cache": "calculated",
+      "current_seconds": "40.939",
+      "target_loci": "9"
+    },
+    {
+      "species_id": "Hv",
+      "gff_duplicate_gene_ids": "0",
+      "gff_duplicate_transcript_ids": "0",
+      "cds_duplicate_ids": "0",
+      "protein_duplicate_ids": "0",
+      "gff3_seqids": "290",
+      "genome_seqids": "290",
+      "matched_gene_ids": "3",
+      "coding_loci": "35825",
+      "main_ena_matches": "7",
+      "main_chromosomes": "7",
+      "strict_loci": "3",
+      "input_status": "PASS",
+      "wall_seconds": "20.377",
+      "peak_rss_bytes": "537243648",
+      "genome_bp_per_second": "207369952",
+      "payload_sha256": "1cf4b4c0c99a810c0450b5c87fbe205262a7e8837809f3774f9da493ab73a84e",
+      "detail": "NA",
+      "cache": "calculated",
+      "current_seconds": "20.377",
+      "target_loci": "3"
+    }
+  ],
+  "reused_strict_loci": 316,
+  "incremental_loci": 77
+}

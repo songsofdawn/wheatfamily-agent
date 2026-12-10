@@ -1,0 +1,11 @@
+claim_id	family	original	disposition	evidence	data	source	test
+C05	SDR114C	四个严格家族各获得可比较的 ML 拓扑，相关分割以双指标评估。	限定为归档输入下的树，分割逐条核查	匹配替换 RF=50，左树双高分割拓扑保留 60/68，在替换树仍双高 58。	tree_comparison.tsv; supported_split_comparison.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C05	SDR117E	四个严格家族各获得可比较的 ML 拓扑，相关分割以双指标评估。	限定为归档输入下的树，分割逐条核查	匹配替换 RF=34，左树双高分割拓扑保留 94/99，在替换树仍双高 90。	tree_comparison.tsv; supported_split_comparison.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C05	SDR119C	四个严格家族各获得可比较的 ML 拓扑，相关分割以双指标评估。	限定为归档输入下的树，分割逐条核查	匹配替换 RF=34，左树双高分割拓扑保留 16/26，在替换树仍双高 15。	tree_comparison.tsv; supported_split_comparison.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C08	four_core_families	补出的多拷贝竞争使 SDR117E 的 3 条严格和 4 条暂定正交候选记录转为待复核。	保留历史计数，树依赖配对另逐对复核	04D 严格配对证据中 27 条的直接双叶分割或其双支持状态改变。保留原双侧锚点、04A/04D 分类与竞争状态。	candidate_pair_tree_changes.tsv; orthology_edge_sensitivity.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C09	four_core_families	在去上限重放后，A/B/D 分组一致，配对证据表由 360 增至 369 行。	保留 04A/04D 成员集对账	建树复核针对蛋白分割，亚基因组组员和配对证据仍引用历史版本。	focal_local_synteny_context.tsv; orthology_edge_sensitivity.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C10	four_core_families	基因顺序和局部共线支持若干复制候选，两对核心片段候选均属 SDR117E。	保留独立的复制候选证据	串联、近端与片段候选依照历史基因顺序和锚点；配对树证据单列。	focal_local_synteny_context.tsv; orthology_edge_sensitivity.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C19	SDR117E	7 系邻域成块信号与锚点切换为候选重排范围提供计算证据。	保留 7 系邻域及候选边界	04E 局部顺序证据独立于本轮重建树。	focal_local_synteny_context.tsv; orthology_edge_sensitivity.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C20	SDR117E	片段复制、复合重排或较早祖先双拷贝保留仍是可检验解释。	保留机制待判	无根蛋白树、侧翼和端点投影无法定根或定位供体。	focal_local_synteny_context.tsv; orthology_edge_sensitivity.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	NA
+C18	SDR117E	两座在 AABB 谱系已共存的解释获同号拷贝和局部共线支持。	保留 AABB 共存解释的树和邻域证据	A3 Ta_Td_4A 99.5/100；A3 Ta_Td_7A 99.9/100；A4_single Ta_Td_4A 100.0/100；A4_single Ta_Td_7A 98.2/100。历史精确全树分割均保留 True。Tdic 4A 对应座仍由独立组装和邻域支持。	focal_split_comparison.tsv; focal_local_synteny_context.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	single
+C18	SDR117E	两座在 AABB 谱系已共存的解释获同号拷贝和局部共线支持。	保留 AABB 共存解释的树和邻域证据	evidence Ta_Td_4A 99.8/100；evidence Ta_Td_7A 99.9/100。历史精确全树分割均保留 True。Tdic 4A 对应座仍由独立组装和邻域支持。	focal_split_comparison.tsv; focal_local_synteny_context.tsv	projects/SDR/phase05a/Claim_Evidence_Matrix.tsv	full

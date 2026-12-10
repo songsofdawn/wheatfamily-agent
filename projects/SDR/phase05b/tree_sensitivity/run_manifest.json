@@ -1,0 +1,289 @@
+{
+  "stage": "05B-4",
+  "status": "COMPLETE",
+  "subphases": {
+    "05B-4A": "COMPLETE",
+    "05B-4B": "COMPLETE"
+  },
+  "git": {
+    "head": "d71602ded4032b9f49efef71d8a3db7117632a8d",
+    "remote_main": "d71602ded4032b9f49efef71d8a3db7117632a8d",
+    "verified_raw_files": 49,
+    "verified_official_inputs": 126,
+    "verified_protected_records": 681,
+    "verified_protected_files": 680,
+    "tracked_git_changes": 0,
+    "allowed_new_paths": [
+      "projects/SDR/phase05b/sensitivity",
+      "projects/SDR/phase05b/tree_sensitivity",
+      "projects/SDR/phase05b/Phase05B_Final_Handoff.md"
+    ]
+  },
+  "tools": {
+    "python": "3.13.13",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "machine": "Windows",
+    "logical_cpu": 16
+  },
+  "commands": [
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/tree_sensitivity/run_trees.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/tree_sensitivity/analyze_trees.py"
+    ],
+    [
+      ".venv/phase02/Scripts/python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "projects/SDR/phase05b/tree_sensitivity/publish.py"
+    ]
+  ],
+  "tests": [
+    {
+      "command": [
+        ".venv/phase02/Scripts/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "projects/SDR/phase05b/tree_sensitivity/test_tree_sensitivity.py"
+      ],
+      "exit_code": 0,
+      "test_count": 5,
+      "seconds": 0.365
+    }
+  ],
+  "figures": 3,
+  "input_manifest_sha256": "c31dec4dcd84d969046b5af6e8008cc40cb51f00d78d6d1e515ac0fcdd7cba8c",
+  "code_sha256": {
+    "analyze_trees.py": "7ff778a20dac84338bacb5ff636fceb3397890807ceb3df93eb95dd1080f203b",
+    "publish.py": "7205fd344b5e7caab4bb0ffaccae9353ff95902a360b96cbe2e59f0ee5f14ed2",
+    "run_trees.py": "9d09ad6c6a4ac8ef531deb68d6fa022cce6cc1383ab0c28bd83c566981573ee7",
+    "test_tree_sensitivity.py": "24ec47642d58710dbf29dc69f3272d0bf5b5885e83c9cc95ae8a0a65246521a4"
+  },
+  "tree_scenario_receipts": [
+    {
+      "family": "SDR114C",
+      "scenario": "archive",
+      "design": "archive",
+      "status": "ARCHIVE",
+      "tips": "114",
+      "replaced": "0",
+      "model": "JTT+I+G4",
+      "path": "projects/SDR/phase03c/SDR114C/strict",
+      "mode": "NA",
+      "alignment_sha256": "NA",
+      "tree_sha256": "NA",
+      "wall_seconds": "NA"
+    },
+    {
+      "family": "SDR114C",
+      "scenario": "control",
+      "design": "control",
+      "status": "COMPLETE",
+      "tips": "114",
+      "replaced": "0",
+      "model": "JTT+I+G4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR114C/control",
+      "mode": "realign",
+      "alignment_sha256": "15a3b3109b758ec9c8de04ea8a7aba052b5a4c72d300730d5c7a5e8258b30be7",
+      "tree_sha256": "ff8709209fe5373ff7a276944c0b7570ffe9abaad5f417fc03a1afe4f668e2de",
+      "wall_seconds": "181.953"
+    },
+    {
+      "family": "SDR114C",
+      "scenario": "evidence",
+      "design": "evidence",
+      "status": "COMPLETE",
+      "tips": "114",
+      "replaced": "22",
+      "model": "JTT+I+G4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR114C/evidence",
+      "mode": "realign",
+      "alignment_sha256": "bc0a798eabcf81ebe86f1bc6c72a0ee970308072460d1419bfd5c85c6a097c9f",
+      "tree_sha256": "584934ef5c0ac7c0b9a24eefe06ffd4f597e6bb64dba563de64f4b67a3d8ccc6",
+      "wall_seconds": "243.926"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "archive",
+      "design": "A0",
+      "status": "ARCHIVE",
+      "tips": "145",
+      "replaced": "0",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase03c/SDR117E/strict",
+      "mode": "NA",
+      "alignment_sha256": "NA",
+      "tree_sha256": "NA",
+      "wall_seconds": "NA"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "control",
+      "design": "A2",
+      "status": "COMPLETE",
+      "tips": "145",
+      "replaced": "0",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/control",
+      "mode": "realign",
+      "alignment_sha256": "995bdd2b7fafe896d070b54e0c2357447e62c0ac0e92754d988cde8a97bb8f17",
+      "tree_sha256": "68115db64da7101b91a5752b0e3795bef7955914fe8caebc3769149f52a7b255",
+      "wall_seconds": "387.825"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "evidence",
+      "design": "evidence",
+      "status": "COMPLETE",
+      "tips": "145",
+      "replaced": "24",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/evidence",
+      "mode": "realign",
+      "alignment_sha256": "062c58c412776c766a208bc85a21ac56e7875f36ac1472c22b0dfcbe47ddc6dd",
+      "tree_sha256": "71c29d357ea5fa9103173280234c351dba2586f075de35ad887381d8aeb27ffc",
+      "wall_seconds": "612.669"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "A1",
+      "design": "A1",
+      "status": "COMPLETE",
+      "tips": "145",
+      "replaced": "0",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A1",
+      "mode": "archive_msa",
+      "alignment_sha256": "995bdd2b7fafe896d070b54e0c2357447e62c0ac0e92754d988cde8a97bb8f17",
+      "tree_sha256": "07e65f72a6be26dca1de04c2419501739b2e08e9ca5d19c4f1e5f6ab4c3bbab0",
+      "wall_seconds": "384.809"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "A3",
+      "design": "A3",
+      "status": "COMPLETE",
+      "tips": "145",
+      "replaced": "1",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A3",
+      "mode": "realign",
+      "alignment_sha256": "5f6389644d913ed0ba5c0d4eca3083f63aa4a97f92e738daf4b1d6f7388b6b5f",
+      "tree_sha256": "ec6da86ac06eef759264d1f0397eecb2c1a608d71b75b8433074cb0314484b42",
+      "wall_seconds": "419.072"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "A4_control",
+      "design": "A4_control",
+      "status": "COMPLETE",
+      "tips": "145",
+      "replaced": "0",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A4_control",
+      "mode": "matched_mask",
+      "alignment_sha256": "e997e9b6f6ab06ffc6d8e206e6734baa59cc1f9bd1b4512b15fa5f9c9275efcd",
+      "tree_sha256": "0fcacf40bdea66747163d4c6e0ded090b5b3ceff31c2610eab94511be539b8f5",
+      "wall_seconds": "162.12"
+    },
+    {
+      "family": "SDR117E",
+      "scenario": "A4_single",
+      "design": "A4_single",
+      "status": "COMPLETE",
+      "tips": "145",
+      "replaced": "1",
+      "model": "JTT+R4",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A4_single",
+      "mode": "matched_mask",
+      "alignment_sha256": "e997e9b6f6ab06ffc6d8e206e6734baa59cc1f9bd1b4512b15fa5f9c9275efcd",
+      "tree_sha256": "0fcacf40bdea66747163d4c6e0ded090b5b3ceff31c2610eab94511be539b8f5",
+      "wall_seconds": "131.804"
+    },
+    {
+      "family": "SDR119C",
+      "scenario": "archive",
+      "design": "archive",
+      "status": "ARCHIVE",
+      "tips": "48",
+      "replaced": "0",
+      "model": "JTT+R2",
+      "path": "projects/SDR/phase03c/SDR119C/strict",
+      "mode": "NA",
+      "alignment_sha256": "NA",
+      "tree_sha256": "NA",
+      "wall_seconds": "NA"
+    },
+    {
+      "family": "SDR119C",
+      "scenario": "control",
+      "design": "control",
+      "status": "COMPLETE",
+      "tips": "48",
+      "replaced": "0",
+      "model": "JTT+R2",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR119C/control",
+      "mode": "realign",
+      "alignment_sha256": "422c6228f13481b7ace9c35e5c936eb1117441040863c4cb628d1b121a513661",
+      "tree_sha256": "dcb8d4aed1a12c7802e5bc4e584949e480596903296ff3492b40171470bc9374",
+      "wall_seconds": "24.385"
+    },
+    {
+      "family": "SDR119C",
+      "scenario": "evidence",
+      "design": "evidence",
+      "status": "COMPLETE",
+      "tips": "48",
+      "replaced": "10",
+      "model": "JTT+R2",
+      "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR119C/evidence",
+      "mode": "realign",
+      "alignment_sha256": "e11acca251428d8466896558e5813c1d1072ba49bb08f534737341748f5b666e",
+      "tree_sha256": "45d73f23a24a1d3cfdd374c9f372ab9abb0ce05d2c03657352420c7caac65f7d",
+      "wall_seconds": "23.82"
+    },
+    {
+      "family": "SDR368C",
+      "scenario": "archive",
+      "design": "archive",
+      "status": "ARCHIVE",
+      "tips": "21",
+      "replaced": "0",
+      "model": "WAG+G4",
+      "path": "projects/SDR/phase03c/SDR368C/strict",
+      "mode": "NA",
+      "alignment_sha256": "NA",
+      "tree_sha256": "NA",
+      "wall_seconds": "NA"
+    }
+  ],
+  "tree_tools": {
+    "mafft": "v7.526 (2024/Apr/26)",
+    "iqtree": "IQ-TREE multicore version 2.4.0 for Windows 64-bit built Feb  7 2025",
+    "iqtree_sha256": "892923b3f7da427e65f796a0c31896aff457d9a2e9d5165e73db140dc8e5bb5a"
+  },
+  "command_receipts": [
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR114C/control/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR114C/evidence/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A1/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A3/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A4_control/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/A4_single/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/control/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR117E/evidence/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR119C/control/plan.json",
+    "projects/SDR/phase05b/tree_sensitivity/runs/SDR119C/evidence/plan.json"
+  ]
+}

@@ -1,0 +1,56 @@
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05b/sensitivity/test_sensitivity.py
+test_alignment_and_unknown_domain (__main__.StructureResults.test_alignment_and_unknown_domain) ... ok
+test_cohort_unique_and_nested (__main__.StructureResults.test_cohort_unique_and_nested) ... ok
+test_group_membership_counts (__main__.StructureResults.test_group_membership_counts) ... ok
+test_incremental_models (__main__.StructureResults.test_incremental_models) ... ok
+test_nested_denominators (__main__.StructureResults.test_nested_denominators) ... ok
+test_reasons_and_subgroups (__main__.StructureResults.test_reasons_and_subgroups) ... ok
+test_strict_pair_reconciliation (__main__.StructureResults.test_strict_pair_reconciliation) ... ok
+test_strict_reuse (__main__.StructureResults.test_strict_reuse) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.045s
+
+OK
+退出码 0
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05b/expansion/test_expansion.py
+test_denominator_gene_dedup_and_legal_phase_only (__main__.Contracts.test_denominator_gene_dedup_and_legal_phase_only) ... ok
+test_duplicate_keys_and_cross_species_homonyms (__main__.Contracts.test_duplicate_keys_and_cross_species_homonyms) ... ok
+test_empty_table_header (__main__.Contracts.test_empty_table_header) ... ok
+test_forward_reverse_phase_and_split_codon (__main__.Contracts.test_forward_reverse_phase_and_split_codon) ... ok
+test_missing_utr_and_model_specific_failure (__main__.Contracts.test_missing_utr_and_model_specific_failure) ... ok
+test_multiple_parents_share_exon (__main__.Contracts.test_multiple_parents_share_exon) ... ok
+test_overlaps_and_msa_guard (__main__.Contracts.test_overlaps_and_msa_guard) ... ok
+test_partial_phase_keeps_cds_bases (__main__.Contracts.test_partial_phase_keeps_cds_bases) ... ok
+test_streamed_title_across_chunk_boundary (__main__.Contracts.test_streamed_title_across_chunk_boundary) ... ok
+test_terminal_stop_and_incomplete_codon (__main__.Contracts.test_terminal_stop_and_incomplete_codon) ... ok
+test_adapters_and_provenance (__main__.RealResults.test_adapters_and_provenance) ... ok
+test_all_transcripts_retained_with_explicit_qc (__main__.RealResults.test_all_transcripts_retained_with_explicit_qc) ... ok
+test_denominators_and_distribution_conserve_total (__main__.RealResults.test_denominators_and_distribution_conserve_total) ... ok
+test_freeze_and_unique_loci (__main__.RealResults.test_freeze_and_unique_loci) ... ok
+test_pilot_structure_tree_and_denominators (__main__.RealResults.test_pilot_structure_tree_and_denominators) ... ok
+test_real_figures_and_source_values (__main__.RealResults.test_real_figures_and_source_values) ... ok
+test_remaining_figure_data_matches_sources (__main__.RealResults.test_remaining_figure_data_matches_sources) ... ok
+test_tree_roles_references_and_td_mismatch (__main__.RealResults.test_tree_roles_references_and_td_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.153s
+
+OK
+退出码 0
+执行 .venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase05b/test_phase05b.py
+test_actual_chromosome_groups_and_unplaced_boundary (__main__.PilotTests.test_actual_chromosome_groups_and_unplaced_boundary) ... ok
+test_denominator_counts_gene_once_and_requires_official_ids (__main__.PilotTests.test_denominator_counts_gene_once_and_requires_official_ids) ... ok
+test_fastas_stream_window_and_header_across_chunks (__main__.PilotTests.test_fastas_stream_window_and_header_across_chunks) ... ok
+test_protected_historical_files_and_delivery_scope (__main__.PilotTests.test_protected_historical_files_and_delivery_scope) ... ok
+test_real_isoform_inventory_and_gff_model_mapping (__main__.PilotTests.test_real_isoform_inventory_and_gff_model_mapping) ... ok
+test_real_phase_and_translation (__main__.PilotTests.test_real_phase_and_translation) ... ok
+test_real_td_7a_differences_and_domain_models (__main__.PilotTests.test_real_td_7a_differences_and_domain_models) ... ok
+test_real_tree_tips_include_the_alternative_td_7a_model (__main__.PilotTests.test_real_tree_tips_include_the_alternative_td_7a_model) ... ok
+test_split_codon_on_both_strands (__main__.PilotTests.test_split_codon_on_both_strands) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.109s
+
+OK
+退出码 0

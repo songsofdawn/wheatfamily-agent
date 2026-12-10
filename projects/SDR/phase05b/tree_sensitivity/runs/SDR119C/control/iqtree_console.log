@@ -1,0 +1,180 @@
+IQ-TREE multicore version 2.4.0 for Windows 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    wyz (AVX512, FMA3, 31 GB RAM)
+Command: C:\Users\23664\Desktop\wheatfamily-agent\.venv\phase02\iqtree2\iqtree-2.4.0-Windows\bin\iqtree2.exe -s alignment.fasta -st AA -m JTT+R2 -alrt 1000 -B 1000 -seed 31523 -T 2 --prefix ml
+Seed:    31523 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Dec 10 16:37:42 2026
+Kernel:  AVX+FMA - 2 threads (16 CPU cores detected)
+
+Reading alignment file alignment.fasta ... Fasta format detected
+Reading fasta file: done in 0.0003423 secs
+Alignment most likely contains protein sequences
+Alignment has 48 sequences with 512 columns, 465 distinct patterns
+295 parsimony-informative, 73 singleton sites, 144 constant sites
+      Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.80006e-005 secs
+   1  L001   28.12%    passed     96.23%
+   2  L002   20.70%    passed     77.23%
+   3  L003   28.12%    passed     98.13%
+   4  L004   51.56%    passed     56.41%
+   5  L005   28.12%    passed     99.12%
+   6  L006   31.45%    passed     92.54%
+   7  L007   34.57%    passed     92.98%
+   8  L008   24.02%    passed     27.15%
+   9  L009   34.18%    passed     99.64%
+  10  L010   31.64%    passed     98.93%
+  11  L011   24.41%    passed     15.34%
+  12  L012   31.84%    passed     84.05%
+  13  L013   31.45%    passed     96.91%
+  14  L014   24.41%    passed     25.14%
+  15  L015   31.84%    passed     83.90%
+  16  L016   28.12%    passed     96.23%
+  17  L017   28.12%    passed     95.95%
+  18  L018   51.56%    passed     56.41%
+  19  L019   29.49%    passed     99.84%
+  20  L020   31.45%    passed     98.98%
+  21  L021   24.41%    passed     25.33%
+  22  L022   28.12%    passed     95.95%
+  23  L023   34.57%    passed     91.22%
+  24  L024   27.73%    passed     25.49%
+  25  L025   56.25%    passed     59.46%
+  26  L026   31.84%    passed     84.05%
+  27  L027   28.12%    passed     95.95%
+  28  L028   31.45%    passed     99.81%
+  29  L029   24.41%    passed     23.97%
+  30  L030   31.84%    passed     75.97%
+  31  L031   31.45%    passed     99.86%
+  32  L032   27.15%    passed     92.69%
+  33  L033   31.45%    passed     96.91%
+  34  L034   24.80%    passed     28.77%
+  35  L035   31.84%    passed     83.90%
+  36  L036   28.12%    passed     94.00%
+  37  L037   27.34%    passed     94.93%
+  38  L038   31.25%    passed     99.60%
+  39  L039   26.37%    passed     51.05%
+  40  L040   31.84%    passed     69.39%
+  41  L041   28.12%    passed     99.46%
+  42  L042   31.45%    passed     94.31%
+  43  L043   31.25%    passed     95.70%
+  44  L044   31.84%    passed     85.20%
+  45  L045   25.00%    passed     21.52%
+  46  R046   20.70%    passed     90.57%
+  47  R047   22.85%    passed     84.97%
+  48  R048   24.02%    passed      5.24%
+WARNING: 3 sequences contain more than 50% gaps/ambiguity
+****  TOTAL   30.22%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: L016 is identical to L001 but kept for subsequent analysis
+NOTE: L018 is identical to L004 but kept for subsequent analysis
+NOTE: L026 is identical to L012 but kept for subsequent analysis
+NOTE: L033 is identical to L013 but kept for subsequent analysis
+NOTE: L035 is identical to L015 but kept for subsequent analysis
+NOTE: L022 is identical to L017 but kept for subsequent analysis
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.003 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 31523)...
+
+NOTE: 9 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -7519.543
+2. Current log-likelihood: -7401.578
+3. Current log-likelihood: -7399.106
+4. Current log-likelihood: -7398.566
+5. Current log-likelihood: -7398.441
+Optimal log-likelihood: -7398.404
+Site proportion and rates:  (0.338,0.266) (0.662,1.374)
+Parameters optimization took 5 rounds (0.172 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0187537 secs using 166.6% CPU
+Computing ML distances took 0.018910 sec (of wall-clock time) 0.031250 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 9.02005e-005 secs
+Computing RapidNJ tree took 0.000295 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -7497.390
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.349 second
+Computing log-likelihood of 98 initial trees ... 0.736 seconds
+Current best score: -7398.404
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -7389.441
+UPDATE BEST LOG-LIKELIHOOD: -7389.438
+UPDATE BEST LOG-LIKELIHOOD: -7389.438
+UPDATE BEST LOG-LIKELIHOOD: -7389.438
+Iteration 10 / LogL: -7389.438 / Time: 0h:0m:3s
+UPDATE BEST LOG-LIKELIHOOD: -7389.437
+UPDATE BEST LOG-LIKELIHOOD: -7389.437
+Iteration 20 / LogL: -7389.438 / Time: 0h:0m:4s
+Finish initializing candidate tree set (2)
+Current best tree score: -7389.437 / CPU time: 4.194
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -7557.604 / Time: 0h:0m:6s (0h:0m:15s left)
+Iteration 40 / LogL: -7392.645 / Time: 0h:0m:8s (0h:0m:12s left)
+Iteration 50 / LogL: -7389.438 / Time: 0h:0m:9s (0h:0m:10s left)
+Log-likelihood cutoff on original alignment: -7433.650
+Iteration 60 / LogL: -7393.486 / Time: 0h:0m:11s (0h:0m:8s left)
+Iteration 70 / LogL: -7393.063 / Time: 0h:0m:13s (0h:0m:6s left)
+Iteration 80 / LogL: -7393.063 / Time: 0h:0m:15s (0h:0m:4s left)
+UPDATE BEST LOG-LIKELIHOOD: -7389.437
+Iteration 90 / LogL: -7394.223 / Time: 0h:0m:16s (0h:0m:2s left)
+Iteration 100 / LogL: -7389.441 / Time: 0h:0m:18s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -7433.650
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.997
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:19s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7389.437
+2. Current log-likelihood: -7389.374
+3. Current log-likelihood: -7389.268
+4. Current log-likelihood: -7389.175
+5. Current log-likelihood: -7389.093
+6. Current log-likelihood: -7389.023
+7. Current log-likelihood: -7388.961
+8. Current log-likelihood: -7388.911
+9. Current log-likelihood: -7388.897
+Optimal log-likelihood: -7388.896
+Site proportion and rates:  (0.315,0.227) (0.685,1.355)
+Parameters optimization took 9 rounds (0.318 sec)
+BEST SCORE FOUND : -7388.896
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.287 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file ml.splits.nex
+Total tree length: 4.903
+
+Total number of iterations: 102
+CPU time used for tree search: 37.031 sec (0h:0m:37s)
+Wall-clock time used for tree search: 19.042 sec (0h:0m:19s)
+Total CPU time used: 38.891 sec (0h:0m:38s)
+Total wall-clock time used: 20.002 sec (0h:0m:20s)
+
+Computing bootstrap consensus tree...
+Reading input file ml.splits.nex...
+48 taxa and 239 splits.
+Consensus tree written to ml.contree
+Reading input trees file ml.contree
+Log-likelihood of consensus tree: -7388.910
+
+Analysis results written to: 
+  IQ-TREE report:                ml.iqtree
+  Maximum-likelihood tree:       ml.treefile
+  Likelihood distances:          ml.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          ml.splits.nex
+  Consensus tree:                ml.contree
+  Screen log file:               ml.log
+
+Date and Time: Thu Dec 10 16:38:02 2026

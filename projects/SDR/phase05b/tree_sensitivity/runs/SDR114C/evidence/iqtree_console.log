@@ -1,0 +1,282 @@
+IQ-TREE multicore version 2.4.0 for Windows 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    wyz (AVX512, FMA3, 31 GB RAM)
+Command: C:\Users\23664\Desktop\wheatfamily-agent\.venv\phase02\iqtree2\iqtree-2.4.0-Windows\bin\iqtree2.exe -s alignment.fasta -st AA -m JTT+I+G4 -alrt 1000 -B 1000 -seed 31523 -T 2 --prefix ml
+Seed:    31523 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Dec 10 16:38:12 2026
+Kernel:  AVX+FMA - 2 threads (16 CPU cores detected)
+
+Reading alignment file alignment.fasta ... Fasta format detected
+Reading fasta file: done in 0.0017785 secs
+Alignment most likely contains protein sequences
+Alignment has 114 sequences with 1133 columns, 494 distinct patterns
+322 parsimony-informative, 81 singleton sites, 730 constant sites
+      Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 5.10998e-005 secs
+   1  L001   72.46%    passed     54.14%
+   2  L002   72.46%    passed     60.32%
+   3  L003   72.29%    passed     98.88%
+   4  L004   67.96%    passed     59.28%
+   5  L005   74.40%    passed     41.41%
+   6  L006   72.73%    passed     87.76%
+   7  L007   73.08%    passed     99.09%
+   8  L008   73.08%    passed     74.18%
+   9  L009   72.99%    passed     84.08%
+  10  L010   70.43%    passed     91.71%
+  11  L011   75.11%    passed     90.23%
+  12  L012   72.29%    passed     97.90%
+  13  L013   66.73%    passed     55.90%
+  14  L014   74.40%    passed     52.15%
+  15  L015   72.73%    passed     85.83%
+  16  L016   76.79%    passed     99.73%
+  17  L017   74.67%    passed     93.99%
+  18  L018   72.99%    passed     86.98%
+  19  L019   72.99%    passed     80.21%
+  20  L020   72.82%    passed     66.15%
+  21  L021   72.29%    passed     99.23%
+  22  L022   66.81%    passed     35.11%
+  23  L023   74.23%    passed     42.76%
+  24  L024   72.73%    passed     94.36%
+  25  L025   72.29%    passed     87.03%
+  26  L026   73.70%    passed     91.07%
+  27  L027   72.82%    passed     89.35%
+  28  L028   71.58%    passed     31.32%
+  29  L029   71.67%    passed     37.28%
+  30  L030   71.58%    passed     31.95%
+  31  L031   74.23%    passed     60.06%
+  32  L032   74.32%    passed     65.76%
+  33  L033   74.23%    passed     60.23%
+  34  L034   80.41%    passed     50.73%
+  35  L035   72.90%    passed     99.25%
+  36  L036   72.46%    passed     54.14%
+  37  L037   72.29%    passed     98.88%
+  38  L038   71.84%    passed     64.25%
+  39  L039   74.40%    passed     41.41%
+  40  L040   82.88%    passed     78.16%
+  41  L041   74.93%    passed     99.69%
+  42  L042   73.08%    passed     74.18%
+  43  L043   72.99%    passed     82.57%
+  44  L044   70.43%    passed     91.71%
+  45  L045   73.43%    passed     96.36%
+  46  L046   72.29%    passed     99.53%
+  47  L047   66.73%    passed     55.90%
+  48  L048   74.40%    passed     50.31%
+  49  L049   82.26%    passed     88.19%
+  50  L050   78.64%    passed     99.73%
+  51  L051   74.67%    passed     93.99%
+  52  L052   70.43%    passed     92.31%
+  53  L053   72.82%    passed     66.15%
+  54  L054   72.02%    passed     56.65%
+  55  L055   74.32%    passed     65.76%
+  56  L056   80.41%    passed     50.73%
+  57  L057   74.76%    passed     99.74%
+  58  L058   74.40%    passed     57.35%
+  59  L059   72.29%    passed     98.88%
+  60  L060   72.82%    passed     87.91%
+  61  L061   72.46%    passed     98.06%
+  62  L062   72.99%    passed     96.55%
+  63  L063   72.73%    passed     91.07%
+  64  L064   74.14%    passed     60.98%
+  65  L065   74.14%    passed     69.64%
+  66  L066   72.55%    passed     66.21%
+  67  L067   72.37%    passed     99.36%
+  68  L068   72.37%    passed     74.63%
+  69  L069   72.29%    passed     98.71%
+  70  L070   77.32%    passed     17.69%
+  71  L071   74.23%    passed     51.96%
+  72  L072   72.73%    passed     90.46%
+  73  L073   72.73%    passed     99.61%
+  74  L074   73.08%    passed     75.88%
+  75  L075   72.99%    passed     84.72%
+  76  L076   72.64%    passed     94.33%
+  77  L077   70.43%    passed     96.55%
+  78  L078   72.37%    passed     99.37%
+  79  L079   72.46%    passed     65.75%
+  80  L080   72.46%    passed     74.66%
+  81  L081   72.29%    passed     99.23%
+  82  L082   74.23%    passed     44.61%
+  83  L083   72.73%    passed     92.62%
+  84  L084   72.99%    passed     83.78%
+  85  L085   72.82%    passed     89.74%
+  86  L086   71.58%    passed     31.95%
+  87  L087   73.08%    passed     92.57%
+  88  L088   72.46%    passed     52.33%
+  89  L089   72.29%    passed     97.57%
+  90  L090   67.61%    passed     37.77%
+  91  L091   74.32%    passed     46.51%
+  92  L092   65.49%    passed     41.16%
+  93  L093   71.49%    passed     95.12%
+  94  L094   72.99%    passed     99.00%
+  95  L095   72.73%    passed     76.55%
+  96  L096   72.82%    passed     96.56%
+  97  L097   81.38%    passed     81.25%
+  98  L098   71.58%    passed     41.66%
+  99  L099   74.23%    passed     65.84%
+ 100  L100   72.90%    passed     99.15%
+ 101  L101   72.46%    passed     47.55%
+ 102  L102   72.29%    passed     99.68%
+ 103  L103   74.23%    passed     57.58%
+ 104  L104   72.73%    passed     77.20%
+ 105  L105   72.82%    passed     95.37%
+ 106  L106   72.90%    passed     96.15%
+ 107  L107   73.08%    passed     98.36%
+ 108  L108   70.08%    passed     87.29%
+ 109  L109   72.73%    passed     90.43%
+ 110  L110   71.67%    passed     64.70%
+ 111  L111   74.23%    passed     66.80%
+ 112  R112   73.87%    passed     23.18%
+ 113  R113   18.36%    failed      0.02%
+ 114  R114   64.43%    passed     94.22%
+WARNING: 113 sequences contain more than 50% gaps/ambiguity
+****  TOTAL   72.53%  1 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: L036 is identical to L001 but kept for subsequent analysis
+NOTE: L037 is identical to L003 but kept for subsequent analysis
+NOTE: L039 is identical to L005 but kept for subsequent analysis
+NOTE: L042 is identical to L008 but kept for subsequent analysis
+NOTE: L044 is identical to L010 but kept for subsequent analysis
+NOTE: L047 is identical to L013 but kept for subsequent analysis
+NOTE: L051 is identical to L017 but kept for subsequent analysis
+NOTE: L053 is identical to L020 but kept for subsequent analysis
+NOTE: L081 is identical to L021 but kept for subsequent analysis
+NOTE: L086 is identical to L030 but kept for subsequent analysis
+NOTE: L055 is identical to L032 but kept for subsequent analysis
+NOTE: L056 is identical to L034 but kept for subsequent analysis
+NOTE: 1 identical sequences (see below) will be ignored for subsequent analysis
+NOTE: L059 (identical to L003) is ignored but added at the end
+Alignment was printed to ml.uniqueseq.phy
+
+For your convenience alignment with unique sequences printed to ml.uniqueseq.phy
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.008 seconds
+Generating 1000 samples for ultrafast bootstrap (seed: 31523)...
+
+NOTE: 38 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 1.000 / Estimate: 0.000, 1.386 / LogL: -15592.668
+Init pinv, alpha: 0.072, 1.000 / Estimate: 0.037, 1.708 / LogL: -15587.794
+Init pinv, alpha: 0.143, 1.000 / Estimate: 0.038, 1.710 / LogL: -15587.813
+Init pinv, alpha: 0.215, 1.000 / Estimate: 0.038, 1.712 / LogL: -15587.837
+Init pinv, alpha: 0.286, 1.000 / Estimate: 0.038, 1.711 / LogL: -15587.827
+Init pinv, alpha: 0.358, 1.000 / Estimate: 0.037, 1.708 / LogL: -15587.806
+Init pinv, alpha: 0.430, 1.000 / Estimate: 0.038, 1.711 / LogL: -15587.837
+Init pinv, alpha: 0.501, 1.000 / Estimate: 0.037, 1.707 / LogL: -15587.806
+Init pinv, alpha: 0.573, 1.000 / Estimate: 0.038, 1.709 / LogL: -15587.829
+Init pinv, alpha: 0.644, 1.000 / Estimate: 0.038, 1.711 / LogL: -15587.854
+Optimal pinv,alpha: 0.037, 1.708 / LogL: -15587.794
+
+Parameters optimization took 13.065 sec
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.288039 secs using 195.3% CPU
+Computing ML distances took 0.288328 sec (of wall-clock time) 0.562500 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0002657 secs
+Computing RapidNJ tree took 0.000668 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -15755.265
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 1.469 second
+Computing log-likelihood of 98 initial trees ... 3.657 seconds
+Current best score: -15587.794
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -15551.093
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -15538.045
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -15535.152
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -15533.202
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 5: -15530.935
+UPDATE BEST LOG-LIKELIHOOD: -15530.935
+Iteration 10 / LogL: -15536.521 / Time: 0h:0m:28s
+UPDATE BEST LOG-LIKELIHOOD: -15530.935
+Iteration 20 / LogL: -15531.652 / Time: 0h:0m:37s
+Finish initializing candidate tree set (11)
+Current best tree score: -15530.935 / CPU time: 24.328
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 21: -15530.325
+UPDATE BEST LOG-LIKELIHOOD: -15530.324
+Iteration 30 / LogL: -15534.951 / Time: 0h:0m:49s (0h:2m:35s left)
+UPDATE BEST LOG-LIKELIHOOD: -15530.324
+UPDATE BEST LOG-LIKELIHOOD: -15530.324
+Iteration 40 / LogL: -15696.525 / Time: 0h:1m:0s (0h:2m:6s left)
+UPDATE BEST LOG-LIKELIHOOD: -15530.324
+Iteration 50 / LogL: -15530.325 / Time: 0h:1m:12s (0h:1m:45s left)
+Log-likelihood cutoff on original alignment: -15590.592
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 54: -15529.960
+Iteration 60 / LogL: -15530.932 / Time: 0h:1m:24s (0h:2m:14s left)
+Iteration 70 / LogL: -15530.324 / Time: 0h:1m:36s (0h:1m:57s left)
+Iteration 80 / LogL: -15536.212 / Time: 0h:1m:47s (0h:1m:40s left)
+Iteration 90 / LogL: -15530.324 / Time: 0h:1m:59s (0h:1m:25s left)
+Iteration 100 / LogL: -15531.877 / Time: 0h:2m:12s (0h:1m:12s left)
+Log-likelihood cutoff on original alignment: -15571.615
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.986
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 110 / LogL: -15529.964 / Time: 0h:2m:24s (0h:1m:59s left)
+Iteration 120 / LogL: -15537.536 / Time: 0h:2m:35s (0h:1m:44s left)
+Iteration 130 / LogL: -15536.515 / Time: 0h:2m:46s (0h:1m:30s left)
+Iteration 140 / LogL: -15529.963 / Time: 0h:2m:58s (0h:1m:16s left)
+Iteration 150 / LogL: -15531.875 / Time: 0h:3m:8s (0h:1m:3s left)
+Log-likelihood cutoff on original alignment: -15571.615
+Iteration 160 / LogL: -15565.242 / Time: 0h:3m:18s (0h:0m:49s left)
+Iteration 170 / LogL: -15529.964 / Time: 0h:3m:27s (0h:0m:36s left)
+Iteration 180 / LogL: -15627.619 / Time: 0h:3m:35s (0h:0m:24s left)
+Iteration 190 / LogL: -15529.963 / Time: 0h:3m:43s (0h:0m:11s left)
+Iteration 200 / LogL: -15529.963 / Time: 0h:3m:52s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -15571.615
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.998
+TREE SEARCH COMPLETED AFTER 200 ITERATIONS / Time: 0h:3m:52s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -15529.960
+Optimal log-likelihood: -15529.958
+Proportion of invariable sites: 0.032
+Gamma shape alpha: 1.662
+Parameters optimization took 1 rounds (0.084 sec)
+BEST SCORE FOUND : -15529.958
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+1.310 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file ml.splits.nex
+Total tree length: 10.621
+
+Total number of iterations: 200
+CPU time used for tree search: 424.719 sec (0h:7m:4s)
+Wall-clock time used for tree search: 218.804 sec (0h:3m:38s)
+Total CPU time used: 454.609 sec (0h:7m:34s)
+Total wall-clock time used: 234.058 sec (0h:3m:54s)
+
+Computing bootstrap consensus tree...
+Reading input file ml.splits.nex...
+113 taxa and 469 splits.
+Consensus tree written to ml.contree
+Reading input trees file ml.contree
+Log-likelihood of consensus tree: -15530.012
+
+Analysis results written to: 
+  IQ-TREE report:                ml.iqtree
+  Maximum-likelihood tree:       ml.treefile
+  Likelihood distances:          ml.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          ml.splits.nex
+  Consensus tree:                ml.contree
+  Screen log file:               ml.log
+
+Date and Time: Thu Dec 10 16:42:06 2026

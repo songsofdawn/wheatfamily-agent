@@ -1,0 +1,43 @@
+{
+  "scenario": {
+    "family": "SDR114C",
+    "scenario": "control",
+    "design": "control",
+    "status": "PENDING",
+    "tips": 114,
+    "replaced": 0,
+    "model": "JTT+I+G4",
+    "path": "projects/SDR/phase05b/tree_sensitivity/runs/SDR114C/control",
+    "mode": "realign"
+  },
+  "mafft": [
+    "mafft",
+    "--quiet",
+    "--auto",
+    "--thread",
+    "1",
+    "--out",
+    "alignment.fasta",
+    "input.fasta"
+  ],
+  "iqtree": [
+    "C:\\Users\\23664\\Desktop\\wheatfamily-agent\\.venv\\phase02\\iqtree2\\iqtree-2.4.0-Windows\\bin\\iqtree2.exe",
+    "-s",
+    "alignment.fasta",
+    "-st",
+    "AA",
+    "-m",
+    "JTT+I+G4",
+    "-alrt",
+    "1000",
+    "-B",
+    "1000",
+    "-seed",
+    "31523",
+    "-T",
+    "2",
+    "--prefix",
+    "ml"
+  ],
+  "input_sha256": "ce81bb6b36774c96373e90ab5762e6505bd474eb40f55f5f4b90ee08c243784b"
+}
