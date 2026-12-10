@@ -1,0 +1,35 @@
+{
+  "phase": "05B-1",
+  "status": "COMPUTATIONAL_CHECKS_PASS",
+  "head": "90df8011ac8fafd2773d911dbd69bc52beaa6f10",
+  "command": "python -B -X utf8 projects/SDR/phase05b/run_pilot.py",
+  "python": "3.13.13",
+  "biopython": "1.88",
+  "pyyaml": "6.0.4",
+  "scope": {
+    "Ta": [
+      "TraesCS4A03G0970700",
+      "TraesCS7A03G0214000"
+    ],
+    "Td": [
+      "TRITD4Av1G234280",
+      "TRITD7Av1G026230"
+    ],
+    "Tu": [
+      "TuG1812S0002700900.01"
+    ]
+  },
+  "coordinate_system": "GFF3 1-based inclusive",
+  "phase_rule": "(-cumulative_previous_CDS_length) % 3; keep all bases",
+  "translation_rule": "standard code; strip one terminal star from both peptides for comparison",
+  "denominator_rule": "GFF3 protein_coding gene with same-seqid/strand GFF3 transcript, valid CDS phases and official CDS/protein FASTA IDs",
+  "pairwise_score": {
+    "mode": "global",
+    "match_score": 2,
+    "mismatch_score": -1,
+    "open_gap_score": -5,
+    "extend_gap_score": -1
+  },
+  "full_tree_rerun": false,
+  "expansion_executed": false
+}
