@@ -1,0 +1,41 @@
+{
+  "phase": "05E-1",
+  "status": "COMPLETE",
+  "scope": "已验收结果整合、英文主稿、文献与轻量级复核",
+  "date": "2026-12-12",
+  "timezone": "Asia/Shanghai",
+  "repository": "songsofdawn/wheatfamily-agent",
+  "branch": "main",
+  "local_head": "b47783203f023b82e1a64482fa4135d3b8f42e04",
+  "remote_main": "b47783203f023b82e1a64482fa4135d3b8f42e04",
+  "initial_porcelain": [],
+  "tools": {
+    "python": "3.13.13",
+    "powershell": "7.6.9",
+    "git": "2.55.0.windows.2",
+    "literature": "Europe PMC、Crossref、原始文献及提供方页面"
+  },
+  "commands": [
+    "git rev-parse HEAD",
+    "git branch --show-current",
+    "git remote -v",
+    "git status --porcelain=v1 --untracked-files=all",
+    "git ls-remote origin refs/heads/main",
+    "python -B -X utf8 projects/SDR/phase05e/references/verify_dois.py",
+    "python -B -X utf8 projects/SDR/phase05e/assemble_indexes.py",
+    "python -B -X utf8 projects/SDR/phase05e/validate.py --seal",
+    "python -B -X utf8 projects/SDR/phase05e/validate.py",
+    "git diff --check"
+  ],
+  "inputs": "input_manifest.tsv",
+  "reference_receipts": "references/doi_verification.json",
+  "output_integrity": "sha256_manifest.tsv",
+  "validation": "Validation_Report.md",
+  "criteria": {
+    "primary_cohort": "316 个冻结严格座。393 个核心暂定座用于纳入敏感性。",
+    "pair_versions": "04D 主版本，04A 为匹配规则下的敏感性对照。04A 缺位投影和 04D/04E 叠加分别追踪。",
+    "original_assemblies": "Ensembl Plants Release 63。Svevo Rel.2.0 供局部独立组装佐证。",
+    "figure_status": "正文 5 张、补图 10 张，复用资产映射。正式组版交给 05E-2。",
+    "new_biological_computation": "仅逐表计数、完整性检查及用已归档 p 值重算 GO/KEGG BH。未启动上游计算。"
+  }
+}
