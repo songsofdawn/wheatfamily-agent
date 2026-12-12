@@ -1,0 +1,110 @@
+{
+  "phase": "05E-3B",
+  "status": "COMPLETE",
+  "timestamp": "2026-12-12T23:53:47.308002+08:00",
+  "timezone": "Asia/Shanghai",
+  "analysis_commit": "b47783203f023b82e1a64482fa4135d3b8f42e04",
+  "layout_commit": "047c2016188162e8a37fbb077717c652a224d85e",
+  "review_commit": "4b1274f5015ec7d5e0c25594757f9f21b65897e7",
+  "revision_id": "05E-3B-local-r1",
+  "commit_or_push": false,
+  "cwd": "repository root",
+  "start": "本地及远端 main 均为第26次提交，工作树干净",
+  "finish": "仅 revision/ 新增，未暂存",
+  "software": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.2",
+    "python": "Python 3.12.14",
+    "composition": {
+      "python": "3.12.14",
+      "python-docx": "1.2.0",
+      "pypdf": "6.10.0",
+      "Pillow": "12.3.0"
+    },
+    "plotting": [
+      "3.13.13",
+      "3.11.2",
+      "1.88",
+      "2.5.5",
+      "13.0.0"
+    ],
+    "plotting_order": [
+      "Python",
+      "matplotlib",
+      "Biopython",
+      "numpy",
+      "Pillow"
+    ],
+    "Word": "16.0",
+    "pdftoppm": "26.11.0"
+  },
+  "variables": {
+    "$p": "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "$v": ".venv/phase02/Scripts/python.exe"
+  },
+  "commands": [
+    "python -B -X utf8 projects/SDR/phase05e/revision/scripts/tables.py",
+    "& $v -B -X utf8 projects/SDR/phase05e/revision/scripts/figures.py",
+    "python -B -X utf8 projects/SDR/phase05e/revision/scripts/manuscript.py",
+    "& $p -B -X utf8 projects/SDR/phase05e/revision/scripts/compose.py",
+    "& projects/SDR/phase05e/revision/scripts/export.ps1",
+    "& $p -B -X utf8 projects/SDR/phase05e/revision/scripts/pages.py",
+    "python -B -X utf8 projects/SDR/phase05e/revision/scripts/release_test.py",
+    "python -B -X utf8 projects/SDR/phase05e/revision/scripts/responses.py",
+    "& $p -B -X utf8 projects/SDR/phase05e/revision/scripts/validate.py --seal",
+    "& $p -B -X utf8 projects/SDR/phase05e/revision/scripts/validate.py"
+  ],
+  "optional_network_retrieval": "python -B -X utf8 projects/SDR/phase05e/revision/scripts/search.py",
+  "preflight": [
+    "git status --short --branch --untracked-files=all",
+    "git rev-parse HEAD",
+    "git ls-remote origin refs/heads/main"
+  ],
+  "parameters": {
+    "seed": 501,
+    "dpi": [
+      320,
+      300
+    ],
+    "page_review_dpi": 87,
+    "data": "冻结 S1–S9 和 05E-3A 核算表，修订副本独立叠加",
+    "family_unit": "参考加基因座，严格嵌套于核心暂定",
+    "edges": "局部按连通簇，跨染色体仅描述",
+    "rates": "沿用 S5，分估计、主比对、合格，主文方法给定数值",
+    "expression": "基因均值，1 TPM，SD 描述性",
+    "motif": "按窗、座、基因组两端坐标去重",
+    "GO": "按参考、队列、域和唯一基因",
+    "release": "842 项独立稀疏检出，限文本 CRLF 转 LF，二进制逐字节，文本与 PDF 负对照"
+  },
+  "qa": {
+    "pages": 17,
+    "main": 5,
+    "supplemental": 10,
+    "redrawn": [
+      "3",
+      "4",
+      "S2B",
+      "S4",
+      "S6",
+      "S8",
+      "S9",
+      "S10"
+    ],
+    "original_supplement_files": 131,
+    "revised_tables": 32,
+    "issues": [
+      0,
+      12,
+      11,
+      2
+    ],
+    "open": "Shi 2018 成员对应未决，见 references/README.md"
+  },
+  "input_manifest": "input_manifest.tsv",
+  "outputs": "sha256_manifest.tsv",
+  "excluded": [
+    "sha256_manifest.tsv",
+    "qa/mpl/",
+    "__pycache__/"
+  ]
+}
