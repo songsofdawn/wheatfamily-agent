@@ -1,0 +1,48 @@
+{
+  "stage": "05E-2",
+  "baseline": "80784d5cc4ca25e281c256ac113a54a8bb7bb1f4",
+  "cwd": "repository root",
+  "date_Asia_Shanghai": "2026-12-12",
+  "scope": "layout only",
+  "commands": "projects/SDR/phase05e/layout/scripts/reproduce.ps1",
+  "figure_environment": [
+    "3.13.13",
+    "3.11.2",
+    "1.88",
+    "2.5.5",
+    "13.0.0"
+  ],
+  "figure_environment_order": [
+    "python",
+    "matplotlib",
+    "biopython",
+    "numpy",
+    "Pillow"
+  ],
+  "layout_environment": {
+    "python": "3.12.14",
+    "python-docx": "1.2.0",
+    "pypdf": "6.10.0",
+    "pypdfium2": "5.14.0",
+    "Pillow": "12.3.0",
+    "node": "v24.22.1",
+    "artifact-tool": "2.8.106",
+    "Word": "16.0",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "parameters": {
+    "seed": 501,
+    "dpi_main": 320,
+    "dpi_supplement": 300,
+    "tree": "archived Newick, no inference",
+    "drawing": "scripts/figures.py",
+    "sizes": "figure_data/{figure}.json",
+    "manuscript": "A4, 179 mm figures"
+  },
+  "hash_exclusions": [
+    "sha256_manifest.tsv",
+    "mpl cache",
+    "__pycache__"
+  ],
+  "status": "COMPLETE"
+}
