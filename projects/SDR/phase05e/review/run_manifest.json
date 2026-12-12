@@ -1,0 +1,95 @@
+{
+  "phase": "05E-3A",
+  "status": "COMPLETE",
+  "meaning": "独立审查完成，论文待大修",
+  "decision": "大修后可进入投稿准备",
+  "timestamp": "2026-12-12T23:21:36.979418+08:00",
+  "timezone": "Asia/Shanghai",
+  "baseline": "047c2016188162e8a37fbb077717c652a224d85e",
+  "commit_count": 25,
+  "subject": "Complete Phase 05E-2 SDR figures, supplementary data and manuscript layout",
+  "branch": "main",
+  "remote_main": "047c2016188162e8a37fbb077717c652a224d85e",
+  "startup": "工作区干净，无未跟踪文件",
+  "outside_review_changes": 0,
+  "commit_or_push": false,
+  "cwd": "repository root",
+  "root": "projects/SDR/phase05e/review",
+  "software": {
+    "system_python": "3.13.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.2",
+    "bio_python_Biopython": "3.13.13 1.88",
+    "pdf_python_pdfium2_Pillow": "3.12.14 5.14.0 12.3.0"
+  },
+  "PowerShell_variables": {
+    "$v": ".venv/phase02/Scripts/python.exe",
+    "$p": "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe"
+  },
+  "commands": [
+    "git status --short --branch --untracked-files=all",
+    "git rev-parse HEAD",
+    "git ls-remote origin refs/heads/main",
+    "git rev-list --count HEAD",
+    "git diff --check",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/metadata.py",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/fetch_far1.py",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/literature_table.py",
+    "& $p -B -X utf8 -W ignore projects/SDR/phase05e/review/scripts/inspect_pages.py",
+    "& $v -B -X utf8 projects/SDR/phase05e/review/scripts/recheck.py",
+    "& $v -B -X utf8 projects/SDR/phase05e/review/scripts/far_check.py",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/context_checks.py | Tee-Object projects/SDR/phase05e/review/checks/context.txt",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/claims.py",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/seal.py",
+    "python -B -X utf8 projects/SDR/phase05e/review/scripts/seal.py --verify"
+  ],
+  "commands_note": "按用途汇总最终有效命令。文献定向检索和人工图文审阅另见记录。metadata 与 fetch_far1 为可选网络取证，复核已有快照时跳过。seal 默认仅用于基线封存，日常校验使用 --verify。",
+  "web": {
+    "date": "2026-12-12",
+    "search": "literature/queries.tsv",
+    "followup": "literature/targeted_checks.tsv",
+    "crossref": "https://api.crossref.org/works/{doi}",
+    "scope": "针对性查新，非系统综述"
+  },
+  "units": {
+    "locus": "组装和原始座 ID",
+    "pair": "无序端点，跨队列去重另报",
+    "local": "局部边连通簇，按关系取簇中位",
+    "priority": "组内中位再取家族中位，逐组剔除",
+    "atlas": "15 条件均值，峰值与相对量门槛 1 TPM",
+    "motif": "按模型和窗口核验保留标记，按座和起止坐标去重",
+    "enrichment": "按参考、队列和域复算 BH，8 项精确右尾",
+    "tree": "直接解析四棵无根树，联合阈值 80/95",
+    "FAR": "全长相同另核对局部近最佳，限定全局比较得分 2/-1/-8/-1"
+  },
+  "counts": {
+    "issues": {
+      "P0": 0,
+      "P1": 12,
+      "P2": 11,
+      "P3": 2
+    },
+    "reviewed_claims": 23,
+    "archive_only": 11,
+    "literature": 16,
+    "focal": 9,
+    "figures": [
+      5,
+      10
+    ],
+    "pdf_pages": 16,
+    "supplement_files": 131,
+    "inputs": 818,
+    "upstream_verified": 777
+  },
+  "inputs": "input_manifest.tsv",
+  "outputs": "sha256_manifest.tsv",
+  "excluded": [
+    "sha256_manifest.tsv"
+  ],
+  "review_only": true,
+  "blocked_preserved": [
+    "PRJNA780107",
+    "native Svevo"
+  ]
+}

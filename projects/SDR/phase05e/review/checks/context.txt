@@ -1,0 +1,54 @@
+{'TRIDC4AG056470': ('4A', 640594076, 640596362, '-'), 'TRIDC4AG056510': ('4A', 640877889, 640879286, '+'), 'TRIDC4AG058480': ('4A', 650758562, 650761237, '-')}
+start delta, intergenic bases, focus to right start 283813 281526 9880673
+common 478 [('32', 'GTG', 'GTC', 'GTG')]
+pairs Counter({'provisional': 2459, 'strict': 1426}) Counter({'provisional': 537, 'strict': 353})
+pairs Counter({'provisional': 2487, 'strict': 1445}) Counter({'provisional': 533, 'strict': 350})
+distinct lost 4 [('provisional', 'Ta|TraesCS4A03G0764700', 'Td|TRITD4Bv1G002020'), ('provisional', 'Ta|TraesCS4B03G0019500', 'Tdic|TRIDC4AG046530'), ('provisional', 'Ta|TraesCS4B03G0019500', 'Td|TRITD4Bv1G002020'), ('provisional', 'Ta|TraesCS4D03G0014500', 'Td|TRITD4Bv1G002020'), ('strict', 'Ta|TraesCS4A03G0764700', 'Td|TRITD4Bv1G002020'), ('strict', 'Ta|TraesCS4B03G0019500', 'Td|TRITD4Bv1G002020'), ('strict', 'Ta|TraesCS4D03G0014500', 'Td|TRITD4Bv1G002020')]
+lost vs new Counter({('provisional', 'SDR117E'): 4, ('strict', 'SDR117E'): 3}) 0
+group agreement Counter({('provisional', 'True'): 227, ('strict', 'True'): 187})
+SDR114C 79 55
+SDR117E 33 43
+SDR119C 7 14
+SDR368C 4 5
+TaFAR2 [('TraesCS7D03G0194700.3.CDS', '99.595', '1021'), ('TraesCS4A03G0970700.1.CDS', '95.951', '989'), ('TraesCS7A03G0214000.2.CDS', '95.344', '983')]
+TaFAR3 [('TraesCS4B03G0020500.1.CDS', '99.598', '996'), ('TraesCS4B03G0020700.1.CDS', '96.579', '950')]
+TaFAR4 [('TraesCS5A03G1240000.1.CDS', '100.000', '934'), ('TraesCS4D03G0823600.1.CDS', '95.850', '894'), ('TraesCS4B03G0938400.2.CDS', '95.652', '889')]
+Kronos 16 48 0.0
+catalog 5291 Counter({'False': 2744, 'True': 2547})
+n, FAR, dual, transcripts, unplaced, cofactor 316 142 142 784 Counter({'SDR117E': 8, 'SDR119C': 1, 'SDR114C': 1}) Counter({'SDR114C': 107, 'SDR119C': 33})
+placed [(('Ta', 'SDR114C', '2A'), 9), (('Ta', 'SDR114C', '2B'), 9), (('Td', 'SDR114C', '2A'), 9), (('Tu', 'SDR114C', '2'), 9), (('Hv', 'SDR114C', '2H'), 9), (('Td', 'SDR114C', '2B'), 8), (('Sc', 'SDR114C', '2R'), 8)]
+n, FAR, dual, transcripts, unplaced, cofactor 393 171 157 1017 Counter({'SDR117E': 10, 'SDR119C': 1, 'SDR114C': 1}) Counter({'SDR114C': 125, 'SDR119C': 37})
+placed [(('Tu', 'SDR114C', '2'), 12), (('Ta', 'SDR114C', '2A'), 11), (('Ta', 'SDR114C', '2B'), 10), (('Td', 'SDR114C', '2A'), 10), (('Hv', 'SDR114C', '2H'), 10), (('Ta', 'SDR114C', '2D'), 9), (('Tdic', 'SDR114C', '2B'), 9)]
+L014 50 TraesCS4A03G0970700.1 TraesCS4A03G0970700.1
+L055 51 TRITD4Av1G234280.5 TRITD4Av1G234280.5
+L026 54 TraesCS7A03G0214000.2 TraesCS7A03G0214000.2
+L064 55 TRITD7Av1G026230.1 TRITD7Av1G026230.8
+L091 56 TuG1812G0700000885.01.T01 TuG1812G0700000885.01.T01
+L080 57 TRIDC7AG010200.2 TRIDC7AG010200.2
+TraesCS7D03G0194700.3.CDS 1.0 1.0
+TraesCS4A03G0970700.1.CDS 1.0 1.0
+TraesCS7A03G0214000.2.CDS 1.0 1.0
+TRITD3Av1G001870 PF03015.26 True 0.93548
+TRITD3Av1G001870 PF07993.20 True 0.49225
+dual pass 156
+top SDR114C Ta 2A 9 5789
+top SDR114C Ta 2B 9 6098
+top SDR114C Td 2A 9 5200
+top SDR114C Tu 2 9 6464
+top SDR114C Hv 2H 9 5808
+top SDR117E Sc 4R 6 4837
+slots 2946 3939 Counter({'multiple_target_loci_review': 877, 'unresolved_or_not_applicable': 863, 'detected_locus_review': 376, 'searched_no_detection_unconfirmed_slot': 261, 'competing_windows_or_detected_copy': 193, 'window_review': 179, 'reciprocal_strict_detected': 143, 'reciprocal_provisional_detected': 36, 'candidate_annotation_gap': 16, 'independent_assembly_detected': 2})
+reciprocal_strict_detected 143
+reciprocal_provisional_detected 33
+Ta strict 12
+Ta provisional 15
+Td strict 7
+Td provisional 12
+Tdic strict 5
+Tdic provisional 15
+GO union 283
+biological_process Counter({'SDR117E': 39})
+cellular_component Counter({'SDR119C': 15, 'SDR368C': 6})
+molecular_function Counter({'SDR117E': 39, 'SDR114C': 35, 'SDR119C': 15, 'SDR368C': 6})
+GO rank 11 ['GO:0010345', 'GO:0035336', 'GO:0102965', 'GO:0080019', 'GO:0016491', 'GO:0016620', 'GO:0006629', 'GO:0005829', 'GO:0016616', 'GO:0005783', 'GO:0016020']
+GO display ['GO:0010345', 'GO:0035336', 'GO:0080019', 'GO:0016491', 'GO:0006629', 'GO:0005829']

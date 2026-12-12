@@ -1,0 +1,459 @@
+{
+  "strict": {
+    "SDR117E": 142,
+    "SDR114C": 111,
+    "SDR119C": 45,
+    "SDR368C": 18
+  },
+  "exclusions": {
+    "model_not_confirmed_complete": 60,
+    "missing_compatible_core_or_FAR": 39,
+    "identity_below_high_confidence": 2,
+    "insufficient_family_evidence": 16,
+    "sequence_integrity_warning": 3
+  },
+  "E": [
+    [
+      "SDR117E",
+      142,
+      10.0,
+      498.0,
+      399
+    ],
+    [
+      "SDR114C",
+      111,
+      5,
+      308,
+      264
+    ],
+    [
+      "SDR119C",
+      45,
+      6,
+      351,
+      103
+    ],
+    [
+      "SDR368C",
+      18,
+      1.0,
+      290.5,
+      18
+    ]
+  ],
+  "T": {
+    "SDR114C": 22,
+    "SDR117E": 24,
+    "SDR119C": 10
+  },
+  "SDR114C high/tips": [
+    67,
+    114
+  ],
+  "SDR117E high/tips": [
+    99,
+    145
+  ],
+  "SDR119C high/tips": [
+    26,
+    48
+  ],
+  "SDR368C high/tips": [
+    6,
+    21
+  ],
+  "sides": {
+    "L014;L055": 7,
+    "L026;L064;L080;L091": 7
+  },
+  "Svevo": [
+    [
+      "Ta_TraesCS4A03G0970700",
+      "Chr4A",
+      "668748917",
+      "668751651",
+      "0.999634",
+      "1.0"
+    ],
+    [
+      "Td_TRITD4Av1G234280",
+      "Chr4A",
+      "668748846",
+      "668751542",
+      "1.0",
+      "1.0"
+    ],
+    [
+      "Tdic_TRIDC4AG058480",
+      "Chr4A",
+      "668749017",
+      "668751691",
+      "0.996637",
+      "1.0"
+    ],
+    [
+      "Ta_TraesCS7A03G0214000",
+      "Chr7A",
+      "59560564",
+      "59563377",
+      "0.996091",
+      "1.0"
+    ],
+    [
+      "Td_TRITD7Av1G026230",
+      "Chr7A",
+      "59560493",
+      "59563925",
+      "1.0",
+      "1.0"
+    ],
+    [
+      "Tdic_TRIDC7AG010200",
+      "Chr7A",
+      "59560567",
+      "59563140",
+      "0.996503",
+      "0.996516"
+    ]
+  ],
+  "endpoints": {
+    "one_or_both_endpoint_positions_unresolved": 3,
+    "both_endpoints_lifted_separately": 11
+  },
+  "junction_proximity": [
+    "Ta|TraesCS4A03G0970700 Aet 655906459",
+    "Ta|TraesCS4A03G0970700 Hv 655906459",
+    "Ta|TraesCS4A03G0970700 Sc 655906459",
+    "Td|TRITD4Av1G234280 Aet 655906311",
+    "Td|TRITD4Av1G234280 Hv 655906311",
+    "Td|TRITD4Av1G234280 Sc 655906311",
+    "Tdic|TRIDC4AG058480 Aet 655906287",
+    "Tdic|TRIDC4AG058480 Hv 655906287",
+    "Tdic|TRIDC4AG058480 Sc 655906287"
+  ],
+  "slots": [
+    179,
+    176,
+    {
+      "reciprocal_strict_detected": 143,
+      "reciprocal_provisional_detected": 36
+    }
+  ],
+  "triads": [
+    12,
+    15,
+    10,
+    10
+  ],
+  "edges": [
+    {
+      "proximal_paralog_candidate": 83,
+      "tandem_paralog_candidate": 40,
+      "segmental_paralog_candidate": 2
+    },
+    121,
+    117
+  ],
+  "cluster SDR114C": [
+    17,
+    79,
+    [
+      [
+        "04D_strict_SDR114C_Tu_2_001",
+        15
+      ],
+      [
+        "04D_strict_SDR114C_Sc_2R_001",
+        10
+      ],
+      [
+        "04D_strict_SDR114C_Ta_2A_002",
+        10
+      ]
+    ]
+  ],
+  "cluster SDR117E": [
+    18,
+    33,
+    [
+      [
+        "04D_strict_SDR117E_Sc_3R_001",
+        6
+      ],
+      [
+        "04D_strict_SDR117E_Td_3A_001",
+        6
+      ],
+      [
+        "04D_strict_SDR117E_Ta_4B_001",
+        3
+      ]
+    ]
+  ],
+  "cluster SDR119C": [
+    7,
+    7,
+    [
+      [
+        "04D_strict_SDR119C_Hv_2H_001",
+        1
+      ],
+      [
+        "04D_strict_SDR119C_Sc_2R_001",
+        1
+      ],
+      [
+        "04D_strict_SDR119C_Ta_2A_001",
+        1
+      ]
+    ]
+  ],
+  "cluster SDR368C": [
+    2,
+    4,
+    [
+      [
+        "04D_strict_SDR368C_Sc_5R_001",
+        3
+      ],
+      [
+        "04D_strict_SDR368C_Hv_5H_001",
+        1
+      ]
+    ]
+  ],
+  "filter A_priority": [
+    394,
+    336,
+    380,
+    288,
+    {
+      "NA": 288,
+      "low_dS;synonymous_information_lt5;unexplained_parameter_boundary": 14,
+      "identical_comparable_CDS;low_dS;synonymous_information_lt5": 9,
+      "alignment_threshold": 42,
+      "below_alignment_floor": 14,
+      "alignment_threshold;low_dS;synonymous_information_lt5;unexplained_parameter_boundary": 1,
+      "synonymous_information_lt5": 7,
+      "alignment_threshold;low_dS;synonymous_information_lt5": 1,
+      "low_dS;synonymous_information_lt5": 13,
+      "identical_comparable_CDS;synonymous_information_lt5;unexplained_parameter_boundary;zero_dS": 1,
+      "identical_comparable_CDS;synonymous_information_lt5;zero_dS": 2,
+      "synonymous_information_lt5;unexplained_parameter_boundary": 2
+    }
+  ],
+  "rates": [
+    [
+      "SDR114C",
+      107,
+      87,
+      8,
+      6,
+      20,
+      0.12881482089319846,
+      0.10970464135021096,
+      0.14792500043618598,
+      0.13450153919014918,
+      "SDR114C_strict_010;SDR114C_strict_047"
+    ],
+    [
+      "SDR117E",
+      171,
+      114,
+      13,
+      8,
+      35,
+      0.12292180557323865,
+      0.12044589450788472,
+      0.12539771663859256,
+      0.11520975986260523,
+      "SDR117E_strict_006;SDR117E_strict_038;SDR117E_strict_039;SDR117E_strict_044;SDR117E_strict_051"
+    ],
+    [
+      "SDR119C",
+      89,
+      63,
+      3,
+      3,
+      25,
+      0.10143491738838642,
+      0.09430830893156913,
+      0.12453368597855462,
+      0.105197929576438,
+      "NA"
+    ],
+    [
+      "SDR368C",
+      27,
+      24,
+      2,
+      2,
+      19,
+      0.0676854796371284,
+      0.06316853071321557,
+      0.07220242856104121,
+      0.06316853071321557,
+      "NA"
+    ]
+  ],
+  "retention": [
+    [
+      "True",
+      95.2
+    ],
+    [
+      "False",
+      99.3
+    ]
+  ],
+  "filter B": [
+    125,
+    112,
+    117,
+    56,
+    {
+      "high_dS": 52,
+      "NA": 56,
+      "alignment_threshold;high_dS": 5,
+      "below_alignment_floor": 8,
+      "identical_comparable_CDS;low_dS;synonymous_information_lt5;unexplained_parameter_boundary": 2,
+      "identical_comparable_CDS;low_dS;synonymous_information_lt5": 1,
+      "convergence_or_start_conflict;high_dS": 1
+    }
+  ],
+  "local rates": [
+    54,
+    31,
+    [
+      [
+        "proximal_paralog_candidate",
+        36,
+        23,
+        0.2657321346944995
+      ],
+      [
+        "tandem_paralog_candidate",
+        18,
+        16,
+        0.2457625652139933
+      ]
+    ]
+  ],
+  "legacy": [
+    95,
+    6,
+    95
+  ],
+  "atlas": [
+    409,
+    85
+  ],
+  "triad_summary": [
+    8,
+    6,
+    117
+  ],
+  "focal_SDR117E_expression": [
+    [
+      "TraesCS4A03G0970700",
+      [
+        2.54311,
+        "stem_Z30"
+      ]
+    ],
+    [
+      "TraesCS7A03G0214000",
+      [
+        2.10838,
+        "leaf_Z10"
+      ]
+    ]
+  ],
+  "TaFAR4_expression": [
+    [
+      "TraesCS5A03G1240000",
+      [
+        10.9312,
+        "spike_Z39"
+      ]
+    ]
+  ],
+  "GO": [
+    38977,
+    26,
+    61,
+    0
+  ],
+  "KEGG": [
+    655,
+    4,
+    18,
+    0
+  ],
+  "GO:0080019": {
+    "SDR117E_IEA": 39,
+    "SDR117E_IBA": 39
+  },
+  "GO:0010345": {
+    "SDR117E_IBA": 39
+  },
+  "GO:0035336": {
+    "SDR117E_IBA": 39
+  },
+  "motif scans": [
+    200424,
+    1610
+  ],
+  "motif 2000": [
+    8247,
+    6044,
+    301,
+    79
+  ],
+  "TraesCS4A03G0970700 2000": [
+    36,
+    28,
+    18
+  ],
+  "TraesCS7A03G0214000 2000": [
+    25,
+    22,
+    7
+  ],
+  "motif 1000": [
+    4489,
+    3445,
+    288,
+    70
+  ],
+  "TraesCS4A03G0970700 1000": [
+    16,
+    13,
+    10
+  ],
+  "TraesCS7A03G0214000 1000": [
+    15,
+    13,
+    7
+  ],
+  "model_switch": [
+    [
+      "P1995",
+      "TraesCS4A03G0970700.1.CDS",
+      "TraesCS7A03G0214000.2.CDS",
+      "TraesCS7A03G0214000.2.CDS"
+    ],
+    [
+      "P2652",
+      "TRITD4Av1G234280.5",
+      "TRITD7Av1G026230.1",
+      "TRITD7Av1G026230.8"
+    ]
+  ],
+  "checkout": [
+    441,
+    113,
+    113
+  ]
+}
