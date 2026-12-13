@@ -1,0 +1,41 @@
+TRITICEAE    /    SDR FAMILY EVOLUTION 
+REVIEW COPY      •      4 
+Archived unrooted maximum-likelihood (ML) trees included selected protein models and 
+documented reference tips. Alignments used MAFFT v7.526 with --auto --thread 1. IQ-TREE 2.4.0 
+ModelFinder chose among LG, WAG, JTT, VT, Dayhoff and PMB with optional site-rate models 
+by BIC [21, 22, 23]. Strict-tree models in family order were JTT+I+G4, JTT+R4, JTT+R2 and 
+WAG+G4. Joint support required SH-aLRT ≥80 and ultrafast bootstrap ≥95, each from 1,000 
+replicates. Model sensitivity compared realigned controls with E replacement under fixed 
+substitution models and seed 31523, using normalized unrooted Robinson–Foulds (RF) distance 
+and split retention. The Td 7A paired mask retained shared residue-coordinate columns with ≥80% 
+occupancy among unchanged tips and a residue in both alternative Td models. Tip-linked displays 
+use the actual T model (S2). 
+Homology evidence and local relationships 
+The initial screen queried longest official proteins at up to 12 coding loci flanking either side of a 
+focal locus. Candidate flanking matches required ≥50% identity and ≥70% reciprocal coverage. We 
+evaluated unique reciprocal flanking matches and required at least two ordered anchors on each 
+side, allowing reverse order. Focal-family loci were excluded as anchors. Target proteins required 
+≥35% identity and ≥55% reciprocal coverage. Candidate orthology combined bilateral collinearity 
+with the archived tree and evaluation of provisional competing copies. We replayed the 19,847 
+query–database combinations reaching the output cap using DIAMOND 2.2.9 with uncapped target 
+output, retaining the original settings and unsaturated rows [24]. We used the uncapped analysis for 
+pair inference and retained the original results for sensitivity comparisons. 
+We collapsed repeated records to unordered pairs of assembly-qualified loci. On each chromosome 
+we sorted coding genes by start, end and original identifier. We distinguished adjacent pairs from 
+those separated by two to ten ranks. An edge linked the endpoints of a local relationship, and a 
+cluster comprised a connected component with at least two members. We retained the two 
+historical cross-chromosome assignments separately because the ancestral identity of the segments 
+was ambiguous. A locus could participate in multiple edges but contributed only once to the 
+fraction of loci with a partner. We also compared complete subgenome representation within 
+candidate groups with the more restrictive three-link criterion for bread wheat expression triads 
+(S3). 
+Priority homology pairs had strict endpoints, bilateral collinearity, shared candidate-group 
+membership and no unresolved closer competitor under the archived evidence rule. E sequences 
+were checked by hash. After removal of verified terminal stops, proteins were aligned using 
+MAFFT v7.526 (--globalpair --maxiterate 1000 --thread 1) and back-translated. Columns with a 
+gap in either sequence were removed. Main criteria required ≥150 comparable codons and ≥80% 
+coverage of each model, with a diagnostic floor of 100 codons and 70%. Pairwise CODEML in 
+PAML v4.10.10 used runmode −2, F3×4 codon frequencies and free kappa and omega [25]. The 
+best likelihood of three runs (starting kappa/omega 2.0/0.4, 1.2/0.1 and 5.0/1.5) was retained with 
+start-point, convergence, boundary and precision checks. Formal rates required 0.01 ≤ dS < 2 and 
+at least five synonymous changes averaged across shortest stop-free codon paths. Ratios were

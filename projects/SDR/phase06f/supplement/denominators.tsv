@@ -1,0 +1,33 @@
+claim_id	proposed_english	denominator	method	support	contrary	prohibited
+Q01	Seven Triticeae references were compared using matched release 63 assemblies and annotations.	9材料45核心压缩件及4补充，At/Os仅开发	同组装交叉QC	七套正式参考齐备	每材料一个基线	种群频率
+Q02	Small validation panels support a provisional screen with uncertain family-specific sensitivity.	At/Os开发，严格对照10/10阳性、0/8阴性误纳	HMM、相似性与架构分层	冻结执行口径可复查	原始家族HMM缺口，B12开发仅2目标簇	统一灵敏度
+Q03	Four families contributed 316 strict loci nested within 393 provisional loci.	5291→2547→393⊃316，114C/117E/119C/368C严格111/142/45/18，暂定145/171/51/26	全异构体后按材料、组装、gene ID归并	五族均有七材料高置信正式家族支持，合池严格非空留四族	460A严格0，部分材料缺严格368C	代表超家族或事前随机选择
+Q04	Reference composition affected the SDR73C versus SDR7C assignments.	22座58异构体，19暂归73C、3未定	参考删减和分裂比较	部分支持73C侧	全长转录本不足	新增正式家族
+Q05	Strong splits persisted unevenly after changing protein models.	15可估场景，严格四树114/145/48/21叶，56座T与E异序	无根ML，SH≥80且UF≥95，配对重比对	114C/117E/119C保留58/68、90/99、15/26强分裂	119C RF 0.378，368C无替换	无根树判祖先方向
+Q06	Additional competitors reduced candidate orthology counts without changing group membership within cohorts.	19847查询×库，严格1426→1445双侧、353→350候选，暂定2459→2487、537→533	解除命中上限，无序对去重	7次降级为4对	启发式搜索仍可漏	一对一真值
+Q07	Independent Svevo annotations support two candidates while full transcript structures remain unresolved.	11窗25投影合7区域，重点G04/05/07	同位、剪接与独立注释	G04、G05新版高可信，G04共享GT–AG	G05两模型无直接转录，G07有局部共享与末端线索	加入六座或计丢失
+Q08	SDR117E had the longest median protein and SDR368C a single-exon median under both inclusion rules.	316座784模型，E外显子5/10/6/1，aa 308/498/351/290.5	E逐座中位数，对照R/T和暂定	严格117E双域142/142	暂定171中157双命中仅156双覆盖	结构证明催化
+Q09	Complete subgenome representation and expression triads overlapped only partially.	187/227组，Ta严格完整12与15三边组交10，179槽位176座	按组核槽，目标按组装去重	143严格槽143座，36暂定独有槽33座	261已搜单元无确认	祖先剂量或缺失率
+Q10	SDR114C contributed 79 of 123 local edges and involved 55 loci in 17 clusters.	125历史关系中40串联、83近端、2未定，123边117座44簇	同染色体无序对，编码秩差1或2–10，连通分量	前三簇35/79	P1995、P2652跨染色体	79次复制
+Q11	Qualified priority pairs showed low median coding divergence ratios over aligned regions.	394→380→336→288，26组余19，族中位0.0677–0.1288；历史125→117→112→56	CODEML ≥150密码子且覆盖≥80%，0.01≤dS<2，同义改变≥5，组内再组间	54合格局部边31簇，另2未定	58高dS标记可重叠，浅分化被截断	强弱排名、定年
+Q12	Spike was the most frequent peak organ for eligible SDR117E loci in Chinese Spring.	95×15均值，85达1 TPM，117E穗21/37，去6冲突后18/32	阶段均值、并列器官去重	去冲突广度2→3仍穗峰	Kronos两条目24样本零值，原生Svevo和PRJNA780107阻塞	差异表达或沉默
+Q13	Upstream motif hits overlapped extensively.	311/316，2/1 kb命中8247/4489，去重6044/3445	805矩阵逐窗逐矩阵BH，按座和坐标合并	有候选区间	5窗不可用	调控验证
+Q14	SDR117E accounted for all eligible Chinese Spring biological-process targets.	GO 283/316，Ta BP 39/56664、MF 95/69910、CC 21/49754为目标/背景数，KEGG通路Ta 51、Hv 29	单侧超几何，按材料队列及域BH	蜡相关通路27/51和18/29	五材料无合格KEGG映射	独立功能验证
+Q15	TaFAR4 matched exactly in the original three-construct comparison. The wider eight-sequence panel also matched TaFAR5.	3中1，Ta 8中2全同唯一，Aet 10中3	整蛋白全同及竞争	AMR68894.1→TraesCS5A03G1240000.1.CDS，AID81988.1→TraesCS4D03G0014500.1.CDS	TaFAR2、3仅近似	推断焦点内源产物
+Q16	All 41 published names were recovered but none had a traceable source sequence in the retrieved material.	41/41名称、0/41序列，Ta严格39暂定41	图名顺序与双向逐名台账	旧图可读	缺版本化Table 1或FASTA	逐基因查重完成或发现新基因
+Q17	Both configurations occur in extant tetraploid wheat materials with unequal model support.	七树4A两叶、7A四叶，±50锚Ta 20/18、Td 12/12、Tdic 12/10	无根分裂及双翼顺序	Ta与Td两侧均有，Tdic严格7A及暂定4A	Tdic ±1 Mb仅0/4，Td7A .1/.8在478密码子差1同义位	排他Ta–Td 7A姐妹或定年
+Q18	The published block 7 assignment includes TRIDC4AG058480.5 distal to the breakpoint interval.	右锚至基因起点9880673 bp，S1编号3484	1基闭区间，gene与转录本分列	.5区块7，冻结证据.4	远端边界未定，11/14各端点非连续接头	焦点重叠断点或首次归属
+Q19	Retention on a translocated segment is compatible with the observed neighborhoods.	6查询对37567蛋白，反查7D/4A/7A为985/983/981 bits	双向候选比较	首位共享	拓扑未定根，竞争接近	特定供体、方向、祖先状态
+Q20	Group 2 carried 78 of 110 placed SDR114C loci against a matched expectation of 18.08%.	111中110可定位，375806机会，70.91%，3.92倍，Holm P=0.00032	A分层99999次无放回配置，单侧加一，32项Holm	零次达观察值	119C亦显著17/44，P=0.0105	独有、独立确认
+Q21	Half of the placed SDR114C loci had a local partner against an expectation of 9.73%.	55/110，5.14倍，Holm P=0.00032	B另固定染色体，秩差1–10，99999次	局部偏离超出染色体组成	117E 43/134、119C 14/44也显著	复制率或独立谱系重复
+Q22	Removing the three largest edge contributors left 62 of 94 loci on group 2 and 39 with partners.	41情景×A/B，去18机会后375788，余44边14簇	原秩，去闭区间，9999次	六种并列组合相同	前三贡献35边	额外独立主检验
+Q23	Both block-weighted intervals included zero under the broadest linkage scenario.	110座→72/43/14块，最大宽块42座	逐座差块内均值后块等权，2000次整块自举	较窄两情景区间为正	宽A 17.81 [−3.46,44.59]、B 10.76 [−0.96,25.66]百分点	祖源已完全控制或14个独立祖先
+Q24	Two cross-lineage splits were recovered with concordant local order in all eight informative segments.	组I 11座A/B/D/H/R，组II 8座A/B/H/R	共同叶投影，无根UF支持	100/100/100/100与99/100/100/99	II未见D，Hv须反向	D谱系已丢失
+Q25	The splits and local order support retention of ancestral neighboring copies.	19座中16座同段成对，38接头14含N、55跨度5含N	分裂和顺序交叉核，17根×2拓扑×2树	77叶复核100/99	竞争同源、浅枝低支持、异构体改变差异	祖先整簇、精确拷贝数、复制次数或转换断点
+Q26	Additional materials supported local SDR114C-like neighborhoods.	长穗37152蛋白10座7在Chr02局部3，Jagger 7座左右13/18锚	B10双阈值与反查，Jagger逐座相位及翻译	7/7翻译相符	无全群机会匹配	完整严格鉴定或全群独立确认
+Q27	Six provisional SDR368C loci contained complete candidate open reading frames.	38定向窗口中6主候选，Zavitan四座与AL8/78两座	局部动态规划与06A比坐标和CDS指纹，相关规则重放	6/6一致，无N或内部终止	2A旧短模型自带起止，其他起点未证	六个功能基因恢复
+Q28	Both AL8/78 intervals matched the v6 assembly exactly.	AET2Gv20730300 2471 bp，AET5Gv20030600 885 bp	区间含内含子及两侧各100 bp另查	局部同序同序向	四Zavitan缺同版独立DNA，Dryad模型未核	官方模型完整
+Q29	Adding only assembly-supported candidates would change SDR368C from 18 to 20 loci and occupancy from five to six references.	冻结18/316、26/393，反事实20/318、24/322	按原ID集合并集，L1/L2/L4加算法一致	5/7→6/7，上界7/7	要求完整L3则零增量	修改正式名单或向393加六
+Q30	Local reads support the added 2B segment and first junction. The second junction remains ambiguous.	8 run 10前缀2849511端，30局部24无该竞争	连续≥60 nt、Q20、≤1错配竞争	[83,184)及J1两个起点	首83 nt未覆盖，J2有2A竞争，六座无全长无特异功能	两个连接均特异或拼成全长
+Q31	A recurring offset in released segments had counterexamples and an unresolved cause.	36座87记录448段，401唯一，去重239，29/5/2	左端投影众数，右端诊断	同向等距28/28，996点为发布CDS终止三联体	五反例两未定，缺同版DNA和索引	全基因组异常或按22修序列
+Q32	Alternative architecture filters changed eligibility among provisional SDR460A loci.	122座A/B/C为0/98/105，六PIP单门0/6及6/6	B32与PF05368 GA覆盖≥60%，C去门	B单门106座，合并其他要求98	两个未标记IFR-like也过，近缘阴性不足	B正式改进或第五家族

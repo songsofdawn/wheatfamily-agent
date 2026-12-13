@@ -1,0 +1,40 @@
+TRITICEAE    /    SDR FAMILY EVOLUTION 
+REVIEW COPY      •      3 
+under nested inclusion criteria. Initial inspection drew our attention to the spatial concentration of 
+SDR114C and the absence of strict SDR368C assignments in two references. We revisited those 
+patterns in the same genomes, using matched genomic opportunities and local phylogenetic 
+comparisons for the former and testing alternative coding structures against independent sequence 
+evidence for the latter. 
+Materials and Methods 
+References and assignment of protein models to loci 
+We used official Ensembl Plants release 63 assemblies, GFF3 annotations, coding sequences (CDS) 
+and protein sets (Table 1) [20]. We identified a locus by reference material, assembly and original 
+gene ID. The v0.3 screen used profile and sequence-similarity evidence across all official protein 
+isoforms before integrating assignments at the locus level. We screened profiles with PyHMMER 
+0.12.3 and used BLASTP 2.17.0+ for sequence comparisons where applicable. S1 documents the 
+separate Chinese Spring search and reference sets. The strict subset required high-confidence 
+identity, formal family support, an apparently intact protein and complete CDS, no disqualifying 
+residue-integrity warning or unresolved family, isoform or non-SDR competition, and a compatible 
+core domain or FAR architecture. The latter required both PF07993 and PF03015 at the archived 
+Pfam gathering cutoffs with ≥50% model coverage each. The 316 strict loci constituted the primary 
+cohort. We used the larger core provisional set of 393 loci to test sensitivity to inclusion criteria. 
+We selected families with at least one high-confidence assignment carrying formal family support 
+in each reference and at least one strict member in the pooled collection. We retained all 
+provisionally accepted loci of the selected families for sensitivity analyses. The assignment step 
+combined sequence similarity, family profiles and competition among assignments. Development 
+data for models B10, B12, B13 and B27, in the order shown in Table 1, contained 11, 2, 4 and 3 
+target clusters. We distinguished reconstructed profiles from original models and kept development 
+comparisons separate from independent controls (S1). For SDR460A we compared the original 
+architecture criterion with a requirement for B32 support and PF05368 above the gathering 
+threshold at ≥60% model coverage, then removed the architecture requirement. All other 
+exclusions remained in force. 
+Gene, transcript and protein identities were linked through official GFF3 ID and Parent fields and 
+the sequence registry. We used the frozen evidence model (E) for structure summaries and tracked 
+the official representative model (R) and historical tree model (T) separately. Exon and CDS 
+segments were reconstructed strand-wise with GFF3 phase and checked against official CDS and 
+peptide translations. Archived Pfam gathering-threshold calls and fixed sequence motifs were 
+assessed in each model's own coordinates. Abundance used a denominator of 1,000 deduplicated 
+same-release coding loci or one megabase of matching assembly sequence. A coding locus required 
+a same-sequence, same-strand transcript with valid CDS phase fields and linked official CDS and 
+protein IDs. Primary-chromosome densities used matched chromosome lengths and coding counts, 
+with unplaced loci tabulated separately.

@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "status": "COMPLETE",
+  "scope": "内部英文审阅版，投稿元数据待确认，科学机制部分未决",
+  "baseline": {
+    "base": "fc33aba82b53700e7fe0a3f917dc25bcc660b2d7",
+    "head": "fc33aba82b53700e7fe0a3f917dc25bcc660b2d7",
+    "origin_main": "fc33aba82b53700e7fe0a3f917dc25bcc660b2d7",
+    "remote_main": "fc33aba82b53700e7fe0a3f917dc25bcc660b2d7",
+    "worktree": "?? projects/SDR/phase06f/",
+    "staged": "",
+    "tracked_diff": ""
+  },
+  "versions": {
+    "biopython": "1.88",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "openpyxl": "3.1.5",
+    "pypdf": "7.3.1",
+    "pillow": "13.0.0",
+    "python": "3.13.13",
+    "Word": "16.0",
+    "system": "Windows-11-10.0.26200-SP0",
+    "node": "v24.22.1",
+    "artifact_tool": "2.8.106",
+    "poppler": "pdftoppm version 26.11.0",
+    "documents": {
+      "python": "3.12.14",
+      "python-docx": "1.2.0",
+      "pypdf": "6.10.0",
+      "pillow": "12.3.0",
+      "openpyxl": "3.1.5"
+    }
+  },
+  "inputs": 1536,
+  "commands": [
+    "$ErrorActionPreference = \"Stop\"",
+    "$dir = \"projects/SDR/phase06f/scripts\"",
+    "$py = \".venv/phase02/Scripts/python.exe\"",
+    "$doc = \"$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe\"",
+    "& $py -B -X utf8 \"$dir/audit.py\"",
+    "& $py -B -X utf8 \"$dir/draws.py\"",
+    "& $py -B -X utf8 \"$dir/figures.py\"",
+    "& $py -B -X utf8 \"$dir/panels.py\"",
+    "& $py -B -X utf8 \"$dir/supplement.py\"",
+    "& \"$dir/workbook.ps1\"",
+    "& $doc -B -X utf8 \"$dir/document.py\"",
+    "& \"$dir/export.ps1\"",
+    "& $py -B -X utf8 \"$dir/trace.py\"",
+    "& $py -B -X utf8 \"$dir/bibliography.py\"",
+    "& $doc -B -X utf8 \"$dir/render.py\"",
+    "& $doc -B -X utf8 \"$dir/verify.py\"",
+    "& $py -B -X utf8 \"$dir/manifest.py\""
+  ],
+  "metadata_request": "scripts/fetch.py → references/crossref.json",
+  "checks": {
+    "abstract_words": 263,
+    "body_words": 6126,
+    "characters": 48465,
+    "pages": 25,
+    "links": 46,
+    "cells": 1564,
+    "table_cells_verified": true
+  },
+  "simulation_check": "logs/draws.tsv",
+  "manual_review": "Validation_Report.md",
+  "outputs": "sha256_manifest.tsv",
+  "external_release": false
+}

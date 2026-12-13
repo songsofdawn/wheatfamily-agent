@@ -1,0 +1,39 @@
+TRITICEAE    /    SDR FAMILY EVOLUTION 
+REVIEW COPY      •      5 
+undefined for identical compared CDS or zero dS. We compared YN00 and Biopython 1.88 NG86 
+on the same alignments. 
+We first summarized eligible priority pairs by their median within each candidate group, then took 
+the median across contributing groups. We evaluated local relationships within clusters and 
+recorded exclusions due to shallow divergence or high synonymous divergence separately (S4). 
+Matched tests of chromosome occupancy and proximity 
+For spatial comparisons we used primary chromosomes and restricted the opportunity set to coding 
+loci with protein information and evaluable genomic sequence. Relative position was the gene 
+midpoint divided by chromosome length. Local density counted coding midpoints within 1 Mb on 
+either side. We assigned relative positions to deciles and density to quintiles within material and 
+subgenome, keeping equal densities together by their lower rank. A high-quality locus had no N in 
+its span and at least one protein beginning with methionine, containing standard residues and 
+lacking internal stops. We retained other evaluable loci in a separate stratum. These criteria 
+approximate the opportunity to detect an intact model. 
+For each family, model A preserved its counts within combinations of material, subgenome, 
+position, density and quality. Within each stratum we sampled that many distinct coding loci 
+uniformly without replacement. We recorded the fraction of sampled loci on each of seven 
+homoeologous chromosome groups. Model B also held chromosome identity fixed and recorded 
+the fraction with another sampled locus at a coding-rank distance of one to ten on that chromosome. 
+We allowed the same configuration to recur across draws. A trial of 199 draws and checks of 
+stratum capacity preceded the main simulations. No occupied cell required pooling in the main 
+tests. 
+We estimated one-sided probabilities from 99,999 draws per family and model as the number of 
+draws reaching or exceeding the observation plus one, divided by 100,000. Holm adjustment 
+covered the 28 group comparisons and four partner comparisons together. We report observed 
+fractions relative to simulation means. The protocol followed exploratory sampling of the same 
+seven references. Its fixed choices therefore assess conditional robustness. For SDR114C we ran 
+9,999 draws per model in each of 41 sensitivity settings, including tied choices of large clusters, 
+omitted lineages, altered rank limits and broader inclusion (S7). For cluster deletions we excluded 
+the entire interval between outermost members from eligible positions while retaining the original 
+coding ranks. 
+Accounting for linked neighborhoods 
+We began with local clusters and singleton loci. Between materials or subgenomes we linked same-
+group neighborhoods with compatible orientation and ordered anchors on both sides outside the 
+cluster. We excluded provisional SDRs from anchors and rejected conflicting one-to-many local 
+anchor matches. Competing focal assignments remained admissible. We considered local 
+components alone, merged connected components within A, B, D, H or R lineages, then allowed all
