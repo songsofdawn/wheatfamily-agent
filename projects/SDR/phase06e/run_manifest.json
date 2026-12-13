@@ -1,0 +1,23 @@
+{
+  "stage": "06E",
+  "date": "2026-12-13",
+  "created": "2026-12-13T20:35:44.568336+08:00",
+  "baseline": "f7bc0166a4b5d030da305a7da8cd23cca063c8f3",
+  "remote_main": "f7bc0166a4b5d030da305a7da8cd23cca063c8f3",
+  "initial_status": "main 与 origin/main 一致，工作区干净",
+  "status": "COMPLETE",
+  "scientific_scope": "参考内组织获支持，机制 PARTIAL，偏移原因 UNRESOLVED",
+  "python": "3.13.13",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "biopython": "1.88",
+  "numpy": "2.5.5",
+  "git": "git version 2.55.0.windows.2",
+  "poppler": "pdftoppm version 26.11.0",
+  "powershell": "7.6.9",
+  "inputs": 694,
+  "commands": "logs/commands.md",
+  "parameters": "复核既存配置计数及四树，不新增抽样。主模型99999次、32项Holm、41双模型情景、三种块划分。详见Final_Project_State.md",
+  "source": "input_manifest.tsv；大规模保护输入按logs/protected.tsv与logs/history.tsv分层登记",
+  "outputs": "sha256_manifest.tsv",
+  "manual": "中文决策报告、英文摘要框架、登记表及查询记录为人工整合，脚本不生成新科研证据"
+}
