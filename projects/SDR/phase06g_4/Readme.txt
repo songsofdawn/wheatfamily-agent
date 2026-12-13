@@ -1,0 +1,22 @@
+Study data for SDR114C clustering and model-dependent absences of SDR368C
+
+Additional file 1 gives ten reader tables. Use the original gene identifier together with material and assembly in S1. The strict flag defines the nested subset. Table 1 in the article gives versioned accessions for all seven references. The coding counts there cover the full assembly. Additional file 4 is the chromosome-restricted opportunity set. Its 375,806 rows have unique original identifiers in this study.
+
+Additional file 2 starts with the 78-tip protein tree. Four family-wide trees retain their original S2A–D display identifiers. Subsequent panels compare isoform choice, topology, divergence filters, developmental profiles, triad contributions and upstream matches. Historical panel labels are display identifiers. See the folder names in Additional file 3 for the data.
+
+Additional file 3 contains derived evidence. Catalogue.tsv maps paths, record counts and hashes to the source tree. Fields.tsv gives column order and definitions. All tables are UTF-8, tab-delimited. Preserve row order and use file plus one-based data record number for unique physical keys. Join loci through reference and original ID, retaining suffixes for proteins, transcripts and tips. Coordinates are one-based inclusive except fields ending in 0, which use zero-based positions and exclusive right ends. NA, blank and dash indicate unavailable or inapplicable evidence. UNRESOLVED denotes insufficient discrimination. NOT_TESTED is an omitted comparison. These states do not mean a zero count. Historical source fields preserve original vocabulary, including Chinese provenance notes.
+
+S1. Membership, eligibility and architecture. Strict and provisional overlap. Alternative SDR460A rules are exploratory.
+S2. General trees and protein replacement. R, T and E identify representative, tree and evidence sequences.
+S3. Competing matches, groups and unordered pair classes. Exclude P1995 and P2652 from local counts.
+S4. Coding comparisons. Use eligibility and rate flow before interpreting filtered ratios.
+S5. Expression and annotation context. Count each tied peak organ once. Background eligibility is domain specific. No third-party annotation database or original sequences are distributed here.
+S6. Figure 6A uses S9/Family_Count_Sensitivity.tsv. Gene and transcript positions on 4A are distinct. F6B identifies the original bracketing starts and the published block 7 assignment.
+S7. Models A and B. Counts in main_draws.npz are keyed by family name followed by mode and statistic. Open with numpy.load using allow_pickle=False. Exceedances include equality. Divide one plus the count by 100000. Sensitivity denominators vary. The restricted-link comparison is post hoc. Its block IDs are local to unique_members.tsv. Z in expectations.tsv is simulated minus analytical expectation divided by the simulation standard error.
+S8. Use focal entries only in the main tree. I and II refer to split sides projected to 78 tips. P93 is outside the strict set. The two additional materials are local checks only. Newick files can be read with Biopython (https://biopython.org/).
+S9. Six focal reconstructions are the main group. L0 through L5 track eligibility, open reading frame, DNA, transcript, rule replay and direct functional evidence. The R1 read DRR842311.323373 is unresolved under one-mismatch competition. No full transcript is confirmed. Separate reported runs are partial files.
+S10. Left endpoint primary. Retain counterexamples and the unresolved cases. The right endpoint is diagnostic.
+
+To verify the main numerical results using only the two ZIP files, extract verify_evidence.py from Additional file 3 and run python verify_evidence.py Derived_Evidence.zip Opportunity_Set.zip with Python 3 and NumPy. Supply the local ZIP filenames if renamed. This checks the archived draw counts, equal-block intervals, membership and sampled file totals. It does not realign reads or reconstruct genomic intervals.
+
+For code reproduction use the repository version named in the manuscript. Place the two directories under checks in projects/SDR/ in a separate checkout of that version. Run space.py and biology.py in phase06g_1 followed by check.py and resolve.py in phase06g_2 from the repository root using Python, Biopython and NumPy. Original genomic windows and read prefixes must be retrieved separately from the providers where not cached. See the repository input manifests. Do not execute historical analyses in a frozen checkout.

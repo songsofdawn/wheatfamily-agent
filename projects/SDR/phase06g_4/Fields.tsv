@@ -1,0 +1,1647 @@
+file	column	field	description
+S1/Members.tsv	1	species_id	species id
+S1/Members.tsv	2	assembly_version	assembly version
+S1/Members.tsv	3	annotation_version	annotation version
+S1/Members.tsv	4	gene_id	gene id
+S1/Members.tsv	5	chromosome	chromosome
+S1/Members.tsv	6	subgenome	subgenome
+S1/Members.tsv	7	start	start
+S1/Members.tsv	8	end	end
+S1/Members.tsv	9	strand	strand
+S1/Members.tsv	10	SDR_family	SDR family
+S1/Members.tsv	11	strict_comparison	strict comparison
+S1/Members.tsv	12	isoform_count	isoform count
+S1/Members.tsv	13	evidence_transcript_id	evidence transcript id
+S1/Members.tsv	14	evidence_protein_id	evidence protein id
+S1/Members.tsv	15	representative_protein_id	representative protein id
+S1/Members.tsv	16	audited_identity_status	audited identity status
+S1/Members.tsv	17	family_confidence	family confidence
+S1/Members.tsv	18	model_integrity	model integrity
+S1/Members.tsv	19	model_flags	model flags
+S1/Members.tsv	20	isoform_conflict	isoform conflict
+S1/Members.tsv	21	family_competition	family competition
+S1/Members.tsv	22	non_SDR_conflict	non SDR conflict
+S1/family_calibration.tsv	1	family	family — Locus and model
+S1/family_calibration.tsv	2	model	model — Locus and model
+S1/family_calibration.tsv	3	calibration_target_clusters	calibration target clusters — Locus and model
+S1/family_calibration.tsv	4	phase02c_status	phase02c status — Locus and model
+S1/family_entry.tsv	1	family	family — Locus and model
+S1/family_entry.tsv	2	refs_high_formal	refs high formal — Locus and model
+S1/family_entry.tsv	3	provisional	Provisional assignment
+S1/family_entry.tsv	4	strict	Strict family assignment
+S1/dual_domains.tsv	1	stable_locus_key	stable locus key — Locus and model
+S1/dual_domains.tsv	2	in_S	in S — Locus and model
+S1/dual_domains.tsv	3	domain_architecture	domain architecture — Locus and model
+S1/dual_domains.tsv	4	family_architecture_pass	family architecture pass — Locus and model
+S1/strict_exclusion_reasons.tsv	1	species_id	Material code in Table 1
+S1/strict_exclusion_reasons.tsv	2	SDR_family	Frozen SDR family
+S1/strict_exclusion_reasons.tsv	3	stable_locus_key	Material | assembly accession | gene ID
+S1/strict_exclusion_reasons.tsv	4	gene_id	Official gene identifier within assembly
+S1/strict_exclusion_reasons.tsv	5	evidence_protein_id	Evidence protein identifier for the indicated record
+S1/strict_exclusion_reasons.tsv	6	evidence_transcript_id	E transcript providing frozen classification evidence
+S1/strict_exclusion_reasons.tsv	7	evidence_cds_id	Evidence cds identifier for the indicated record
+S1/strict_exclusion_reasons.tsv	8	audited_identity_status	Audited identifierentity status for the indicated record
+S1/strict_exclusion_reasons.tsv	9	family_confidence	Family confidence for the indicated record
+S1/strict_exclusion_reasons.tsv	10	hypothesis_families	Hypothesis families for the indicated record
+S1/strict_exclusion_reasons.tsv	11	isoform_conflict	Isoform conflict for the indicated record
+S1/strict_exclusion_reasons.tsv	12	family_competition	Family competition for the indicated record
+S1/strict_exclusion_reasons.tsv	13	non_SDR_conflict	Non SDR conflict for the indicated record
+S1/strict_exclusion_reasons.tsv	14	source_file	Source file for the indicated record
+S1/strict_exclusion_reasons.tsv	15	review_reasons	Review reasons for the indicated record
+S1/strict_exclusion_reasons.tsv	16	evidence_fasta_eligible	Evidence fasta eligible for the indicated record
+S1/strict_exclusion_reasons.tsv	17	supporting_evidence	Supporting evidence for the indicated record
+S1/strict_exclusion_reasons.tsv	18	model_integrity	Model integrity for the indicated record
+S1/strict_exclusion_reasons.tsv	19	model_flags	Model flags for the indicated record
+S1/strict_exclusion_reasons.tsv	20	cds_integrity	Cds integrity for the indicated record
+S1/strict_exclusion_reasons.tsv	21	protein_has_internal_stop	Protein has internal stop for the indicated record
+S1/strict_exclusion_reasons.tsv	22	uncertain_residues	Uncertain residues for the indicated record
+S1/strict_exclusion_reasons.tsv	23	core_domain_passed	Core domain passed for the indicated record
+S1/strict_exclusion_reasons.tsv	24	far_pair	Far pair for the indicated record
+S1/strict_exclusion_reasons.tsv	25	pfam_evidence	Pfam evidence for the indicated record
+S1/strict_exclusion_reasons.tsv	26	pfam_sources	Pfam sources for the indicated record
+S1/strict_exclusion_reasons.tsv	27	qualified_family_blast	Qualified family blast for the indicated record
+S1/strict_exclusion_reasons.tsv	28	hmm_evidence	Hmm evidence for the indicated record
+S1/strict_exclusion_reasons.tsv	29	source_record_id	Source record identifier for the indicated record
+S1/strict_exclusion_reasons.tsv	30	competing_pfam	Competing pfam for the indicated record
+S1/strict_exclusion_reasons.tsv	31	raw_reason	Raw reason for the indicated record
+S1/strict_exclusion_reasons.tsv	32	sequence_sha256	Sequence SHA-256 fingerprint for the indicated record
+S1/strict_exclusion_reasons.tsv	33	reason_count	Reason count for the indicated record
+S1/strict_exclusion_reasons.tsv	34	reasons	Reasons for the indicated record
+S1/strict_exclusion_reasons.tsv	35	frozen_gate_reproduced	Frozen gate reproduced for the indicated record
+S1/strict_exclusion_reasons.tsv	36	gate_source	Gate source for the indicated record
+S1/strict_exclusion_reasons.tsv	37	evidence_source	Evidence source for the indicated record
+S1/expansion_chromosome_denominators.tsv	1	species_id	species id — Locus and model
+S1/expansion_chromosome_denominators.tsv	2	assembly	assembly — Locus and model
+S1/expansion_chromosome_denominators.tsv	3	annotation	annotation — Locus and model
+S1/expansion_chromosome_denominators.tsv	4	group_type	group type — Locus and model
+S1/expansion_chromosome_denominators.tsv	5	group_id	group id — Locus and model
+S1/expansion_chromosome_denominators.tsv	6	subgenome	subgenome — Locus and model
+S1/expansion_chromosome_denominators.tsv	7	sequence_count	sequence count — Locus and model
+S1/expansion_chromosome_denominators.tsv	8	span_bp	span bp — Locus and model
+S1/expansion_chromosome_denominators.tsv	9	coding_loci	coding loci — Locus and model
+S1/expansion_chromosome_denominators.tsv	10	gff_coding_loci	gff coding loci — Locus and model
+S1/expansion_chromosome_denominators.tsv	11	historic_03b2_coding	historic 03b2 coding — Locus and model
+S1/expansion_chromosome_denominators.tsv	12	difference_03b2	difference 03b2 — Locus and model
+S1/expansion_chromosome_denominators.tsv	13	length_check	length check — Locus and model
+S1/expansion_chromosome_denominators.tsv	14	source_ena	source ena — Locus and model
+S1/expansion_chromosome_denominators.tsv	15	source_genome	source genome — Locus and model
+S1/expansion_chromosome_denominators.tsv	16	source_gff3	source gff3 — Locus and model
+S1/expansion_chromosome_denominators.tsv	17	gff_lengths_agree	gff lengths agree — Locus and model
+S1/expansion_chromosome_denominators.tsv	18	gff_regions_declared	gff regions declared — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	1	gene	Original locus ID
+S1/SDR460A_Architecture_Audit.tsv	2	species	species — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	3	protein	protein — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	4	exclusions	exclusions — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	5	n	Eligible denominator
+S1/SDR460A_Architecture_Audit.tsv	6	other	other — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	7	B32	B32 — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	8	B32_coverage	B32 coverage — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	9	PF05368_GA_cov	PF05368 GA cov — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	10	A_arch	A arch — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	11	B_arch	B arch — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	12	A	A — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	13	B	B — Locus and model
+S1/SDR460A_Architecture_Audit.tsv	14	C	C — Locus and model
+S1/architecture_panel.tsv	1	id	id — Locus and model
+S1/architecture_panel.tsv	2	role	role — Locus and model
+S1/architecture_panel.tsv	3	label	label — Locus and model
+S1/architecture_panel.tsv	4	sequence_sha256	sequence sha256 — Locus and model
+S1/architecture_panel.tsv	5	B32	B32 — Locus and model
+S1/architecture_panel.tsv	6	PF05368	PF05368 — Locus and model
+S1/architecture_panel.tsv	7	coverage	coverage — Locus and model
+S1/architecture_panel.tsv	8	A	A — Locus and model
+S1/architecture_panel.tsv	9	B	B — Locus and model
+S1/architecture_panel.tsv	10	C	C — Locus and model
+S1/architecture_panel.tsv	11	scope	scope — Locus and model
+S2/locus_features.tsv	1	species_id	Material code in Table 1
+S2/locus_features.tsv	2	stable_locus_key	Material | assembly accession | gene ID
+S2/locus_features.tsv	3	gene_id	Official gene identifier within assembly
+S2/locus_features.tsv	4	assembly_version	Assembly version for the indicated record
+S2/locus_features.tsv	5	annotation_version	Annotation version for the indicated record
+S2/locus_features.tsv	6	SDR_family	Frozen SDR family
+S2/locus_features.tsv	7	source_gff3	Source gff3 for the indicated record
+S2/locus_features.tsv	8	source_genome	Source genome for the indicated record
+S2/locus_features.tsv	9	source_cds	Source cds for the indicated record
+S2/locus_features.tsv	10	source_protein	Source protein for the indicated record
+S2/locus_features.tsv	11	raw_gff_gene_id	Raw gff gene identifier for the indicated record
+S2/locus_features.tsv	12	chromosome	Assembly sequence identifier, including unplaced scaffolds
+S2/locus_features.tsv	13	locus_start	Locus start for the indicated record
+S2/locus_features.tsv	14	locus_end	Locus end for the indicated record
+S2/locus_features.tsv	15	strand	Genomic orientation
+S2/locus_features.tsv	16	gene_span_bp	Gene span bases for the indicated record
+S2/locus_features.tsv	17	sequence_type	Sequence type for the indicated record
+S2/locus_features.tsv	18	subgenome	Subgenome for the indicated record
+S2/locus_features.tsv	19	frozen_subgenome	Frozen subgenome for the indicated record
+S2/locus_features.tsv	20	seqid_span_bp	Seqid span bases for the indicated record
+S2/locus_features.tsv	21	locus_mapping_status	Locus mapping status for the indicated record
+S2/locus_features.tsv	22	official_transcript_count	Official transcript count for the indicated record
+S2/locus_features.tsv	23	frozen_isoform_count	Frozen isoform count for the indicated record
+S2/locus_features.tsv	24	observed_coding_transcript_count	Observed coding transcript count for the indicated record
+S2/locus_features.tsv	25	historical_transcript_count	Historical transcript count for the indicated record
+S2/locus_features.tsv	26	evidence_transcript_id	E transcript providing frozen classification evidence
+S2/locus_features.tsv	27	evidence_protein_id	Evidence protein identifier for the indicated record
+S2/locus_features.tsv	28	evidence_cds_id	Evidence cds identifier for the indicated record
+S2/locus_features.tsv	29	representative_transcript_id	Official R transcript selected by representative rule
+S2/locus_features.tsv	30	representative_protein_id	Representative protein identifier for the indicated record
+S2/locus_features.tsv	31	representative_rule	Representative rule for the indicated record
+S2/locus_features.tsv	32	evidence_model_qc	Evidence model quality assessment for the indicated record
+S2/locus_features.tsv	33	representative_model_qc	Representative model quality assessment for the indicated record
+S2/locus_features.tsv	34	alternative_isoform_qc	Alternative isoform quality assessment for the indicated record
+S2/locus_features.tsv	35	tree_input_qc	Tree input quality assessment for the indicated record
+S2/locus_features.tsv	36	structure_analysis_eligible	Structure analysis eligible for the indicated record
+S2/locus_features.tsv	37	domain_analysis_eligible	Domain analysis eligible for the indicated record
+S2/locus_features.tsv	38	chromosome_analysis_eligible	Chromosome analysis eligible for the indicated record
+S2/locus_features.tsv	39	codon_analysis_eligible	Codon analysis eligible for the indicated record
+S2/locus_features.tsv	40	evidence_sequence_sha256	Evidence sequence SHA-256 fingerprint for the indicated record
+S2/locus_features.tsv	41	representative_sequence_sha256	Representative sequence SHA-256 fingerprint for the indicated record
+S2/locus_features.tsv	42	tree_tip_id	Tree tip identifier for the indicated record
+S2/locus_features.tsv	43	tree_transcript_id	Actual T transcript contributing to the archived tree
+S2/locus_features.tsv	44	tree_protein_id	Tree protein identifier for the indicated record
+S2/locus_features.tsv	45	tree_sequence_sha256	Tree sequence SHA-256 fingerprint for the indicated record
+S2/locus_features.tsv	46	evidence_gff_transcript_id	Evidence gff transcript identifier for the indicated record
+S2/locus_features.tsv	47	representative_gff_transcript_id	Representative gff transcript identifier for the indicated record
+S2/locus_features.tsv	48	evidence_exon_count	Evidence exon count for the indicated record
+S2/locus_features.tsv	49	evidence_intron_count	Evidence intron count for the indicated record
+S2/locus_features.tsv	50	evidence_cds_nt	Evidence cds nucleotides for the indicated record
+S2/locus_features.tsv	51	evidence_protein_aa	Evidence protein amino acids for the indicated record
+S2/locus_features.tsv	52	evidence_phase_status	Evidence phase status for the indicated record
+S2/locus_features.tsv	53	evidence_cds_exact	Evidence cds exact for the indicated record
+S2/locus_features.tsv	54	evidence_protein_exact	Evidence protein exact for the indicated record
+S2/locus_features.tsv	55	evidence_utr5_state	Evidence utr5 state for the indicated record
+S2/locus_features.tsv	56	evidence_utr3_state	Evidence utr3 state for the indicated record
+S2/locus_features.tsv	57	evidence_cds_coordinates_phase	Evidence cds coordinates phase for the indicated record
+S2/locus_features.tsv	58	evidence_exon_coordinates	Evidence exon coordinates for the indicated record
+S2/locus_features.tsv	59	evidence_domain_status	Evidence domain status for the indicated record
+S2/trait_statistics.tsv	1	species_id	Material code in Table 1
+S2/trait_statistics.tsv	2	family	SDR family or aggregate as indicated
+S2/trait_statistics.tsv	3	metric	Rate or trait being summarized
+S2/trait_statistics.tsv	4	unit	Observation used for aggregation
+S2/trait_statistics.tsv	5	frozen_loci	Frozen strict loci
+S2/trait_statistics.tsv	6	effective_loci	Effective loci for the indicated record
+S2/trait_statistics.tsv	7	zero_intron_loci	Zero intron loci for the indicated record
+S2/trait_statistics.tsv	8	missing_loci	Missing loci for the indicated record
+S2/trait_statistics.tsv	9	n	Number of contributing units
+S2/trait_statistics.tsv	10	minimum	Minimum for the indicated record
+S2/trait_statistics.tsv	11	q25	Q25 for the indicated record
+S2/trait_statistics.tsv	12	median	50th percentile of the named measure
+S2/trait_statistics.tsv	13	q75	Q75 for the indicated record
+S2/trait_statistics.tsv	14	maximum	Maximum for the indicated record
+S2/tree_tip_reconciliation.tsv	1	species_id	Material code in Table 1
+S2/tree_tip_reconciliation.tsv	2	stable_locus_key	Material | assembly accession | gene ID
+S2/tree_tip_reconciliation.tsv	3	gene_id	Official gene identifier within assembly
+S2/tree_tip_reconciliation.tsv	4	assembly_version	Assembly version for the indicated record
+S2/tree_tip_reconciliation.tsv	5	annotation_version	Annotation version for the indicated record
+S2/tree_tip_reconciliation.tsv	6	SDR_family	Frozen SDR family
+S2/tree_tip_reconciliation.tsv	7	evidence_transcript_id	E transcript providing frozen classification evidence
+S2/tree_tip_reconciliation.tsv	8	evidence_protein_id	Evidence protein identifier for the indicated record
+S2/tree_tip_reconciliation.tsv	9	evidence_cds_id	Evidence cds identifier for the indicated record
+S2/tree_tip_reconciliation.tsv	10	representative_transcript_id	Official R transcript selected by representative rule
+S2/tree_tip_reconciliation.tsv	11	representative_protein_id	Representative protein identifier for the indicated record
+S2/tree_tip_reconciliation.tsv	12	representative_rule	Representative rule for the indicated record
+S2/tree_tip_reconciliation.tsv	13	status	Status for the indicated record
+S2/tree_tip_reconciliation.tsv	14	tip_id	Newick leaf name for this family and scenario
+S2/tree_tip_reconciliation.tsv	15	tree_original_id	Tree original identifier for the indicated record
+S2/tree_tip_reconciliation.tsv	16	tree_transcript_id	Actual T transcript contributing to the archived tree
+S2/tree_tip_reconciliation.tsv	17	tree_gff_transcript_id	Tree gff transcript identifier for the indicated record
+S2/tree_tip_reconciliation.tsv	18	historical_focal	Historical focal for the indicated record
+S2/tree_tip_reconciliation.tsv	19	actual_tree_aa	Actual tree amino acids for the indicated record
+S2/tree_tip_reconciliation.tsv	20	member_sha256	Member SHA-256 fingerprint for the indicated record
+S2/tree_tip_reconciliation.tsv	21	actual_input_sha256	Actual input SHA-256 fingerprint for the indicated record
+S2/tree_tip_reconciliation.tsv	22	ungapped_alignment_sha256	Ungapped alignment SHA-256 fingerprint for the indicated record
+S2/tree_tip_reconciliation.tsv	23	official_tree_protein_sha256	Official tree protein SHA-256 fingerprint for the indicated record
+S2/tree_tip_reconciliation.tsv	24	member_hash_ok	Member hash ok for the indicated record
+S2/tree_tip_reconciliation.tsv	25	alignment_input_equal	Alignment input equal for the indicated record
+S2/tree_tip_reconciliation.tsv	26	official_id_ok	Official identifier ok for the indicated record
+S2/tree_tip_reconciliation.tsv	27	official_sha_ok	Official sha ok for the indicated record
+S2/tree_tip_reconciliation.tsv	28	frozen_family_agrees	Frozen family agrees for the indicated record
+S2/tree_tip_reconciliation.tsv	29	assembly_agrees	Assembly agrees for the indicated record
+S2/tree_tip_reconciliation.tsv	30	annotation_agrees	Annotation agrees for the indicated record
+S2/tree_tip_reconciliation.tsv	31	tree_input_same_evidence	Tree input same evidence for the indicated record
+S2/tree_tip_reconciliation.tsv	32	tree_input_same_representative	Tree input same representative for the indicated record
+S2/tree_tip_reconciliation.tsv	33	source_members	Source members for the indicated record
+S2/tree_tip_reconciliation.tsv	34	source_input	Source input for the indicated record
+S2/tree_tip_reconciliation.tsv	35	source_msa	Source msa for the indicated record
+S2/tree_tip_reconciliation.tsv	36	source_tree	Source tree for the indicated record
+S2/tree_comparison.tsv	1	family	SDR family or aggregate as indicated
+S2/tree_comparison.tsv	2	contrast	Contrast for the indicated record
+S2/tree_comparison.tsv	3	left	Left for the indicated record
+S2/tree_comparison.tsv	4	right	Right for the indicated record
+S2/tree_comparison.tsv	5	tips	Tips for the indicated record
+S2/tree_comparison.tsv	6	left_splits	Left splits for the indicated record
+S2/tree_comparison.tsv	7	right_splits	Right splits for the indicated record
+S2/tree_comparison.tsv	8	retained_splits	Retained splits for the indicated record
+S2/tree_comparison.tsv	9	lost_splits	Lost splits for the indicated record
+S2/tree_comparison.tsv	10	gained_splits	Gained splits for the indicated record
+S2/tree_comparison.tsv	11	RF	RF for the indicated record
+S2/tree_comparison.tsv	12	RF_normalized	Normalized Robinson–Foulds distance
+S2/tree_comparison.tsv	13	left_joint_high	Left joint high for the indicated record
+S2/tree_comparison.tsv	14	right_joint_high	Right joint high for the indicated record
+S2/tree_comparison.tsv	15	left_joint_high_topology_retained	Left joint high topology retained for the indicated record
+S2/tree_comparison.tsv	16	left_joint_high_both_high	Left joint high both high for the indicated record
+S2/tree_comparison.tsv	17	high_topology_retention	High topology retention for the indicated record
+S2/tree_comparison.tsv	18	high_dual_retention	High dual retention for the indicated record
+S2/tree_comparison.tsv	19	replaced_tips	Replaced tips for the indicated record
+S2/tree_comparison.tsv	20	left_changed_near_n	Number of left changed near for the indicated record
+S2/tree_comparison.tsv	21	left_changed_near_denominator	Left changed near denominator for the indicated record
+S2/tree_comparison.tsv	22	left_shared_near_n	Number of left shared near for the indicated record
+S2/tree_comparison.tsv	23	left_shared_near_denominator	Left shared near denominator for the indicated record
+S2/tree_comparison.tsv	24	right_changed_near_n	Number of right changed near for the indicated record
+S2/tree_comparison.tsv	25	right_changed_near_denominator	Right changed near denominator for the indicated record
+S2/tree_comparison.tsv	26	right_shared_near_n	Number of right shared near for the indicated record
+S2/tree_comparison.tsv	27	right_shared_near_denominator	Right shared near denominator for the indicated record
+S2/tree_comparison.tsv	28	status	Status for the indicated record
+S2/SDR114C_members.tsv	1	species	Material code in Table 1
+S2/SDR114C_members.tsv	2	gene_id	Official gene identifier within assembly
+S2/SDR114C_members.tsv	3	stable_locus_key	Material | assembly accession | gene ID
+S2/SDR114C_members.tsv	4	assembly_version	Assembly version for the indicated record
+S2/SDR114C_members.tsv	5	annotation_version	Annotation version for the indicated record
+S2/SDR114C_members.tsv	6	subgenome	Subgenome for the indicated record
+S2/SDR114C_members.tsv	7	original_id	Original identifier for the indicated record
+S2/SDR114C_members.tsv	8	transcript_id	Source transcript identifier, version retained
+S2/SDR114C_members.tsv	9	identity	Identity for the indicated record
+S2/SDR114C_members.tsv	10	family	SDR family or aggregate as indicated
+S2/SDR114C_members.tsv	11	family_confidence	Family confidence for the indicated record
+S2/SDR114C_members.tsv	12	model_integrity	Model integrity for the indicated record
+S2/SDR114C_members.tsv	13	cds_integrity	Cds integrity for the indicated record
+S2/SDR114C_members.tsv	14	core_domain_passed	Core domain passed for the indicated record
+S2/SDR114C_members.tsv	15	far_pair	Far pair for the indicated record
+S2/SDR114C_members.tsv	16	phylogeny_status	Phylogeny status for the indicated record
+S2/SDR114C_members.tsv	17	qualified_family_blast	Qualified family blast for the indicated record
+S2/SDR114C_members.tsv	18	sequence_sha256	Sequence SHA-256 fingerprint for the indicated record
+S2/SDR114C_members.tsv	19	source_file	Source file for the indicated record
+S2/SDR114C_members.tsv	20	role	Role for the indicated record
+S2/SDR114C_members.tsv	21	cluster	Cluster for the indicated record
+S2/SDR114C_members.tsv	22	historical_focal	Historical focal for the indicated record
+S2/SDR114C_members.tsv	23	selection	Selection for the indicated record
+S2/SDR114C_members.tsv	24	tip_id	Newick leaf name for this family and scenario
+S2/SDR114C_members.tsv	25	sequence_length	Sequence length for the indicated record
+S2/SDR114C_members.tsv	26	sequence_has_ambiguity	Sequence has ambiguity for the indicated record
+S2/SDR117E_members.tsv	1	species	Material code in Table 1
+S2/SDR117E_members.tsv	2	gene_id	Official gene identifier within assembly
+S2/SDR117E_members.tsv	3	stable_locus_key	Material | assembly accession | gene ID
+S2/SDR117E_members.tsv	4	assembly_version	Assembly version for the indicated record
+S2/SDR117E_members.tsv	5	annotation_version	Annotation version for the indicated record
+S2/SDR117E_members.tsv	6	subgenome	Subgenome for the indicated record
+S2/SDR117E_members.tsv	7	original_id	Original identifier for the indicated record
+S2/SDR117E_members.tsv	8	transcript_id	Source transcript identifier, version retained
+S2/SDR117E_members.tsv	9	identity	Identity for the indicated record
+S2/SDR117E_members.tsv	10	family	SDR family or aggregate as indicated
+S2/SDR117E_members.tsv	11	family_confidence	Family confidence for the indicated record
+S2/SDR117E_members.tsv	12	model_integrity	Model integrity for the indicated record
+S2/SDR117E_members.tsv	13	cds_integrity	Cds integrity for the indicated record
+S2/SDR117E_members.tsv	14	core_domain_passed	Core domain passed for the indicated record
+S2/SDR117E_members.tsv	15	far_pair	Far pair for the indicated record
+S2/SDR117E_members.tsv	16	phylogeny_status	Phylogeny status for the indicated record
+S2/SDR117E_members.tsv	17	qualified_family_blast	Qualified family blast for the indicated record
+S2/SDR117E_members.tsv	18	sequence_sha256	Sequence SHA-256 fingerprint for the indicated record
+S2/SDR117E_members.tsv	19	source_file	Source file for the indicated record
+S2/SDR117E_members.tsv	20	role	Role for the indicated record
+S2/SDR117E_members.tsv	21	cluster	Cluster for the indicated record
+S2/SDR117E_members.tsv	22	historical_focal	Historical focal for the indicated record
+S2/SDR117E_members.tsv	23	selection	Selection for the indicated record
+S2/SDR117E_members.tsv	24	tip_id	Newick leaf name for this family and scenario
+S2/SDR117E_members.tsv	25	sequence_length	Sequence length for the indicated record
+S2/SDR117E_members.tsv	26	sequence_has_ambiguity	Sequence has ambiguity for the indicated record
+S2/SDR119C_members.tsv	1	species	Material code in Table 1
+S2/SDR119C_members.tsv	2	gene_id	Official gene identifier within assembly
+S2/SDR119C_members.tsv	3	stable_locus_key	Material | assembly accession | gene ID
+S2/SDR119C_members.tsv	4	assembly_version	Assembly version for the indicated record
+S2/SDR119C_members.tsv	5	annotation_version	Annotation version for the indicated record
+S2/SDR119C_members.tsv	6	subgenome	Subgenome for the indicated record
+S2/SDR119C_members.tsv	7	original_id	Original identifier for the indicated record
+S2/SDR119C_members.tsv	8	transcript_id	Source transcript identifier, version retained
+S2/SDR119C_members.tsv	9	identity	Identity for the indicated record
+S2/SDR119C_members.tsv	10	family	SDR family or aggregate as indicated
+S2/SDR119C_members.tsv	11	family_confidence	Family confidence for the indicated record
+S2/SDR119C_members.tsv	12	model_integrity	Model integrity for the indicated record
+S2/SDR119C_members.tsv	13	cds_integrity	Cds integrity for the indicated record
+S2/SDR119C_members.tsv	14	core_domain_passed	Core domain passed for the indicated record
+S2/SDR119C_members.tsv	15	far_pair	Far pair for the indicated record
+S2/SDR119C_members.tsv	16	phylogeny_status	Phylogeny status for the indicated record
+S2/SDR119C_members.tsv	17	qualified_family_blast	Qualified family blast for the indicated record
+S2/SDR119C_members.tsv	18	sequence_sha256	Sequence SHA-256 fingerprint for the indicated record
+S2/SDR119C_members.tsv	19	source_file	Source file for the indicated record
+S2/SDR119C_members.tsv	20	role	Role for the indicated record
+S2/SDR119C_members.tsv	21	cluster	Cluster for the indicated record
+S2/SDR119C_members.tsv	22	historical_focal	Historical focal for the indicated record
+S2/SDR119C_members.tsv	23	selection	Selection for the indicated record
+S2/SDR119C_members.tsv	24	tip_id	Newick leaf name for this family and scenario
+S2/SDR119C_members.tsv	25	sequence_length	Sequence length for the indicated record
+S2/SDR119C_members.tsv	26	sequence_has_ambiguity	Sequence has ambiguity for the indicated record
+S2/SDR368C_members.tsv	1	species	Material code in Table 1
+S2/SDR368C_members.tsv	2	gene_id	Official gene identifier within assembly
+S2/SDR368C_members.tsv	3	stable_locus_key	Material | assembly accession | gene ID
+S2/SDR368C_members.tsv	4	assembly_version	Assembly version for the indicated record
+S2/SDR368C_members.tsv	5	annotation_version	Annotation version for the indicated record
+S2/SDR368C_members.tsv	6	subgenome	Subgenome for the indicated record
+S2/SDR368C_members.tsv	7	original_id	Original identifier for the indicated record
+S2/SDR368C_members.tsv	8	transcript_id	Source transcript identifier, version retained
+S2/SDR368C_members.tsv	9	identity	Identity for the indicated record
+S2/SDR368C_members.tsv	10	family	SDR family or aggregate as indicated
+S2/SDR368C_members.tsv	11	family_confidence	Family confidence for the indicated record
+S2/SDR368C_members.tsv	12	model_integrity	Model integrity for the indicated record
+S2/SDR368C_members.tsv	13	cds_integrity	Cds integrity for the indicated record
+S2/SDR368C_members.tsv	14	core_domain_passed	Core domain passed for the indicated record
+S2/SDR368C_members.tsv	15	far_pair	Far pair for the indicated record
+S2/SDR368C_members.tsv	16	phylogeny_status	Phylogeny status for the indicated record
+S2/SDR368C_members.tsv	17	qualified_family_blast	Qualified family blast for the indicated record
+S2/SDR368C_members.tsv	18	sequence_sha256	Sequence SHA-256 fingerprint for the indicated record
+S2/SDR368C_members.tsv	19	source_file	Source file for the indicated record
+S2/SDR368C_members.tsv	20	role	Role for the indicated record
+S2/SDR368C_members.tsv	21	cluster	Cluster for the indicated record
+S2/SDR368C_members.tsv	22	historical_focal	Historical focal for the indicated record
+S2/SDR368C_members.tsv	23	selection	Selection for the indicated record
+S2/SDR368C_members.tsv	24	tip_id	Newick leaf name for this family and scenario
+S2/SDR368C_members.tsv	25	sequence_length	Sequence length for the indicated record
+S2/SDR368C_members.tsv	26	sequence_has_ambiguity	Sequence has ambiguity for the indicated record
+S2/SDR114C_branch_support.tsv	1	edge	Edge for the indicated record
+S2/SDR114C_branch_support.tsv	2	side_a_size	Side a size for the indicated record
+S2/SDR114C_branch_support.tsv	3	side_b_size	Side b size for the indicated record
+S2/SDR114C_branch_support.tsv	4	sh_alrt	SH-aLRT branch support (%)
+S2/SDR114C_branch_support.tsv	5	ufboot	Ultrafast bootstrap support (%)
+S2/SDR114C_branch_support.tsv	6	joint_support_80_95	Joint support 80 95 for the indicated record
+S2/SDR114C_branch_support.tsv	7	length	Length for the indicated record
+S2/SDR114C_branch_support.tsv	8	side_a	Side a for the indicated record
+S2/SDR114C_branch_support.tsv	9	side_b	Side b for the indicated record
+S2/SDR117E_branch_support.tsv	1	edge	Edge for the indicated record
+S2/SDR117E_branch_support.tsv	2	side_a_size	Side a size for the indicated record
+S2/SDR117E_branch_support.tsv	3	side_b_size	Side b size for the indicated record
+S2/SDR117E_branch_support.tsv	4	sh_alrt	SH-aLRT branch support (%)
+S2/SDR117E_branch_support.tsv	5	ufboot	Ultrafast bootstrap support (%)
+S2/SDR117E_branch_support.tsv	6	joint_support_80_95	Joint support 80 95 for the indicated record
+S2/SDR117E_branch_support.tsv	7	length	Length for the indicated record
+S2/SDR117E_branch_support.tsv	8	side_a	Side a for the indicated record
+S2/SDR117E_branch_support.tsv	9	side_b	Side b for the indicated record
+S2/SDR119C_branch_support.tsv	1	edge	Edge for the indicated record
+S2/SDR119C_branch_support.tsv	2	side_a_size	Side a size for the indicated record
+S2/SDR119C_branch_support.tsv	3	side_b_size	Side b size for the indicated record
+S2/SDR119C_branch_support.tsv	4	sh_alrt	SH-aLRT branch support (%)
+S2/SDR119C_branch_support.tsv	5	ufboot	Ultrafast bootstrap support (%)
+S2/SDR119C_branch_support.tsv	6	joint_support_80_95	Joint support 80 95 for the indicated record
+S2/SDR119C_branch_support.tsv	7	length	Length for the indicated record
+S2/SDR119C_branch_support.tsv	8	side_a	Side a for the indicated record
+S2/SDR119C_branch_support.tsv	9	side_b	Side b for the indicated record
+S2/SDR368C_branch_support.tsv	1	edge	Edge for the indicated record
+S2/SDR368C_branch_support.tsv	2	side_a_size	Side a size for the indicated record
+S2/SDR368C_branch_support.tsv	3	side_b_size	Side b size for the indicated record
+S2/SDR368C_branch_support.tsv	4	sh_alrt	SH-aLRT branch support (%)
+S2/SDR368C_branch_support.tsv	5	ufboot	Ultrafast bootstrap support (%)
+S2/SDR368C_branch_support.tsv	6	joint_support_80_95	Joint support 80 95 for the indicated record
+S2/SDR368C_branch_support.tsv	7	length	Length for the indicated record
+S2/SDR368C_branch_support.tsv	8	side_a	Side a for the indicated record
+S2/SDR368C_branch_support.tsv	9	side_b	Side b for the indicated record
+S2/tree_sensitivity_isoform_replacements.tsv	1	family	family — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	2	tip_id	tip id — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	3	stable_locus_key	stable locus key — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	4	role	role — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	5	species	species — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	6	gene_id	Original locus ID
+S2/tree_sensitivity_isoform_replacements.tsv	7	original_protein_id	original protein id — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	8	original_transcript_id	original transcript id — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	9	evidence_protein_id	evidence protein id — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	10	evidence_transcript_id	evidence transcript id — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	11	original_aa	original aa — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	12	evidence_aa	evidence aa — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	13	original_sha256	original sha256 — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	14	evidence_sha256	evidence sha256 — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	15	sequence_changed	sequence changed — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	16	reason	reason — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	17	source_members	source members — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	18	source_evidence	source evidence — Tree, tip and split
+S2/tree_sensitivity_isoform_replacements.tsv	19	experiment	experiment — Tree, tip and split
+S3/relationships_before_after.tsv	1	run	Versioned analysis run
+S3/relationships_before_after.tsv	2	family	SDR family or aggregate as indicated
+S3/relationships_before_after.tsv	3	cohort	Comparison set defined by source stage
+S3/relationships_before_after.tsv	4	relationship	Candidate pair classification under the indicated run
+S3/relationships_before_after.tsv	5	count	Number of observations in this stratum
+S3/copy_retention_summary.tsv	1	family	SDR family or aggregate as indicated
+S3/copy_retention_summary.tsv	2	target_species	Target species for the indicated record
+S3/copy_retention_summary.tsv	3	evidence_units	Evidence units for the indicated record
+S3/copy_retention_summary.tsv	4	raw_source_rows	Raw source rows for the indicated record
+S3/copy_retention_summary.tsv	5	comparable_detected_slots	Comparable detected slots for the indicated record
+S3/copy_retention_summary.tsv	6	strict_detected	Strict detected for the indicated record
+S3/copy_retention_summary.tsv	7	provisional_only_detected	Provisional only detected for the indicated record
+S3/copy_retention_summary.tsv	8	strict_share_of_verified_detected	Strict share of verified detected for the indicated record
+S3/copy_retention_summary.tsv	9	unresolved_or_separate_evidence	Unresolved or separate evidence for the indicated record
+S3/copy_retention_summary.tsv	10	confident_absence	Confident absence for the indicated record
+S3/copy_retention_summary.tsv	11	ancestral_retention_rate	Ancestral retention rate for the indicated record
+S3/copy_retention_summary.tsv	12	detected_locus_review	Detected locus review for the indicated record
+S3/copy_retention_summary.tsv	13	multiple_target_loci_review	Multiple target loci review for the indicated record
+S3/copy_retention_summary.tsv	14	unresolved_or_not_applicable	Unresolved or not applicable for the indicated record
+S3/copy_retention_summary.tsv	15	competing_windows_or_detected_copy	Competing windows or detected copy for the indicated record
+S3/copy_retention_summary.tsv	16	window_review	Window review for the indicated record
+S3/copy_retention_summary.tsv	17	searched_no_detection_unconfirmed_slot	Searched no detection unconfirmed slot for the indicated record
+S3/copy_retention_summary.tsv	18	reciprocal_provisional_detected	Reciprocal provisional detected for the indicated record
+S3/copy_retention_summary.tsv	19	reciprocal_strict_detected	Reciprocal strict detected for the indicated record
+S3/copy_retention_summary.tsv	20	candidate_annotation_gap	Candidate annotation gap for the indicated record
+S3/copy_retention_summary.tsv	21	independent_assembly_detected	Independent assembly detected for the indicated record
+S3/downgraded.tsv	1	cohort	cohort — Pair, group or target slot
+S3/downgraded.tsv	2	endpoint1	endpoint1 — Pair, group or target slot
+S3/downgraded.tsv	3	endpoint2	endpoint2 — Pair, group or target slot
+S3/triad_crosswalk.tsv	1	triad	triad — Pair, group or target slot
+S3/triad_crosswalk.tsv	2	gene1	gene1 — Pair, group or target slot
+S3/triad_crosswalk.tsv	3	gene2	gene2 — Pair, group or target slot
+S3/triad_crosswalk.tsv	4	gene3	gene3 — Pair, group or target slot
+S3/triad_crosswalk.tsv	5	group04D	group04D — Pair, group or target slot
+S3/triad_crosswalk.tsv	6	same_set	same set — Pair, group or target slot
+S3/triad_crosswalk.tsv	7	contained	contained — Pair, group or target slot
+S3/triad_crosswalk.tsv	8	shared_peak	shared peak — Pair, group or target slot
+S3/edge_counts.tsv	1	scope	scope — Pair, group or target slot
+S3/edge_counts.tsv	2	edges	Unordered local pairs
+S3/edge_counts.tsv	3	loci	loci — Pair, group or target slot
+S3/edge_counts.tsv	4	qualified_edges	qualified edges — Pair, group or target slot
+S3/edge_counts.tsv	5	local_clusters	local clusters — Pair, group or target slot
+S3/edge_counts.tsv	6	qualified_local_clusters	qualified local clusters — Pair, group or target slot
+S3/edge_interpretation.tsv	1	pair_id	pair id — Pair, group or target slot
+S3/edge_interpretation.tsv	2	gene_a	gene a — Pair, group or target slot
+S3/edge_interpretation.tsv	3	gene_b	gene b — Pair, group or target slot
+S3/edge_interpretation.tsv	4	family	family — Pair, group or target slot
+S3/edge_interpretation.tsv	5	archived_label	archived label — Pair, group or target slot
+S3/edge_interpretation.tsv	6	local_cluster	local cluster — Pair, group or target slot
+S3/edge_interpretation.tsv	7	revised_class	revised class — Pair, group or target slot
+S3/edge_interpretation.tsv	8	formal_rate	formal rate — Pair, group or target slot
+S3/edge_interpretation.tsv	9	formal_exclusion	formal exclusion — Pair, group or target slot
+S3/edge_interpretation.tsv	10	historical_b	historical b — Pair, group or target slot
+S3/edge_interpretation.tsv	11	rate_E_b	rate E b — Pair, group or target slot
+S3/edge_interpretation.tsv	12	ratio_if_estimated	ratio if estimated — Pair, group or target slot
+S3/Cluster_Locus_Registry.tsv	1	cluster	cluster — Pair, group or target slot
+S3/Cluster_Locus_Registry.tsv	2	gene	Original locus ID
+S3/Cluster_Locus_Registry.tsv	3	sp	Material code
+S3/Cluster_Locus_Registry.tsv	4	chr	Chromosome
+S3/Cluster_Locus_Registry.tsv	5	sub	Subgenome
+S3/Cluster_Locus_Registry.tsv	6	rank	Ordered coding position or test rank
+S3/Cluster_Locus_Registry.tsv	7	left	Genomic left boundary
+S3/Cluster_Locus_Registry.tsv	8	right	Genomic right boundary
+S3/Cluster_Locus_Registry.tsv	9	strand	strand — Pair, group or target slot
+S3/Cluster_Locus_Registry.tsv	10	N	Unresolved bases
+S3/Cluster_Locus_Registry.tsv	11	protein	protein — Pair, group or target slot
+S3/Cluster_Locus_Registry.tsv	12	cds	cds — Pair, group or target slot
+S3/Cluster_Locus_Registry.tsv	13	order	order — Pair, group or target slot
+S4/pairwise_rates.tsv	1	pair_id	Join identifier for one comparison across the 05C eligibility, alignment and rate files
+S4/pairwise_rates.tsv	2	scenario	Scenario for the indicated record
+S4/pairwise_rates.tsv	3	family	SDR family or aggregate as indicated
+S4/pairwise_rates.tsv	4	layer	Layer for the indicated record
+S4/pairwise_rates.tsv	5	focal_id	Focal identifier for the indicated record
+S4/pairwise_rates.tsv	6	pair_codon_qc	Pair codon quality assessment for the indicated record
+S4/pairwise_rates.tsv	7	effective_codons	Codons aligned without gaps in either model after stop processing
+S4/pairwise_rates.tsv	8	coverage_A	Fraction of model A represented by comparable codons
+S4/pairwise_rates.tsv	9	coverage_B	Fraction of model B represented by comparable codons
+S4/pairwise_rates.tsv	10	shortest_path_synonymous	Shortest path synonymous for the indicated record
+S4/pairwise_rates.tsv	11	shortest_path_nonsynonymous	Shortest path nonsynonymous for the indicated record
+S4/pairwise_rates.tsv	12	method	Method for the indicated record
+S4/pairwise_rates.tsv	13	command	Command for the indicated record
+S4/pairwise_rates.tsv	14	control_file	Control file for the indicated record
+S4/pairwise_rates.tsv	15	output_file	Output file for the indicated record
+S4/pairwise_rates.tsv	16	log_file	Log file for the indicated record
+S4/pairwise_rates.tsv	17	kappa_start	Kappa start for the indicated record
+S4/pairwise_rates.tsv	18	omega_start	Omega start for the indicated record
+S4/pairwise_rates.tsv	19	getSE	GetSE for the indicated record
+S4/pairwise_rates.tsv	20	exit_code	Exit code for the indicated record
+S4/pairwise_rates.tsv	21	program_warnings	Program warnings for the indicated record
+S4/pairwise_rates.tsv	22	dN	Nonsynonymous substitutions per nonsynonymous site
+S4/pairwise_rates.tsv	23	dS	Synonymous substitutions per synonymous site
+S4/pairwise_rates.tsv	24	dN_SE	DN SE for the indicated record
+S4/pairwise_rates.tsv	25	dS_SE	DS SE for the indicated record
+S4/pairwise_rates.tsv	26	native_omega	Native omega for the indicated record
+S4/pairwise_rates.tsv	27	lnL	LnL for the indicated record
+S4/pairwise_rates.tsv	28	kappa_estimate	Kappa estimate for the indicated record
+S4/pairwise_rates.tsv	29	synonymous_sites	Synonymous sites for the indicated record
+S4/pairwise_rates.tsv	30	nonsynonymous_sites	Nonsynonymous sites for the indicated record
+S4/pairwise_rates.tsv	31	distance_t	Distance t for the indicated record
+S4/pairwise_rates.tsv	32	native_numeric_line	Native numeric line for the indicated record
+S4/pairwise_rates.tsv	33	numeric_source	Numeric source for the indicated record
+S4/pairwise_rates.tsv	34	estimate_extracted	Estimate extracted for the indicated record
+S4/pairwise_rates.tsv	35	wall_seconds	Wall seconds for the indicated record
+S4/pairwise_rates.tsv	36	initialization	Initialization for the indicated record
+S4/pairwise_rates.tsv	37	start_count	Start count for the indicated record
+S4/pairwise_rates.tsv	38	attempt_count	Attempt count for the indicated record
+S4/pairwise_rates.tsv	39	parsed_likelihood_starts	Parsed likelihood starts for the indicated record
+S4/pairwise_rates.tsv	40	starting_point_unstable	Starting point unstable for the indicated record
+S4/pairwise_rates.tsv	41	likelihood_span	Likelihood span for the indicated record
+S4/pairwise_rates.tsv	42	dN_near_best_span	DN near best span for the indicated record
+S4/pairwise_rates.tsv	43	dS_near_best_span	DS near best span for the indicated record
+S4/pairwise_rates.tsv	44	Ka_Ks	Ratio dN/dS under the row-specific model
+S4/pairwise_rates.tsv	45	boundary_flag	Boundary flag for the indicated record
+S4/pairwise_rates.tsv	46	rate_flags	Rate flags for the indicated record
+S4/pairwise_rates.tsv	47	scientific_rate_qc	Scientific rate quality assessment for the indicated record
+S4/pairwise_rates.tsv	48	layer_batch	Analysis stratum separating priority relationships, duplication and sensitivity records
+S4/pairwise_rates.tsv	49	analysis_origin	Analysis origin for the indicated record
+S4/pairwise_rates.tsv	50	original_failed_run	Original failed run for the indicated record
+S4/pairwise_rates.tsv	51	analysis_batch	Analysis batch for the indicated record
+S4/pairwise_rates.tsv	52	short_source	Short source for the indicated record
+S4/pairwise_rates.tsv	53	short_target	Short target for the indicated record
+S4/pairwise_rates.tsv	54	relationship_04D	Relationship (primary 04D) for the indicated record
+S4/pairwise_rates.tsv	55	group_04D_strict	Group (primary 04D) strict for the indicated record
+S4/pairwise_rates.tsv	56	group_04D_provisional	Group (primary 04D) provisional for the indicated record
+S4/pairwise_rates.tsv	57	formal_rate_qc	Formal eligibility after alignment and model diagnostics
+S4/pairwise_rates.tsv	58	formal_exclusion	Recorded reason for failing formal rate eligibility
+S4/family_rate_summary.tsv	1	family	SDR family or aggregate as indicated
+S4/family_rate_summary.tsv	2	metric	Rate or trait being summarized
+S4/family_rate_summary.tsv	3	unit	Observation used for aggregation
+S4/family_rate_summary.tsv	4	ci025	Group bootstrap 2.5th percentile when eligible
+S4/family_rate_summary.tsv	5	ci975	Group bootstrap 97.5th percentile when eligible
+S4/family_rate_summary.tsv	6	bootstrap_iterations	Bootstrap iterations for the indicated record
+S4/family_rate_summary.tsv	7	max_pair_fraction_one_group	Max pair fraction one group for the indicated record
+S4/family_rate_summary.tsv	8	n	Number of contributing units
+S4/family_rate_summary.tsv	9	median	50th percentile of the named measure
+S4/family_rate_summary.tsv	10	q25	Q25 for the indicated record
+S4/family_rate_summary.tsv	11	q75	Q75 for the indicated record
+S4/family_rate_summary.tsv	12	minimum	Minimum for the indicated record
+S4/family_rate_summary.tsv	13	maximum	Maximum for the indicated record
+S4/rate_filter_sensitivity.tsv	1	analysis_batch	Analysis batch for the indicated record
+S4/rate_filter_sensitivity.tsv	2	family	SDR family or aggregate as indicated
+S4/rate_filter_sensitivity.tsv	3	min_codons	Min codons for the indicated record
+S4/rate_filter_sensitivity.tsv	4	min_coverage	Min coverage for the indicated record
+S4/rate_filter_sensitivity.tsv	5	low_dS	Low dS for the indicated record
+S4/rate_filter_sensitivity.tsv	6	high_dS	High dS for the indicated record
+S4/rate_filter_sensitivity.tsv	7	estimations_in_batch	Estimations in batch for the indicated record
+S4/rate_filter_sensitivity.tsv	8	rates	Rates for the indicated record
+S4/rate_filter_sensitivity.tsv	9	groups	Groups for the indicated record
+S4/rate_filter_sensitivity.tsv	10	pair_median_ratio	Pair median ratio for the indicated record
+S4/rate_filter_sensitivity.tsv	11	group_median_ratio	Group median ratio for the indicated record
+S4/shallow_divergence_and_filtering.tsv	1	source_lineage	Source lineage for the indicated record
+S4/shallow_divergence_and_filtering.tsv	2	target_lineage	Target lineage for the indicated record
+S4/shallow_divergence_and_filtering.tsv	3	relationship	Candidate pair classification under the indicated run
+S4/shallow_divergence_and_filtering.tsv	4	alignment_n	Number of alignment for the indicated record
+S4/shallow_divergence_and_filtering.tsv	5	estimated_n	Number of estimated for the indicated record
+S4/shallow_divergence_and_filtering.tsv	6	identical_compare_n	Number of identical compare for the indicated record
+S4/shallow_divergence_and_filtering.tsv	7	low_ds_n	Number of low ds for the indicated record
+S4/shallow_divergence_and_filtering.tsv	8	formal_rate_n	Number of formal rate for the indicated record
+S4/shallow_divergence_and_filtering.tsv	9	median_protein_id_formal	Median protein identifier formal for the indicated record
+S4/shallow_divergence_and_filtering.tsv	10	median_protein_id_excluded	Median protein identifier excluded for the indicated record
+S4/rate_flow.tsv	1	batch	batch — Eligible pair or group
+S4/rate_flow.tsv	2	registered	registered — Eligible pair or group
+S4/rate_flow.tsv	3	estimated	estimated — Eligible pair or group
+S4/rate_flow.tsv	4	main_alignment	main alignment — Eligible pair or group
+S4/rate_flow.tsv	5	qualified	qualified — Eligible pair or group
+S4/rate_flow.tsv	6	flagged_high_dS	flagged high dS — Eligible pair or group
+S5/gene_expression_summary.tsv	1	stable_locus_key	Material | assembly accession | gene ID
+S5/gene_expression_summary.tsv	2	gene_id	Official gene identifier within assembly
+S5/gene_expression_summary.tsv	3	family	SDR family or aggregate as indicated
+S5/gene_expression_summary.tsv	4	subgenome	Subgenome for the indicated record
+S5/gene_expression_summary.tsv	5	source_gene_id	Source gene identifier for the indicated record
+S5/gene_expression_summary.tsv	6	observed_points	Observed points for the indicated record
+S5/gene_expression_summary.tsv	7	complete	Complete atlas profiles or source completion flag
+S5/gene_expression_summary.tsv	8	peak_TPM	Peak TPM for the indicated record
+S5/gene_expression_summary.tsv	9	peak_stages	Peak stages for the indicated record
+S5/gene_expression_summary.tsv	10	peak_organs	Peak organs for the indicated record
+S5/gene_expression_summary.tsv	11	peak_tied_stages	Peak tied stages for the indicated record
+S5/gene_expression_summary.tsv	12	peak_tied_organs	Peak tied organs for the indicated record
+S5/gene_expression_summary.tsv	13	stages_gt0	Stages gt0 for the indicated record
+S5/gene_expression_summary.tsv	14	stages_ge1	Number of the 15 organ-stage means reaching ≥1 TPM
+S5/gene_expression_summary.tsv	15	all_zero	All condition means equal zero
+S5/gene_expression_summary.tsv	16	preference_eligible	Preference eligible for the indicated record
+S5/gene_expression_summary.tsv	17	tau_5_organs	Descriptive specificity over five organ means, undefined for all-zero profiles
+S5/gene_expression_summary.tsv	18	root_mean_TPM	Root mean TPM for the indicated record
+S5/gene_expression_summary.tsv	19	stem_mean_TPM	Stem mean TPM for the indicated record
+S5/gene_expression_summary.tsv	20	leaf_mean_TPM	Leaf mean TPM for the indicated record
+S5/gene_expression_summary.tsv	21	spike_mean_TPM	Spike mean TPM for the indicated record
+S5/gene_expression_summary.tsv	22	grain_mean_TPM	Grain mean TPM for the indicated record
+S5/family_expression_summary.tsv	1	family	SDR family or aggregate as indicated
+S5/family_expression_summary.tsv	2	frozen_loci	Frozen strict loci
+S5/family_expression_summary.tsv	3	complete	Complete atlas profiles or source completion flag
+S5/family_expression_summary.tsv	4	max_ge1	Genes reaching 1 TPM in one or more conditions
+S5/family_expression_summary.tsv	5	all_zero	All condition means equal zero
+S5/family_expression_summary.tsv	6	low_nonzero	Genes with 0 < peak TPM < 1
+S5/family_expression_summary.tsv	7	median_breadth_ge1	Median number of conditions with mean TPM ≥1
+S5/family_expression_summary.tsv	8	median_tau	Median tau for the indicated record
+S5/promoter_intervals.tsv	1	stable_locus_key	Material | assembly accession | gene ID
+S5/promoter_intervals.tsv	2	species_id	Material code in Table 1
+S5/promoter_intervals.tsv	3	gene_id	Official gene identifier within assembly
+S5/promoter_intervals.tsv	4	SDR_family	Frozen SDR family
+S5/promoter_intervals.tsv	5	assembly_version	Assembly version for the indicated record
+S5/promoter_intervals.tsv	6	annotation_version	Annotation version for the indicated record
+S5/promoter_intervals.tsv	7	chromosome	Assembly sequence identifier, including unplaced scaffolds
+S5/promoter_intervals.tsv	8	strand	Genomic orientation
+S5/promoter_intervals.tsv	9	window_bp	Nominal upstream window length in bases
+S5/promoter_intervals.tsv	10	evidence_tx	Evidence tx for the indicated record
+S5/promoter_intervals.tsv	11	representative_tx	Representative tx for the indicated record
+S5/promoter_intervals.tsv	12	annotation_5prime	Annotation 5prime for the indicated record
+S5/promoter_intervals.tsv	13	representative_5prime	Representative 5prime for the indicated record
+S5/promoter_intervals.tsv	14	representative_minus_evidence_5prime_oriented	Representative minus evidence 5prime oriented for the indicated record
+S5/promoter_intervals.tsv	15	tss_evidence	Tss evidence for the indicated record
+S5/promoter_intervals.tsv	16	sequence_type	Sequence type for the indicated record
+S5/promoter_intervals.tsv	17	raw_start	Raw start for the indicated record
+S5/promoter_intervals.tsv	18	raw_end	Raw end for the indicated record
+S5/promoter_intervals.tsv	19	usable_start	Usable start for the indicated record
+S5/promoter_intervals.tsv	20	usable_end	Usable end for the indicated record
+S5/promoter_intervals.tsv	21	neighbor_coding_genes	Neighbor coding genes for the indicated record
+S5/promoter_intervals.tsv	22	reference_seqid_bp	Reference seqid bases for the indicated record
+S5/promoter_intervals.tsv	23	source_genome	Source genome for the indicated record
+S5/promoter_intervals.tsv	24	source_gff	Source gff for the indicated record
+S5/promoter_intervals.tsv	25	raw_bp	Available bases before coding-neighbor clipping
+S5/promoter_intervals.tsv	26	clipped_bp	Retained bases after assembly boundary and coding-neighbor clipping
+S5/promoter_intervals.tsv	27	boundary_clipped	Boundary clipped for the indicated record
+S5/promoter_intervals.tsv	28	neighbor_clipped	Neighbor clipped for the indicated record
+S5/promoter_intervals.tsv	29	ambiguous_bp	Ambiguous bases for the indicated record
+S5/promoter_intervals.tsv	30	acgt_bp	Unambiguous A/C/G/T bases
+S5/promoter_intervals.tsv	31	gc_fraction	Gc fraction for the indicated record
+S5/promoter_intervals.tsv	32	overlaps_own_gene_bp	Overlaps own gene bases for the indicated record
+S5/promoter_intervals.tsv	33	clipped_sha256	Clipped SHA-256 fingerprint for the indicated record
+S5/promoter_intervals.tsv	34	raw_sha256	Raw SHA-256 fingerprint for the indicated record
+S5/promoter_intervals.tsv	35	qc	Qc for the indicated record
+S5/cis_element_summary.tsv	1	window_bp	Nominal upstream window length in bases
+S5/cis_element_summary.tsv	2	species_id	Material code in Table 1
+S5/cis_element_summary.tsv	3	family	SDR family or aggregate as indicated
+S5/cis_element_summary.tsv	4	loci	Loci in stratum
+S5/cis_element_summary.tsv	5	sequence_loci	Loci with usable sequence
+S5/cis_element_summary.tsv	6	acgt_bp	Unambiguous A/C/G/T bases
+S5/cis_element_summary.tsv	7	tf_class	JASPAR transcription-factor class or pooled label
+S5/cis_element_summary.tsv	8	hit_n	Retained sequence-model hits
+S5/cis_element_summary.tsv	9	loci_with_hit	Loci with hit for the indicated record
+S5/cis_element_summary.tsv	10	models	Models for the indicated record
+S5/cis_element_summary.tsv	11	hits_per_acgt_kb	Hits per acgt kb for the indicated record
+S5/cis_element_multiplicity.tsv	1	window_bp	Nominal upstream window length in bases
+S5/cis_element_multiplicity.tsv	2	model_id	Model identifier for the indicated record
+S5/cis_element_multiplicity.tsv	3	valid_tests	Valid tests for the indicated record
+S5/cis_element_multiplicity.tsv	4	p_le_0_0001	P le 0 0001 for the indicated record
+S5/cis_element_multiplicity.tsv	5	q_le_005_retained	Q le 005 retained for the indicated record
+S5/annotation_coverage_summary.tsv	1	species	Material code in Table 1
+S5/annotation_coverage_summary.tsv	2	family	SDR family or aggregate as indicated
+S5/annotation_coverage_summary.tsv	3	loci	Loci in stratum
+S5/annotation_coverage_summary.tsv	4	GO_loci	Loci with GO links
+S5/annotation_coverage_summary.tsv	5	Pfam_GA_loci	Loci with Pfam gathering-threshold matches
+S5/annotation_coverage_summary.tsv	6	official_description_loci	Official description loci for the indicated record
+S5/annotation_coverage_summary.tsv	7	KO_linked	Loci linked to KEGG Orthology
+S5/annotation_coverage_summary.tsv	8	pathway_linked	Loci linked to pathways
+S5/annotation_coverage_summary.tsv	9	KEGG_assessment	Eligibility of assembly-specific pathway evidence
+S5/enrichment_background_audit.tsv	1	species	Material code in Table 1
+S5/enrichment_background_audit.tsv	2	analysis	Analysis for the indicated record
+S5/enrichment_background_audit.tsv	3	domain	GO namespace or KEGG pathway family used for multiplicity adjustment
+S5/enrichment_background_audit.tsv	4	assembly	Assembly for the indicated record
+S5/enrichment_background_audit.tsv	5	official_protein_coding	Official protein coding for the indicated record
+S5/enrichment_background_audit.tsv	6	biomart_protein_coding	Biomart protein coding for the indicated record
+S5/enrichment_background_audit.tsv	7	matched_coding	Matched coding for the indicated record
+S5/enrichment_background_audit.tsv	8	returned_gene_records	Returned gene records for the indicated record
+S5/enrichment_background_audit.tsv	9	target_concordant	Target concordant for the indicated record
+S5/enrichment_background_audit.tsv	10	effective_background	Effective background for the indicated record
+S5/enrichment_background_audit.tsv	11	target_n	Number of target for the indicated record
+S5/enrichment_background_audit.tsv	12	effective_study	Effective study for the indicated record
+S5/enrichment_background_audit.tsv	13	state	State for the indicated record
+S5/enrichment_background_audit.tsv	14	undefined_GO_gene_term_pairs	Undefined GO gene term pairs for the indicated record
+S5/enrichment_background_audit.tsv	15	explanation	Explanation for the indicated record
+S5/functional_reference_mapping.tsv	1	functional_name	Functional name for the indicated record
+S5/functional_reference_mapping.tsv	2	nucleotide_accession	Nucleotide accession for the indicated record
+S5/functional_reference_mapping.tsv	3	protein_accession	Protein accession for the indicated record
+S5/functional_reference_mapping.tsv	4	protein_aa	Protein amino acids for the indicated record
+S5/functional_reference_mapping.tsv	5	protein_sha256	Protein SHA-256 fingerprint for the indicated record
+S5/functional_reference_mapping.tsv	6	source	Source for the indicated record
+S5/functional_reference_mapping.tsv	7	receipt	Receipt for the indicated record
+S5/functional_reference_mapping.tsv	8	exact_official_proteins	Exact official proteins for the indicated record
+S5/functional_reference_mapping.tsv	9	exact_frozen_core_loci	Exact frozen core loci for the indicated record
+S5/functional_reference_mapping.tsv	10	match_state	Match state for the indicated record
+S5/functional_reference_mapping.tsv	11	official_proteome	Official proteome for the indicated record
+S5/functional_reference_mapping.tsv	12	official_proteome_sha256	Official proteome SHA-256 fingerprint for the indicated record
+S5/functional_reference_mapping.tsv	13	functional_evidence	Functional evidence for the indicated record
+S5/functional_reference_mapping.tsv	14	best_blastp_protein	Best blastp protein for the indicated record
+S5/functional_reference_mapping.tsv	15	near_best_distinct_loci	Near best distinct loci for the indicated record
+S5/functional_reference_mapping.tsv	16	link_status	Link status for the indicated record
+S5/functional_reference_mapping.tsv	17	assay_context	Assay context for the indicated record
+S5/functional_reference_mapping.tsv	18	publication	Publication for the indicated record
+S5/atlas_sensitivity.tsv	1	family	family — Locus, window or term
+S5/atlas_sensitivity.tsv	2	scope	scope — Locus, window or term
+S5/atlas_sensitivity.tsv	3	loci	loci — Locus, window or term
+S5/atlas_sensitivity.tsv	4	peak_ge1	peak ge1 — Locus, window or term
+S5/atlas_sensitivity.tsv	5	median_breadth	median breadth — Locus, window or term
+S5/atlas_sensitivity.tsv	6	root	root — Locus, window or term
+S5/atlas_sensitivity.tsv	7	stem	stem — Locus, window or term
+S5/atlas_sensitivity.tsv	8	leaf	leaf — Locus, window or term
+S5/atlas_sensitivity.tsv	9	spike	spike — Locus, window or term
+S5/atlas_sensitivity.tsv	10	grain	grain — Locus, window or term
+S5/conflicts.tsv	1	gene_id	Original locus ID
+S5/conflicts.tsv	2	family	family — Locus, window or term
+S5/conflicts.tsv	3	source_gene_id	source gene id — Locus, window or term
+S5/conflicts.tsv	4	provider_chromosome	provider chromosome — Locus, window or term
+S5/conflicts.tsv	5	official_chromosome	official chromosome — Locus, window or term
+S5/conflicts.tsv	6	provider_strand	provider strand — Locus, window or term
+S5/conflicts.tsv	7	official_strand	official strand — Locus, window or term
+S5/conflicts.tsv	8	official_snapshot_reciprocal	official snapshot reciprocal — Locus, window or term
+S5/conflicts.tsv	9	legacy_isoforms_exact_to_E	legacy isoforms exact to E — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	1	scope	scope — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	2	n	Eligible denominator
+S5/prior_FAR_mapping_summary.tsv	3	EXACT_UNIQUE	EXACT UNIQUE — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	4	EXACT_MULTIPLE	EXACT MULTIPLE — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	5	NEAR_MATCH	NEAR MATCH — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	6	AMBIGUOUS	AMBIGUOUS — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	7	NO_CONFIRMED_MATCH	NO CONFIRMED MATCH — Locus, window or term
+S5/prior_FAR_mapping_summary.tsv	8	SOURCE_UNAVAILABLE	SOURCE UNAVAILABLE — Locus, window or term
+S6/SDR117E_Locus_Coordinates.tsv	1	locus	Locus for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	2	species	Material code in Table 1
+S6/SDR117E_Locus_Coordinates.tsv	3	assembly	Assembly for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	4	assembly_name	Assembly name for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	5	chromosome	Assembly sequence identifier, including unplaced scaffolds
+S6/SDR117E_Locus_Coordinates.tsv	6	gene_start_1based	First genomic base of gene, inclusive
+S6/SDR117E_Locus_Coordinates.tsv	7	gene_end_1based	Last genomic base of gene, inclusive
+S6/SDR117E_Locus_Coordinates.tsv	8	gene_strand	Genomic strand of gene
+S6/SDR117E_Locus_Coordinates.tsv	9	context_role	Context role for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	10	representative_protein	Representative protein for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	11	transcript_id	Source transcript identifier, version retained
+S6/SDR117E_Locus_Coordinates.tsv	12	transcript_kind	Transcript kind for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	13	exon_count	Number of exons in stated transcript
+S6/SDR117E_Locus_Coordinates.tsv	14	CDS_parts	CDS parts for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	15	CDS_coordinates_phase	CDS coordinates phase for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	16	exon_coordinates	Exon coordinates for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	17	official_GFF3	Official GFF3 for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	18	coordinates_source	Coordinates source for the indicated record
+S6/SDR117E_Locus_Coordinates.tsv	19	evidence_level	Evidence level for the indicated record
+S6/SDR117E_Local_Synteny.tsv	1	source	Source for the indicated record
+S6/SDR117E_Local_Synteny.tsv	2	target	Target for the indicated record
+S6/SDR117E_Local_Synteny.tsv	3	scale	Scale for the indicated record
+S6/SDR117E_Local_Synteny.tsv	4	source_gene	Source gene for the indicated record
+S6/SDR117E_Local_Synteny.tsv	5	target_gene	Target gene for the indicated record
+S6/SDR117E_Local_Synteny.tsv	6	source_rank_offset	Source rank offset for the indicated record
+S6/SDR117E_Local_Synteny.tsv	7	target_rank_offset	Target rank offset for the indicated record
+S6/SDR117E_Local_Synteny.tsv	8	source_start	Source start for the indicated record
+S6/SDR117E_Local_Synteny.tsv	9	source_end	Source end for the indicated record
+S6/SDR117E_Local_Synteny.tsv	10	source_gene_strand	Source gene strand for the indicated record
+S6/SDR117E_Local_Synteny.tsv	11	target_start	Target start for the indicated record
+S6/SDR117E_Local_Synteny.tsv	12	target_end	Target end for the indicated record
+S6/SDR117E_Local_Synteny.tsv	13	target_gene_strand	Target gene strand for the indicated record
+S6/SDR117E_Local_Synteny.tsv	14	DIAMOND_identity	DIAMOND identifierentity for the indicated record
+S6/SDR117E_Local_Synteny.tsv	15	bidirectional_coverage	Bidirectional coverage for the indicated record
+S6/SDR117E_Local_Synteny.tsv	16	bits	Bits for the indicated record
+S6/SDR117E_Local_Synteny.tsv	17	evalue	Evalue for the indicated record
+S6/SDR117E_Local_Synteny.tsv	18	in_longest_collinear_chain	In longest collinear chain for the indicated record
+S6/SDR117E_Local_Synteny.tsv	19	reciprocal_scope	Reciprocal scope for the indicated record
+S6/SDR117E_Local_Synteny.tsv	20	evidence_level	Evidence level for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	1	query	Query for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	2	qlen	Qlen for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	3	qstart	Qstart for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	4	qend	Qend for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	5	strand	Genomic orientation
+S6/SDR117E_Independent_Assembly_Alignments.tsv	6	chrom	Chrom for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	7	target_start	Target start for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	8	target_end	Target end for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	9	matches	Matches for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	10	alignment_length	Alignment length for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	11	MAPQ	MAPQ for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	12	identity	Identity for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	13	query_coverage	Query coverage for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	14	source	Source for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	15	kind	Kind for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	16	primary	Primary for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	17	evidence_level	Evidence level for the indicated record
+S6/SDR117E_Independent_Assembly_Alignments.tsv	18	scope	Scope for the indicated record
+S6/splits.tsv	1	family	family — Model or anchor
+S6/splits.tsv	2	scenario	scenario — Model or anchor
+S6/splits.tsv	3	focus	focus — Model or anchor
+S6/splits.tsv	4	induced_quartet_supported	induced quartet supported — Model or anchor
+S6/splits.tsv	5	intended_pair	intended pair — Model or anchor
+S6/splits.tsv	6	historical_exact_set	historical exact set — Model or anchor
+S6/splits.tsv	7	sh_alrt	sh alrt — Model or anchor
+S6/splits.tsv	8	ufboot	ufboot — Model or anchor
+S6/splits.tsv	9	branch_length	branch length — Model or anchor
+S6/splits.tsv	10	nearest_replacement_edges	nearest replacement edges — Model or anchor
+S6/splits.tsv	11	status	status — Model or anchor
+S6/splits.tsv	12	rank_by_focus_side_size	rank by focus side size — Model or anchor
+S6/splits.tsv	13	supported_side	supported side — Model or anchor
+S6/splits.tsv	14	supported_loci	supported loci — Model or anchor
+S6/splits.tsv	15	same_chromosome_pair_exclusive	same chromosome pair exclusive — Model or anchor
+S6/splits.tsv	16	historical_exact_split	historical exact split — Model or anchor
+S6/splits.tsv	17	joint_high	joint high — Model or anchor
+S6/Independent_Flank_Summary.tsv	1	Svevo_Rel2_locus	Svevo Rel2 locus — Model or anchor
+S6/Independent_Flank_Summary.tsv	2	reference_locus	reference locus — Model or anchor
+S6/Independent_Flank_Summary.tsv	3	anchors	anchors — Model or anchor
+S6/Independent_Flank_Summary.tsv	4	orientation	orientation — Model or anchor
+S6/Independent_Flank_Summary.tsv	5	left	Genomic left boundary
+S6/Independent_Flank_Summary.tsv	6	right	Genomic right boundary
+S6/Independent_Flank_Summary.tsv	7	evidence_level	evidence level — Model or anchor
+S6/Independent_Flank_Summary.tsv	8	sequence_origin	sequence origin — Model or anchor
+S6/Independent_Locus_Models.tsv	1	anchor_query	anchor query — Model or anchor
+S6/Independent_Locus_Models.tsv	2	alt_locus	alt locus — Model or anchor
+S6/Independent_Locus_Models.tsv	3	chromosome	chromosome — Model or anchor
+S6/Independent_Locus_Models.tsv	4	start	Start coordinate or start codon
+S6/Independent_Locus_Models.tsv	5	end	End coordinate or stop codon
+S6/Independent_Locus_Models.tsv	6	strand	strand — Model or anchor
+S6/Independent_Locus_Models.tsv	7	genomic_overlap	genomic overlap — Model or anchor
+S6/Independent_Locus_Models.tsv	8	evidence_level	evidence level — Model or anchor
+S6/Independent_Locus_Models.tsv	9	accession	accession — Model or anchor
+S6/Independent_Locus_Models.tsv	10	source	source — Model or anchor
+S6/pilot_spel_reverse.tsv	1	qseqid	qseqid — Model or anchor
+S6/pilot_spel_reverse.tsv	2	sseqid	sseqid — Model or anchor
+S6/pilot_spel_reverse.tsv	3	pident	pident — Model or anchor
+S6/pilot_spel_reverse.tsv	4	length	length — Model or anchor
+S6/pilot_spel_reverse.tsv	5	mismatch	mismatch — Model or anchor
+S6/pilot_spel_reverse.tsv	6	gaps	gaps — Model or anchor
+S6/pilot_spel_reverse.tsv	7	qstart	qstart — Model or anchor
+S6/pilot_spel_reverse.tsv	8	qend	qend — Model or anchor
+S6/pilot_spel_reverse.tsv	9	sstart	sstart — Model or anchor
+S6/pilot_spel_reverse.tsv	10	send	send — Model or anchor
+S6/pilot_spel_reverse.tsv	11	evalue	evalue — Model or anchor
+S6/pilot_spel_reverse.tsv	12	bitscore	bitscore — Model or anchor
+S6/pilot_spel_reverse.tsv	13	qlen	qlen — Model or anchor
+S6/pilot_spel_reverse.tsv	14	slen	slen — Model or anchor
+S6/pilot_spel_reverse.tsv	15	qcov	qcov — Model or anchor
+S6/pilot_spel_reverse.tsv	16	scov	scov — Model or anchor
+S7/Ancestral_Block_Registry.tsv	1	mapping	Definition of linkage among components
+S7/Ancestral_Block_Registry.tsv	2	block	block — Coding locus, draw or block
+S7/Ancestral_Block_Registry.tsv	3	n	Eligible denominator
+S7/Ancestral_Block_Registry.tsv	4	members	members — Coding locus, draw or block
+S7/Ancestral_Block_Registry.tsv	5	clusters	Nonsingleton components or their identifiers
+S7/Ancestral_Block_Registry.tsv	6	lineages	lineages — Coding locus, draw or block
+S7/Ancestral_Block_Registry.tsv	7	materials	materials — Coding locus, draw or block
+S7/Ancestral_Block_Registry.tsv	8	groups	groups — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	1	a	a — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	2	b	b — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	3	cluster_a	cluster a — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	4	cluster_b	cluster b — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	5	orientation	orientation — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	6	reported_L	reported L — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	7	reported_R	reported R — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	8	non_SDR_L	non SDR L — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	9	non_SDR_R	non SDR R — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	10	outer_L	Left flanking matched gene pairs outside the cluster
+S7/Cluster_Microsynteny.tsv	11	outer_R	Right flanking matched gene pairs outside the cluster
+S7/Cluster_Microsynteny.tsv	12	accepted	accepted — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	13	bits	bits — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	14	identity	identity — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	15	coverage	coverage — Coding locus, draw or block
+S7/Cluster_Microsynteny.tsv	16	partners_a	Focal alternatives for endpoint a
+S7/Cluster_Microsynteny.tsv	17	partners_b	Focal alternatives for endpoint b
+S7/Multiple_Testing_Results.tsv	1	family	family — Coding locus, draw or block
+S7/Multiple_Testing_Results.tsv	2	mode	A group allocation or B fixed chromosome
+S7/Multiple_Testing_Results.tsv	3	stat	Group number or partner statistic
+S7/Multiple_Testing_Results.tsv	4	p	One-sided probability
+S7/Multiple_Testing_Results.tsv	5	holm	Holm-adjusted probability
+S7/Multiple_Testing_Results.tsv	6	rank	Ordered coding position or test rank
+S7/Robustness_Analysis.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/Robustness_Analysis.tsv	2	family	family — Coding locus, draw or block
+S7/Robustness_Analysis.tsv	3	mode	A group allocation or B fixed chromosome
+S7/Robustness_Analysis.tsv	4	rank_limit	Maximum difference in coding ranks
+S7/Robustness_Analysis.tsv	5	opportunities	Size of the eligible coding pool
+S7/Robustness_Analysis.tsv	6	n	Eligible denominator
+S7/Robustness_Analysis.tsv	7	occupied_cells	Strata carrying target labels
+S7/Robustness_Analysis.tsv	8	min_pool	Smallest occupied stratum size
+S7/Robustness_Analysis.tsv	9	frozen	Fixed labels or fully occupied cell flag
+S7/Robustness_Analysis.tsv	10	log10_space	Base-10 log of configuration count
+S7/Robustness_Analysis.tsv	11	seed	seed — Coding locus, draw or block
+S7/Robustness_Analysis.tsv	12	stat	Group number or partner statistic
+S7/Robustness_Analysis.tsv	13	num	Observed numerator
+S7/Robustness_Analysis.tsv	14	exchangeable_labels	Labels in nonfixed strata
+S7/Robustness_Analysis.tsv	15	edges	Unordered local pairs
+S7/Robustness_Analysis.tsv	16	clusters	Nonsingleton components or their identifiers
+S7/Robustness_Analysis.tsv	17	obs	Observed proportion
+S7/Robustness_Analysis.tsv	18	mean	Null mean
+S7/Robustness_Analysis.tsv	19	delta	Observed minus expected fraction
+S7/Robustness_Analysis.tsv	20	ratio	Observed divided by null mean
+S7/Robustness_Analysis.tsv	21	exceed	Upper tail count including equality
+S7/Robustness_Analysis.tsv	22	p	One-sided probability
+S7/Robustness_Analysis.tsv	23	mcse	Monte Carlo standard error
+S7/Robustness_Analysis.tsv	24	wilson_low	Lower Wilson bound on tail frequency
+S7/Robustness_Analysis.tsv	25	wilson_high	Upper Wilson bound on tail frequency
+S7/Robustness_Analysis.tsv	26	null025	2.5th percentile of simulated fractions
+S7/Robustness_Analysis.tsv	27	null975	97.5th percentile of simulated fractions
+S7/Robustness_Analysis.tsv	28	draws	Configurations sampled
+S7/Spatial_Null_Model_Results.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/Spatial_Null_Model_Results.tsv	2	family	family — Coding locus, draw or block
+S7/Spatial_Null_Model_Results.tsv	3	mode	A group allocation or B fixed chromosome
+S7/Spatial_Null_Model_Results.tsv	4	rank_limit	Maximum difference in coding ranks
+S7/Spatial_Null_Model_Results.tsv	5	opportunities	Size of the eligible coding pool
+S7/Spatial_Null_Model_Results.tsv	6	n	Eligible denominator
+S7/Spatial_Null_Model_Results.tsv	7	occupied_cells	Strata carrying target labels
+S7/Spatial_Null_Model_Results.tsv	8	min_pool	Smallest occupied stratum size
+S7/Spatial_Null_Model_Results.tsv	9	frozen	Fixed labels or fully occupied cell flag
+S7/Spatial_Null_Model_Results.tsv	10	log10_space	Base-10 log of configuration count
+S7/Spatial_Null_Model_Results.tsv	11	seed	seed — Coding locus, draw or block
+S7/Spatial_Null_Model_Results.tsv	12	stat	Group number or partner statistic
+S7/Spatial_Null_Model_Results.tsv	13	num	Observed numerator
+S7/Spatial_Null_Model_Results.tsv	14	exchangeable_labels	Labels in nonfixed strata
+S7/Spatial_Null_Model_Results.tsv	15	edges	Unordered local pairs
+S7/Spatial_Null_Model_Results.tsv	16	clusters	Nonsingleton components or their identifiers
+S7/Spatial_Null_Model_Results.tsv	17	obs	Observed proportion
+S7/Spatial_Null_Model_Results.tsv	18	mean	Null mean
+S7/Spatial_Null_Model_Results.tsv	19	delta	Observed minus expected fraction
+S7/Spatial_Null_Model_Results.tsv	20	ratio	Observed divided by null mean
+S7/Spatial_Null_Model_Results.tsv	21	exceed	Upper tail count including equality
+S7/Spatial_Null_Model_Results.tsv	22	p	One-sided probability
+S7/Spatial_Null_Model_Results.tsv	23	mcse	Monte Carlo standard error
+S7/Spatial_Null_Model_Results.tsv	24	wilson_low	Lower Wilson bound on tail frequency
+S7/Spatial_Null_Model_Results.tsv	25	wilson_high	Upper Wilson bound on tail frequency
+S7/Spatial_Null_Model_Results.tsv	26	null025	2.5th percentile of simulated fractions
+S7/Spatial_Null_Model_Results.tsv	27	null975	97.5th percentile of simulated fractions
+S7/Spatial_Null_Model_Results.tsv	28	draws	Configurations sampled
+S7/block_bootstrap.tsv	1	mapping	Definition of linkage among components
+S7/block_bootstrap.tsv	2	mode	A group allocation or B fixed chromosome
+S7/block_bootstrap.tsv	3	stratum	stratum — Coding locus, draw or block
+S7/block_bootstrap.tsv	4	n	Eligible denominator
+S7/block_bootstrap.tsv	5	blocks	Number of equally weighted components
+S7/block_bootstrap.tsv	6	observed	observed — Coding locus, draw or block
+S7/block_bootstrap.tsv	7	expected	Predicted offset or matched expectation
+S7/block_bootstrap.tsv	8	delta	Observed minus expected fraction
+S7/block_bootstrap.tsv	9	low	Lower interval limit
+S7/block_bootstrap.tsv	10	high	Upper interval limit
+S7/block_bootstrap.tsv	11	iterations	Number of whole-block resamples
+S7/candidate_scenarios.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/candidate_scenarios.tsv	2	mode	A group allocation or B fixed chromosome
+S7/candidate_scenarios.tsv	3	family	family — Coding locus, draw or block
+S7/candidate_scenarios.tsv	4	added	Overlap with extension or added members
+S7/candidate_scenarios.tsv	5	n	Eligible denominator
+S7/candidate_scenarios.tsv	6	num	Observed numerator
+S7/candidate_scenarios.tsv	7	obs	Observed proportion
+S7/candidate_scenarios.tsv	8	mean	Null mean
+S7/candidate_scenarios.tsv	9	p	One-sided probability
+S7/candidate_scenarios.tsv	10	draws	Configurations sampled
+S7/candidate_scenarios.tsv	11	seed	seed — Coding locus, draw or block
+S7/effects.tsv	1	gene	Original locus ID
+S7/effects.tsv	2	mode	A group allocation or B fixed chromosome
+S7/effects.tsv	3	obs	Observed per-locus binary indicator
+S7/effects.tsv	4	mean	Null mean
+S7/effects.tsv	5	delta	Observed minus expected fraction
+S7/scenario_strata.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/scenario_strata.tsv	2	family	family — Coding locus, draw or block
+S7/scenario_strata.tsv	3	mode	A group allocation or B fixed chromosome
+S7/scenario_strata.tsv	4	base	Index of the initial matched stratum
+S7/scenario_strata.tsv	5	merge	Level of stratum pooling applied
+S7/scenario_strata.tsv	6	cell	Relative position and density cell
+S7/scenario_strata.tsv	7	m	Number of eligible positions in stratum
+S7/scenario_strata.tsv	8	n	Target labels sampled without replacement in this stratum
+S7/scenario_strata.tsv	9	group2	Group 2 positions in this cell
+S7/scenario_strata.tsv	10	frozen	Fixed labels or fully occupied cell flag
+S7/scenario_strata.tsv	11	log10	log10 — Coding locus, draw or block
+S7/scenario_strata.tsv	12	genes	genes — Coding locus, draw or block
+S7/secondary.tsv	1	family	family — Coding locus, draw or block
+S7/secondary.tsv	2	stat	Group number or partner statistic
+S7/secondary.tsv	3	n	Eligible denominator
+S7/secondary.tsv	4	observed	observed — Coding locus, draw or block
+S7/secondary.tsv	5	mean	Null mean
+S7/secondary.tsv	6	null025	2.5th percentile of simulated fractions
+S7/secondary.tsv	7	null975	97.5th percentile of simulated fractions
+S7/strata.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/strata.tsv	2	family	family — Coding locus, draw or block
+S7/strata.tsv	3	mode	A group allocation or B fixed chromosome
+S7/strata.tsv	4	base	Index of the initial matched stratum
+S7/strata.tsv	5	merge	Level of stratum pooling applied
+S7/strata.tsv	6	cell	Relative position and density cell
+S7/strata.tsv	7	m	Number of eligible positions in stratum
+S7/strata.tsv	8	n	Target labels sampled without replacement in this stratum
+S7/strata.tsv	9	group2	Group 2 positions in this cell
+S7/strata.tsv	10	frozen	Fixed labels or fully occupied cell flag
+S7/strata.tsv	11	log10	log10 — Coding locus, draw or block
+S7/strata.tsv	12	genes	genes — Coding locus, draw or block
+S7/unplaced.tsv	1	gene	Original locus ID
+S7/unplaced.tsv	2	sp	Material code
+S7/unplaced.tsv	3	chrom	chrom — Coding locus, draw or block
+S7/unplaced.tsv	4	family	family — Coding locus, draw or block
+S7/unplaced.tsv	5	strict	Strict family assignment
+S8/copy_order.tsv	1	copy	copy — Tip, interval or comparison
+S8/copy_order.tsv	2	tip	tip — Tip, interval or comparison
+S8/copy_order.tsv	3	gene	Original locus ID
+S8/copy_order.tsv	4	cluster	cluster — Tip, interval or comparison
+S8/copy_order.tsv	5	material	material — Tip, interval or comparison
+S8/copy_order.tsv	6	chrom	chrom — Tip, interval or comparison
+S8/copy_order.tsv	7	sub	Subgenome
+S8/copy_order.tsv	8	left	Genomic left boundary
+S8/copy_order.tsv	9	orientation	orientation — Tip, interval or comparison
+S8/copy_order.tsv	10	support	Bootstrap percentage
+S8/copy_order.tsv	11	codon	codon — Tip, interval or comparison
+S8/copy_order.tsv	12	iso	iso — Tip, interval or comparison
+S8/copy_order.tsv	13	extended	extended — Tip, interval or comparison
+S8/coverage_check.tsv	1	group	Homoeologous group
+S8/coverage_check.tsv	2	n	Eligible denominator
+S8/coverage_check.tsv	3	n_target	n target — Tip, interval or comparison
+S8/coverage_check.tsv	4	support	Bootstrap percentage
+S8/holdout_anchors.tsv	1	material	material — Tip, interval or comparison
+S8/holdout_anchors.tsv	2	ref	ref — Tip, interval or comparison
+S8/holdout_anchors.tsv	3	source	source — Tip, interval or comparison
+S8/holdout_anchors.tsv	4	source_pos	source pos — Tip, interval or comparison
+S8/holdout_anchors.tsv	5	target	target — Tip, interval or comparison
+S8/holdout_anchors.tsv	6	protein	protein — Tip, interval or comparison
+S8/holdout_anchors.tsv	7	target_pos	target pos — Tip, interval or comparison
+S8/holdout_anchors.tsv	8	target_chr	target chr — Tip, interval or comparison
+S8/holdout_anchors.tsv	9	identity	identity — Tip, interval or comparison
+S8/holdout_anchors.tsv	10	coverage	coverage — Tip, interval or comparison
+S8/holdout_anchors.tsv	11	side_a	side a — Tip, interval or comparison
+S8/holdout_anchors.tsv	12	side_b	side b — Tip, interval or comparison
+S8/holdout_members.tsv	1	material	material — Tip, interval or comparison
+S8/holdout_members.tsv	2	ref	ref — Tip, interval or comparison
+S8/holdout_members.tsv	3	gene	Original locus ID
+S8/holdout_members.tsv	4	protein	protein — Tip, interval or comparison
+S8/holdout_members.tsv	5	chrom	chrom — Tip, interval or comparison
+S8/holdout_members.tsv	6	left	Genomic left boundary
+S8/holdout_members.tsv	7	right	Genomic right boundary
+S8/holdout_members.tsv	8	strand	strand — Tip, interval or comparison
+S8/holdout_members.tsv	9	rank	Ordered coding position or test rank
+S8/holdout_members.tsv	10	B10	Profile score for external candidate
+S8/holdout_members.tsv	11	reverse_best	Best reverse protein hit by locus
+S8/iso_pairs.tsv	1	query	query — Tip, interval or comparison
+S8/iso_pairs.tsv	2	partner	partner — Tip, interval or comparison
+S8/iso_pairs.tsv	3	raw_identical	raw identical — Tip, interval or comparison
+S8/iso_pairs.tsv	4	aa1	aa1 — Tip, interval or comparison
+S8/iso_pairs.tsv	5	aa2	aa2 — Tip, interval or comparison
+S8/iso_pairs.tsv	6	aligned	aligned — Tip, interval or comparison
+S8/iso_pairs.tsv	7	differences	differences — Tip, interval or comparison
+S8/iso_pairs.tsv	8	coding_mismatches	coding mismatches — Tip, interval or comparison
+S8/Jagger_DNA.tsv	1	protein	protein — Tip, interval or comparison
+S8/Jagger_DNA.tsv	2	coords	coords — Tip, interval or comparison
+S8/Jagger_DNA.tsv	3	aa	Protein length in residues
+S8/Jagger_DNA.tsv	4	start	Start coordinate or start codon
+S8/Jagger_DNA.tsv	5	end	End coordinate or stop codon
+S8/Jagger_DNA.tsv	6	phase	phase — Tip, interval or comparison
+S8/Jagger_DNA.tsv	7	N	Unresolved bases
+S8/Jagger_DNA.tsv	8	internal_stop	internal stop — Tip, interval or comparison
+S8/Jagger_DNA.tsv	9	translation	translation — Tip, interval or comparison
+S8/Jagger_DNA.tsv	10	cds_sha256	cds sha256 — Tip, interval or comparison
+S8/junctions.tsv	1	cluster	cluster — Tip, interval or comparison
+S8/junctions.tsv	2	first	first — Tip, interval or comparison
+S8/junctions.tsv	3	second	second — Tip, interval or comparison
+S8/junctions.tsv	4	chr	Chromosome
+S8/junctions.tsv	5	intergenic_bp	Bases strictly between consecutive gene spans
+S8/junctions.tsv	6	intervening	Coding loci strictly between cluster neighbors
+S8/junctions.tsv	7	N	Unresolved bases
+S8/junctions.tsv	8	status	status — Tip, interval or comparison
+S8/long_hmm.tsv	1	protein	protein — Tip, interval or comparison
+S8/long_hmm.tsv	2	gene	Original locus ID
+S8/long_hmm.tsv	3	chrom	chrom — Tip, interval or comparison
+S8/long_hmm.tsv	4	seqid	seqid — Tip, interval or comparison
+S8/long_hmm.tsv	5	left	Genomic left boundary
+S8/long_hmm.tsv	6	right	Genomic right boundary
+S8/long_hmm.tsv	7	strand	strand — Tip, interval or comparison
+S8/long_hmm.tsv	8	seqbits	seqbits — Tip, interval or comparison
+S8/long_hmm.tsv	9	domainbits	domainbits — Tip, interval or comparison
+S8/long_hmm.tsv	10	passed	passed — Tip, interval or comparison
+S8/order_pairs.tsv	1	material	material — Tip, interval or comparison
+S8/order_pairs.tsv	2	chrom	chrom — Tip, interval or comparison
+S8/order_pairs.tsv	3	I	Original gene in copy group I
+S8/order_pairs.tsv	4	II	Original gene in copy group II
+S8/order_pairs.tsv	5	left1	Group I genomic start in bp
+S8/order_pairs.tsv	6	left2	Group II genomic start in bp
+S8/order_pairs.tsv	7	orientation	orientation — Tip, interval or comparison
+S8/order_pairs.tsv	8	same_cluster	same cluster — Tip, interval or comparison
+S8/order_pairs.tsv	9	concordant	concordant — Tip, interval or comparison
+S8/projected_clades.tsv	1	copy	copy — Tip, interval or comparison
+S8/projected_clades.tsv	2	tree	tree — Tip, interval or comparison
+S8/projected_clades.tsv	3	support	Bootstrap percentage
+S8/projected_clades.tsv	4	extra	extra — Tip, interval or comparison
+S8/projected_clades.tsv	5	contradictory_isoforms	contradictory isoforms — Tip, interval or comparison
+S8/projected_clades.tsv	6	absent_isoforms	absent isoforms — Tip, interval or comparison
+S8/split_audit.tsv	1	group	Homoeologous group
+S8/split_audit.tsv	2	n	Eligible denominator
+S8/split_audit.tsv	3	lineages	lineages — Tip, interval or comparison
+S8/split_audit.tsv	4	main	main — Tip, interval or comparison
+S8/split_audit.tsv	5	codon	codon — Tip, interval or comparison
+S8/split_audit.tsv	6	iso	iso — Tip, interval or comparison
+S8/split_audit.tsv	7	extended	extended — Tip, interval or comparison
+S8/split_audit.tsv	8	all95	all95 — Tip, interval or comparison
+S8/split_audit.tsv	9	windows	windows — Tip, interval or comparison
+S8/windows.tsv	1	tree	tree — Tip, interval or comparison
+S8/windows.tsv	2	tip	tip — Tip, interval or comparison
+S8/windows.tsv	3	group	Homoeologous group
+S8/windows.tsv	4	support	Bootstrap percentage
+S8/columns.tsv	1	column	column — Tip, interval or comparison
+S8/columns.tsv	2	occupied	Number of references represented out of seven
+S8/columns.tsv	3	keep	keep — Tip, interval or comparison
+S8/extended_tips.tsv	1	tip	tip — Tip, interval or comparison
+S8/extended_tips.tsv	2	gene	Original locus ID
+S8/extended_tips.tsv	3	sp	Material code
+S8/extended_tips.tsv	4	protein	protein — Tip, interval or comparison
+S8/extended_tips.tsv	5	chrom	chrom — Tip, interval or comparison
+S8/extended_tips.tsv	6	source	source — Tip, interval or comparison
+S8/iso_QC.tsv	1	tip	tip — Tip, interval or comparison
+S8/iso_QC.tsv	2	chosen	chosen — Tip, interval or comparison
+S8/iso_QC.tsv	3	occupied	Number of references represented out of seven
+S8/iso_QC.tsv	4	reference	reference — Tip, interval or comparison
+S8/iso_QC.tsv	5	keep	keep — Tip, interval or comparison
+S8/QC.tsv	1	name	name — Tip, interval or comparison
+S8/QC.tsv	2	n	Eligible denominator
+S8/QC.tsv	3	length	length — Tip, interval or comparison
+S8/QC.tsv	4	gap_fraction	gap fraction — Tip, interval or comparison
+S8/QC.tsv	5	informative	informative — Tip, interval or comparison
+S8/QC.tsv	6	model	model — Tip, interval or comparison
+S8/QC.tsv	7	UFBoot	Number of ultrafast bootstrap replicates
+S8/QC.tsv	8	ge95	Splits with support of at least 95 percent
+S8/tips.tsv	1	tip	tip — Tip, interval or comparison
+S8/tips.tsv	2	gene	Original locus ID
+S8/tips.tsv	3	sp	Material code
+S8/tips.tsv	4	sub	Subgenome
+S8/tips.tsv	5	chrom	chrom — Tip, interval or comparison
+S8/tips.tsv	6	protein	protein — Tip, interval or comparison
+S8/tips.tsv	7	CDS	CDS — Tip, interval or comparison
+S8/tips.tsv	8	aa	Protein length in residues
+S8/tips.tsv	9	focal	focal — Tip, interval or comparison
+S8/tips.tsv	10	complete	complete — Tip, interval or comparison
+S8/tips.tsv	11	distinct	distinct — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	1	tree	tree — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	2	root	root — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	3	root_gene	root gene — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	4	root_material	root material — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	5	topology	topology — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	6	duplication_nodes	duplication nodes — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	7	speciation_nodes	speciation nodes — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	8	unresolved	unresolved — Tip, interval or comparison
+S8/Gene_Tree_Reconciliation.tsv	9	criterion	criterion — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	1	material	material — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	2	assembly	assembly — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	3	reference	reference — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	4	chromosome	chromosome — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	5	begin	begin — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	6	end	End coordinate or stop codon
+S8/Independent_Material_Validation.tsv	7	distinct	distinct — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	8	ranks	ranks — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	9	left_anchors	left anchors — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	10	right_anchors	right anchors — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	11	inverted	inverted — Tip, interval or comparison
+S8/Independent_Material_Validation.tsv	12	local	Local component or local validation status
+S8/Independent_Material_Validation.tsv	13	global_test	global test — Tip, interval or comparison
+S9/Independent_ORF_Validation.tsv	1	gene	Original locus ID
+S9/Independent_ORF_Validation.tsv	2	reference	reference — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	3	ref_aa	Guide protein length in residues
+S9/Independent_ORF_Validation.tsv	4	strand	strand — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	5	score	score — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	6	opposite	opposite — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	7	q0	q0 — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	8	q1	q1 — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	9	ins	ins — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	10	deletions	deletions — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	11	left_added	left added — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	12	right_added	right added — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	13	coords	coords — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	14	splice	splice — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	15	start	Start coordinate or start codon
+S9/Independent_ORF_Validation.tsv	16	end	End coordinate or stop codon
+S9/Independent_ORF_Validation.tsv	17	mod	mod — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	18	internal	internal — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	19	N	Unresolved bases
+S9/Independent_ORF_Validation.tsv	20	N_window	Unresolved bases across the sequence window
+S9/Independent_ORF_Validation.tsv	21	aa	Protein length in residues
+S9/Independent_ORF_Validation.tsv	22	complete	complete — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	23	old_first	First triplet in the previous model
+S9/Independent_ORF_Validation.tsv	24	old_aa	Length in residues of the historical protein
+S9/Independent_ORF_Validation.tsv	25	shift_nt	Start displacement in nucleotides
+S9/Independent_ORF_Validation.tsv	26	old_in_new	old in new — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	27	new_in_old	new in old — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	28	upstream_ATG_offsets	upstream ATG offsets — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	29	sha256	sha256 — Candidate, segment or run
+S9/Independent_ORF_Validation.tsv	30	same_06A	Agreement with original projection coordinates and CDS
+S9/Candidate_Locus_Registry.tsv	1	gene	Original locus ID
+S9/Candidate_Locus_Registry.tsv	2	group	Homoeologous group
+S9/Candidate_Locus_Registry.tsv	3	isoforms	isoforms — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	4	Ta_protein	Ta protein — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	5	species	species — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	6	assembly	assembly — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	7	family	family — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	8	chrom	chrom — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	9	window_start	window start — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	10	window_end	window end — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	11	strand	strand — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	12	transcript	transcript — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	13	protein	protein — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	14	flags	flags — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	15	exclude	exclude — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	16	aa	Protein length in residues
+S9/Candidate_Locus_Registry.tsv	17	nt	nt — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	18	start	Start coordinate or start codon
+S9/Candidate_Locus_Registry.tsv	19	stop	stop — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	20	internal_stop	internal stop — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	21	mod3	mod3 — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	22	phase	phase — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	23	CDS_coords	CDS coords — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	24	genome_exact	genome exact — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	25	translation_exact	translation exact — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	26	N_gene	Unresolved bases across the gene span
+S9/Candidate_Locus_Registry.tsv	27	N_window	Unresolved bases across the sequence window
+S9/Candidate_Locus_Registry.tsv	28	Ta	Ta — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	29	anchors	anchors — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	30	Ta_aa	Ta aa — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	31	same_strand_HSPs	same strand HSPs — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	32	query_union	query union — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	33	HSP_stop	HSP stop — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	34	liftoff_rows	liftoff rows — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	35	overlap_models	overlap models — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	36	status	status — Candidate, segment or run
+S9/Candidate_Locus_Registry.tsv	37	note	note — Candidate, segment or run
+S9/Evidence_Grade_Matrix.tsv	1	gene	Original locus ID
+S9/Evidence_Grade_Matrix.tsv	2	family	family — Candidate, segment or run
+S9/Evidence_Grade_Matrix.tsv	3	L0	Provisional membership
+S9/Evidence_Grade_Matrix.tsv	4	L1	Complete ORF
+S9/Evidence_Grade_Matrix.tsv	5	L2	Independent DNA
+S9/Evidence_Grade_Matrix.tsv	6	L3	Transcript evidence
+S9/Evidence_Grade_Matrix.tsv	7	L4	Targeted rule replay
+S9/Evidence_Grade_Matrix.tsv	8	L5	Direct functional evidence
+S9/Evidence_Grade_Matrix.tsv	9	specific_spots	specific spots — Candidate, segment or run
+S9/Evidence_Grade_Matrix.tsv	10	assembly_scenario	assembly scenario — Candidate, segment or run
+S9/Evidence_Grade_Matrix.tsv	11	official_change	official change — Candidate, segment or run
+S9/Family_Count_Sensitivity.tsv	1	scenario	scenario — Candidate, segment or run
+S9/Family_Count_Sensitivity.tsv	2	Ta	SDR368C loci in Ta under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	3	Td	SDR368C loci in Td under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	4	Tdic	SDR368C loci in Tdic under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	5	Tu	SDR368C loci in Tu under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	6	Aet	SDR368C loci in Aet under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	7	Hv	SDR368C loci in Hv under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	8	Sc	SDR368C loci in Sc under the given inclusion rule
+S9/Family_Count_Sensitivity.tsv	9	occupied	Number of references represented out of seven
+S9/Family_Count_Sensitivity.tsv	10	SDR368C	SDR368C — Candidate, segment or run
+S9/Family_Count_Sensitivity.tsv	11	four_families	All four families in the specified scenario
+S9/Family_Count_Sensitivity.tsv	12	added	Overlap with extension or added members
+S9/Family_Count_Sensitivity.tsv	13	members	members — Candidate, segment or run
+S9/Family_Count_Sensitivity.tsv	14	official	Frozen set if true, hypothetical scenario otherwise
+S9/Frozen_Rule_Replay.tsv	1	gene	Original locus ID
+S9/Frozen_Rule_Replay.tsv	2	model	model — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	3	aa	Protein length in residues
+S9/Frozen_Rule_Replay.tsv	4	sequence_sha256	sequence sha256 — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	5	frozen_identity	frozen identity — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	6	frozen_family	frozen family — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	7	frozen_confidence	frozen confidence — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	8	frozen_exclusion	frozen exclusion — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	9	audited_identity_status	audited identity status — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	10	family_confidence	family confidence — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	11	isoform_conflict	isoform conflict — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	12	family_competition	family competition — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	13	non_SDR_conflict	non SDR conflict — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	14	family	family — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	15	hypotheses	hypotheses — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	16	positive	positive — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	17	qualified	qualified — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	18	negative_hits	negative hits — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	19	supplemental_hits	supplemental hits — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	20	competing_pfam	competing pfam — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	21	HMM_pass	HMM pass — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	22	Pfam_GA	Pfam GA — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	23	core_domain_passed	core domain passed — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	24	far_pair	far pair — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	25	model_integrity	model integrity — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	26	model_flags	model flags — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	27	cds_integrity	cds integrity — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	28	protein_has_internal_stop	protein has internal stop — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	29	uncertain_residues	uncertain residues — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	30	strict_pass	strict pass — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	31	exclusion	exclusion — Candidate, segment or run
+S9/Frozen_Rule_Replay.tsv	32	official_change	official change — Candidate, segment or run
+S9/AL8_v6.tsv	1	gene	Original locus ID
+S9/AL8_v6.tsv	2	file	file — Candidate, segment or run
+S9/AL8_v6.tsv	3	header	header — Candidate, segment or run
+S9/AL8_v6.tsv	4	offset	offset — Candidate, segment or run
+S9/AL8_v6.tsv	5	span	Length of matched genomic interval in bp
+S9/AL8_v6.tsv	6	span_sha256	span sha256 — Candidate, segment or run
+S9/AL8_v6.tsv	7	left_sha256	left sha256 — Candidate, segment or run
+S9/AL8_v6.tsv	8	right_sha256	right sha256 — Candidate, segment or run
+S9/AL8_v6.tsv	9	cds_sha256	cds sha256 — Candidate, segment or run
+S9/RNA_segments.tsv	1	run	Sequence read archive run
+S9/RNA_segments.tsv	2	end	Read mate R1 or R2
+S9/RNA_segments.tsv	3	read	Original fragment identifier
+S9/RNA_segments.tsv	4	p	Projected start of oriented read on candidate CDS before clipping, zero based
+S9/RNA_segments.tsv	5	orientation	Read orientation with respect to candidate CDS
+S9/RNA_segments.tsv	6	left0	Included start on candidate CDS, zero based
+S9/RNA_segments.tsv	7	right0	Excluded end on candidate CDS, zero based
+S9/RNA_segments.tsv	8	length	Retained segment length in nt
+S9/RNA_segments.tsv	9	mismatch	Mismatches in the retained segment
+S9/RNA_segments.tsv	10	homoeolog_mismatch	Mismatch count to homoeologous sequence
+S9/RNA_segments.tsv	11	first83	Bases covered within first 83 nt
+S9/RNA_segments.tsv	12	added	Bases overlapping the proposed extension
+S9/RNA_segments.tsv	13	J1	First junction
+S9/RNA_segments.tsv	14	J2	Second junction
+S9/RNA_segments.tsv	15	rivals	Competing locus within one mismatch
+S9/RNA_segments.tsv	16	specific	No detected rival at tested tolerance
+S9/Transcript_Followup.tsv	1	run	Sequence read archive run
+S9/Transcript_Followup.tsv	2	end	Read mate R1 or R2
+S9/Transcript_Followup.tsv	3	screened	Number of read ends screened
+S9/Transcript_Followup.tsv	4	plausible	Segments retained before rival exclusion
+S9/Transcript_Followup.tsv	5	specific	Distinct fragments with no detected rival
+S9/Transcript_Followup.tsv	6	first83	Specific segments covering at least one of the first 83 nt
+S9/Transcript_Followup.tsv	7	added_reads	added reads — Candidate, segment or run
+S9/Transcript_Followup.tsv	8	J1	Projected starts of specific reads spanning junction 1
+S9/Transcript_Followup.tsv	9	J2	Projected starts of specific reads spanning junction 2
+S9/Transcript_Followup.tsv	10	both	Specific segments spanning both junctions
+S9/Transcript_Followup.tsv	11	full_length	full length — Candidate, segment or run
+S10/Offset_Pattern_Recheck.tsv	1	gene	Original locus ID
+S10/Offset_Pattern_Recheck.tsv	2	chrom	chrom — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	3	index	index — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	4	old_strand	old strand — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	5	lift_strand	lift strand — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	6	left_delta	Projection displacement at left boundary in bp
+S10/Offset_Pattern_Recheck.tsv	7	right_delta	Projection displacement at right boundary in bp
+S10/Offset_Pattern_Recheck.tsv	8	same_direction_equal	same direction equal — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	9	models	models — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	10	segments	segments — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	11	unique_hits	Segments with a unique genomic placement in the search window
+S10/Offset_Pattern_Recheck.tsv	12	dots	Period characters in exported translation
+S10/Offset_Pattern_Recheck.tsv	13	offsets	offsets — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	14	expected	Predicted offset or matched expectation
+S10/Offset_Pattern_Recheck.tsv	15	pass_mode	Left-end modal agreement
+S10/Offset_Pattern_Recheck.tsv	16	dedup_segments	dedup segments — Record, segment or locus
+S10/Offset_Pattern_Recheck.tsv	17	dedup_mode	Primary test after collapsing repeated segment offsets within locus
+S10/Offset_Pattern_Recheck.tsv	18	right_end_mode	Post hoc test using right endpoints
+S10/Independent_Control_Results.tsv	1	chrom	chrom — Record, segment or locus
+S10/Independent_Control_Results.tsv	2	strand	strand — Record, segment or locus
+S10/Independent_Control_Results.tsv	3	structure	structure — Record, segment or locus
+S10/Independent_Control_Results.tsv	4	status	status — Record, segment or locus
+S10/Independent_Control_Results.tsv	5	reason	reason — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	1	gene	Original locus ID
+S10/Independent_CDS_Extraction.tsv	2	model	model — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	3	strand	strand — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	4	phase	phase — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	5	nt	nt — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	6	start	Start coordinate or start codon
+S10/Independent_CDS_Extraction.tsv	7	stop	stop — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	8	internal_stop	internal stop — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	9	dots	Period characters in exported translation
+S10/Independent_CDS_Extraction.tsv	10	translated_matches	translated matches — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	11	same_old_candidate	same old candidate — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	12	matched_new_DNA	matched new DNA — Record, segment or locus
+S10/Independent_CDS_Extraction.tsv	13	method	method — Record, segment or locus
+S10/Assembly_File_Consistency.tsv	1	file	file — Record, segment or locus
+S10/Assembly_File_Consistency.tsv	2	source	source — Record, segment or locus
+S10/Assembly_File_Consistency.tsv	3	sha256	sha256 — Record, segment or locus
+S10/Assembly_File_Consistency.tsv	4	status	status — Record, segment or locus
+S10/Assembly_File_Consistency.tsv	5	role	role — Record, segment or locus
+S7/expectations.tsv	1	family	family
+S7/expectations.tsv	2	mode	mode
+S7/expectations.tsv	3	n	Number of labels
+S7/expectations.tsv	4	analytic	Exact matched expectation as a proportion
+S7/expectations.tsv	5	simulated	Mean simulated proportion
+S7/expectations.tsv	6	mcse	Standard error of the simulated mean
+S7/expectations.tsv	7	z	Simulated minus exact expectation divided by mcse
+S7/expectations.tsv	8	observed_over_analytic	observed over analytic
+S7/unique_blocks.tsv	1	mode	mode
+S7/unique_blocks.tsv	2	original_links	original links
+S7/unique_blocks.tsv	3	retained_links	retained links
+S7/unique_blocks.tsv	4	blocks	blocks
+S7/unique_blocks.tsv	5	largest	largest
+S7/unique_blocks.tsv	6	delta	delta
+S7/unique_blocks.tsv	7	low	low
+S7/unique_blocks.tsv	8	high	high
+S7/unique_members.tsv	1	block	block
+S7/unique_members.tsv	2	n	n
+S7/unique_members.tsv	3	members	members
+S8/projected_splits.tsv	1	tree	tree
+S8/projected_splits.tsv	2	copy	copy
+S8/projected_splits.tsv	3	tips	tips
+S8/projected_splits.tsv	4	n	n
+S8/projected_splits.tsv	5	bootstrap	bootstrap
+S8/projected_splits.tsv	6	strict	strict
+S8/projected_splits.tsv	7	extra	extra
+S8/projected_splits.tsv	8	matching_edges	matching edges
+S8/additional_tip.tsv	1	sp	Material code
+S8/additional_tip.tsv	2	sub	Subgenome
+S8/additional_tip.tsv	3	chr	Chromosome
+S8/additional_tip.tsv	4	group	Homoeologous group
+S8/additional_tip.tsv	5	gene	Original locus ID
+S8/additional_tip.tsv	6	left	Genomic left boundary
+S8/additional_tip.tsv	7	right	Genomic right boundary
+S8/additional_tip.tsv	8	strand	strand — Coding locus, draw or block
+S8/additional_tip.tsv	9	rank	Ordered coding position or test rank
+S8/additional_tip.tsv	10	relative	Normalized midpoint
+S8/additional_tip.tsv	11	density	Coding midpoints within 1 Mb on either side
+S8/additional_tip.tsv	12	N	Unresolved bases
+S8/additional_tip.tsv	13	available	available — Coding locus, draw or block
+S8/additional_tip.tsv	14	iso	iso — Coding locus, draw or block
+S8/additional_tip.tsv	15	protein	protein — Coding locus, draw or block
+S8/additional_tip.tsv	16	aa	Protein length in residues
+S8/additional_tip.tsv	17	intact	intact — Coding locus, draw or block
+S8/additional_tip.tsv	18	quality	Sequence quality stratum
+S8/additional_tip.tsv	19	strict	Strict family assignment
+S8/additional_tip.tsv	20	provisional	Provisional assignment
+S8/additional_tip.tsv	21	decile	Bin of relative midpoint within the chromosome
+S8/additional_tip.tsv	22	quintile	Local density bin with ties kept together
+S8/additional_tip.tsv	23	local	Local component or local validation status
+S8/additional_tip.tsv	24	lineage_block	Component after same-lineage links
+S8/additional_tip.tsv	25	broad_block	Component after cross-lineage links
+S9/loci.tsv	1	gene	gene
+S9/loci.tsv	2	chromosome	chromosome
+S9/loci.tsv	3	strand	strand
+S9/loci.tsv	4	annotated_aa	annotated aa
+S9/loci.tsv	5	candidate_aa	candidate aa
+S9/loci.tsv	6	start	start
+S9/loci.tsv	7	end	end
+S9/loci.tsv	8	span_bp	span bp
+S9/loci.tsv	9	v6_record	v6 record
+S9/loci.tsv	10	v6_start	v6 start
+S9/loci.tsv	11	v6_end	v6 end
+S9/loci.tsv	12	exact_in_window	exact in window
+S9/loci.tsv	13	sha256	sha256
+S9/competition.tsv	1	read	read
+S9/competition.tsv	2	mate	mate
+S9/competition.tsv	3	start0	start0
+S9/competition.tsv	4	stop0	stop0
+S9/competition.tsv	5	length	length
+S9/competition.tsv	6	distance_2B	distance 2B
+S9/competition.tsv	7	distance_2A	distance 2A
+S9/competition.tsv	8	distinguishing_position0	distinguishing position0
+S9/competition.tsv	9	phred	phred
+S1/F1A.tsv	1	reference	reference
+S1/F1A.tsv	2	family	family
+S1/F1A.tsv	3	strict	strict
+S1/F1A.tsv	4	provisional	provisional
+S1/F1B.tsv	1	species_id	species id
+S1/F1B.tsv	2	stable_locus_key	stable locus key
+S1/F1B.tsv	3	gene_id	gene id
+S1/F1B.tsv	4	assembly_version	assembly version
+S1/F1B.tsv	5	annotation_version	annotation version
+S1/F1B.tsv	6	SDR_family	SDR family
+S1/F1B.tsv	7	transcript_id	transcript id
+S1/F1B.tsv	8	protein_fasta_id	protein fasta id
+S1/F1B.tsv	9	official_protein_sha256	official protein sha256
+S1/F1B.tsv	10	protein_aa	protein aa
+S1/F1B.tsv	11	model_roles	model roles
+S1/F1B.tsv	12	historical_sha256	historical sha256
+S1/F1B.tsv	13	source	source
+S1/F1B.tsv	14	historical_pfam_sources	historical pfam sources
+S1/F1B.tsv	15	historical_family_assignment	historical family assignment
+S1/F1B.tsv	16	family_blast	family blast
+S1/F1B.tsv	17	family_hmm	family hmm
+S1/F1B.tsv	18	domain_status	domain status
+S1/F1B.tsv	19	ga_domains	ga domains
+S1/F1B.tsv	20	frozen_core_pass	frozen core pass
+S1/F1B.tsv	21	frozen_far_pair	frozen far pair
+S1/F1B.tsv	22	domain_errors	domain errors
+S1/F1B.tsv	23	motif_status	motif status
+S1/F1B.tsv	24	cofactor_hits	cofactor hits
+S1/F1B.tsv	25	yxxxk_hits	yxxxk hits
+S1/F1B.tsv	26	msa_coordinates_for_actual_tree_model	msa coordinates for actual tree model
+S1/F1B.tsv	27	archived_motifs_agree	archived motifs agree
+S1/F1B.tsv	28	function_evidence	function evidence
+S1/F1B.tsv	29	pfam_version	pfam version
+S1/F1B.tsv	30	start	start
+S1/F1B.tsv	31	end	end
+S1/F1B.tsv	32	coverage	coverage
+S1/F1B.tsv	33	domain_bits	domain bits
+S1/F1B.tsv	34	ga	ga
+S1/F1B.tsv	35	ga_sequence	ga sequence
+S1/F1B.tsv	36	ga_domain	ga domain
+S1/F1B.tsv	37	role	role
+S1/F1B.tsv	38	model_source	model source
+S1/F1B.tsv	39	model_sha256	model sha256
+S1/F1B.tsv	40	median_exons	median exons
+S1/F1B.tsv	41	median_aa	median aa
+S7/F2A.tsv	1	sp	Material code
+S7/F2A.tsv	2	sub	Subgenome
+S7/F2A.tsv	3	chr	Chromosome
+S7/F2A.tsv	4	group	Homoeologous group
+S7/F2A.tsv	5	gene	Original locus ID
+S7/F2A.tsv	6	left	Genomic left boundary
+S7/F2A.tsv	7	right	Genomic right boundary
+S7/F2A.tsv	8	strand	strand — Coding locus, draw or block
+S7/F2A.tsv	9	rank	Ordered coding position or test rank
+S7/F2A.tsv	10	relative	Normalized midpoint
+S7/F2A.tsv	11	density	Coding midpoints within 1 Mb on either side
+S7/F2A.tsv	12	N	Unresolved bases
+S7/F2A.tsv	13	available	available — Coding locus, draw or block
+S7/F2A.tsv	14	iso	iso — Coding locus, draw or block
+S7/F2A.tsv	15	protein	protein — Coding locus, draw or block
+S7/F2A.tsv	16	aa	Protein length in residues
+S7/F2A.tsv	17	intact	intact — Coding locus, draw or block
+S7/F2A.tsv	18	quality	Sequence quality stratum
+S7/F2A.tsv	19	strict	Strict family assignment
+S7/F2A.tsv	20	provisional	Provisional assignment
+S7/F2A.tsv	21	decile	Bin of relative midpoint within the chromosome
+S7/F2A.tsv	22	quintile	Local density bin with ties kept together
+S7/F2A.tsv	23	local	Local component or local validation status
+S7/F2A.tsv	24	lineage_block	Component after same-lineage links
+S7/F2A.tsv	25	broad_block	Component after cross-lineage links
+S7/F2A.tsv	26	length_bp	length bp
+S7/F2B.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/F2B.tsv	2	family	family — Coding locus, draw or block
+S7/F2B.tsv	3	mode	A group allocation or B fixed chromosome
+S7/F2B.tsv	4	rank_limit	Maximum difference in coding ranks
+S7/F2B.tsv	5	opportunities	Size of the eligible coding pool
+S7/F2B.tsv	6	n	Eligible denominator
+S7/F2B.tsv	7	occupied_cells	Strata carrying target labels
+S7/F2B.tsv	8	min_pool	Smallest occupied stratum size
+S7/F2B.tsv	9	frozen	Fixed labels or fully occupied cell flag
+S7/F2B.tsv	10	log10_space	Base-10 log of configuration count
+S7/F2B.tsv	11	seed	seed — Coding locus, draw or block
+S7/F2B.tsv	12	stat	Group number or partner statistic
+S7/F2B.tsv	13	num	Observed numerator
+S7/F2B.tsv	14	exchangeable_labels	Labels in nonfixed strata
+S7/F2B.tsv	15	edges	Unordered local pairs
+S7/F2B.tsv	16	clusters	Nonsingleton components or their identifiers
+S7/F2B.tsv	17	obs	Observed proportion
+S7/F2B.tsv	18	mean	Null mean
+S7/F2B.tsv	19	delta	Observed minus expected fraction
+S7/F2B.tsv	20	ratio	Observed divided by null mean
+S7/F2B.tsv	21	exceed	Upper tail count including equality
+S7/F2B.tsv	22	p	One-sided probability
+S7/F2B.tsv	23	mcse	Monte Carlo standard error
+S7/F2B.tsv	24	wilson_low	Lower Wilson bound on tail frequency
+S7/F2B.tsv	25	wilson_high	Upper Wilson bound on tail frequency
+S7/F2B.tsv	26	null025	2.5th percentile of simulated fractions
+S7/F2B.tsv	27	null975	97.5th percentile of simulated fractions
+S7/F2B.tsv	28	draws	Configurations sampled
+S7/F2B.tsv	29	holm	holm
+S7/F2C.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/F2C.tsv	2	family	family — Coding locus, draw or block
+S7/F2C.tsv	3	mode	A group allocation or B fixed chromosome
+S7/F2C.tsv	4	rank_limit	Maximum difference in coding ranks
+S7/F2C.tsv	5	opportunities	Size of the eligible coding pool
+S7/F2C.tsv	6	n	Eligible denominator
+S7/F2C.tsv	7	occupied_cells	Strata carrying target labels
+S7/F2C.tsv	8	min_pool	Smallest occupied stratum size
+S7/F2C.tsv	9	frozen	Fixed labels or fully occupied cell flag
+S7/F2C.tsv	10	log10_space	Base-10 log of configuration count
+S7/F2C.tsv	11	seed	seed — Coding locus, draw or block
+S7/F2C.tsv	12	stat	Group number or partner statistic
+S7/F2C.tsv	13	num	Observed numerator
+S7/F2C.tsv	14	exchangeable_labels	Labels in nonfixed strata
+S7/F2C.tsv	15	edges	Unordered local pairs
+S7/F2C.tsv	16	clusters	Nonsingleton components or their identifiers
+S7/F2C.tsv	17	obs	Observed proportion
+S7/F2C.tsv	18	mean	Null mean
+S7/F2C.tsv	19	delta	Observed minus expected fraction
+S7/F2C.tsv	20	ratio	Observed divided by null mean
+S7/F2C.tsv	21	exceed	Upper tail count including equality
+S7/F2C.tsv	22	p	One-sided probability
+S7/F2C.tsv	23	mcse	Monte Carlo standard error
+S7/F2C.tsv	24	wilson_low	Lower Wilson bound on tail frequency
+S7/F2C.tsv	25	wilson_high	Upper Wilson bound on tail frequency
+S7/F2C.tsv	26	null025	2.5th percentile of simulated fractions
+S7/F2C.tsv	27	null975	97.5th percentile of simulated fractions
+S7/F2C.tsv	28	draws	Configurations sampled
+S7/F2C.tsv	29	holm	holm
+S7/F3A.tsv	1	scenario	scenario — Coding locus, draw or block
+S7/F3A.tsv	2	family	family — Coding locus, draw or block
+S7/F3A.tsv	3	mode	A group allocation or B fixed chromosome
+S7/F3A.tsv	4	rank_limit	Maximum difference in coding ranks
+S7/F3A.tsv	5	opportunities	Size of the eligible coding pool
+S7/F3A.tsv	6	n	Eligible denominator
+S7/F3A.tsv	7	occupied_cells	Strata carrying target labels
+S7/F3A.tsv	8	min_pool	Smallest occupied stratum size
+S7/F3A.tsv	9	frozen	Fixed labels or fully occupied cell flag
+S7/F3A.tsv	10	log10_space	Base-10 log of configuration count
+S7/F3A.tsv	11	seed	seed — Coding locus, draw or block
+S7/F3A.tsv	12	stat	Group number or partner statistic
+S7/F3A.tsv	13	num	Observed numerator
+S7/F3A.tsv	14	exchangeable_labels	Labels in nonfixed strata
+S7/F3A.tsv	15	edges	Unordered local pairs
+S7/F3A.tsv	16	clusters	Nonsingleton components or their identifiers
+S7/F3A.tsv	17	obs	Observed proportion
+S7/F3A.tsv	18	mean	Null mean
+S7/F3A.tsv	19	delta	Observed minus expected fraction
+S7/F3A.tsv	20	ratio	Observed divided by null mean
+S7/F3A.tsv	21	exceed	Upper tail count including equality
+S7/F3A.tsv	22	p	One-sided probability
+S7/F3A.tsv	23	mcse	Monte Carlo standard error
+S7/F3A.tsv	24	wilson_low	Lower Wilson bound on tail frequency
+S7/F3A.tsv	25	wilson_high	Upper Wilson bound on tail frequency
+S7/F3A.tsv	26	null025	2.5th percentile of simulated fractions
+S7/F3A.tsv	27	null975	97.5th percentile of simulated fractions
+S7/F3A.tsv	28	draws	Configurations sampled
+S7/F3A.tsv	29	holm	holm
+S7/F3B.tsv	1	mapping	mapping
+S7/F3B.tsv	2	mode	mode
+S7/F3B.tsv	3	stratum	stratum
+S7/F3B.tsv	4	n	n
+S7/F3B.tsv	5	blocks	blocks
+S7/F3B.tsv	6	observed	observed
+S7/F3B.tsv	7	expected	expected
+S7/F3B.tsv	8	delta	delta
+S7/F3B.tsv	9	low	low
+S7/F3B.tsv	10	high	high
+S7/F3B.tsv	11	iterations	iterations
+S8/F4A.tsv	1	cluster	cluster
+S8/F4A.tsv	2	gene	gene
+S8/F4A.tsv	3	chr	chr
+S8/F4A.tsv	4	left	left
+S8/F4A.tsv	5	right	right
+S8/F4A.tsv	6	strand	strand
+S8/F4A.tsv	7	rank	rank
+S8/F4A.tsv	8	category	category
+S8/F4A.tsv	9	reverse	reverse
+S8/F4B.tsv	1	tree	tree
+S8/F4B.tsv	2	copy	copy
+S8/F4B.tsv	3	tree_n	tree n
+S8/F4B.tsv	4	support	support
+S8/F4B.tsv	5	strict_tips	strict tips
+S8/F4B.tsv	6	strict_genes	strict genes
+S8/F4B.tsv	7	other_tips	other tips
+S8/F4C.tsv	1	material	material
+S8/F4C.tsv	2	ref	ref
+S8/F4C.tsv	3	gene	gene
+S8/F4C.tsv	4	protein	protein
+S8/F4C.tsv	5	chrom	chrom
+S8/F4C.tsv	6	left	left
+S8/F4C.tsv	7	right	right
+S8/F4C.tsv	8	strand	strand
+S8/F4C.tsv	9	rank	rank
+S8/F4C.tsv	10	B10	B10
+S8/F4C.tsv	11	reverse_best	reverse best
+S9/F5A.tsv	1	gene	gene
+S9/F5A.tsv	2	chrom	chrom
+S9/F5A.tsv	3	strand	strand
+S9/F5A.tsv	4	track	Old (旧), candidate (候选), new annotation (NT GTF) or assembly comparison (v6 DNA)
+S9/F5A.tsv	5	start	start
+S9/F5A.tsv	6	end	end
+S9/F5A.tsv	7	phase	phase
+S9/F5A.tsv	8	origin	origin
+S9/F5A.tsv	9	source	source
+S9/F5B.tsv	1	run	Sequence read archive run
+S9/F5B.tsv	2	end	Read mate R1 or R2
+S9/F5B.tsv	3	read	Original fragment identifier
+S9/F5B.tsv	4	p	Projected start of oriented read on candidate CDS before clipping, zero based
+S9/F5B.tsv	5	orientation	Read orientation with respect to candidate CDS
+S9/F5B.tsv	6	left0	left0
+S9/F5B.tsv	7	right0	right0
+S9/F5B.tsv	8	length	Retained segment length in nt
+S9/F5B.tsv	9	mismatch	Mismatches in the retained segment
+S9/F5B.tsv	10	homoeolog_mismatch	homoeolog mismatch
+S9/F5B.tsv	11	first83	first83
+S9/F5B.tsv	12	added	Bases overlapping the proposed extension
+S9/F5B.tsv	13	J1	J1
+S9/F5B.tsv	14	J2	J2
+S9/F5B.tsv	15	rivals	rivals
+S9/F5B.tsv	16	specific	specific
+S6/F6B.tsv	1	source	source
+S6/F6B.tsv	2	assembly	assembly
+S6/F6B.tsv	3	object	object
+S6/F6B.tsv	4	type	type
+S6/F6B.tsv	5	start	start
+S6/F6B.tsv	6	end	end
+S6/F6B.tsv	7	interpretation	interpretation
