@@ -1,0 +1,35 @@
+{
+  "stage": "phase06h",
+  "review_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline": "53dc64ddb6453b56cf5e9e700f4c0914b27efcef",
+  "versions": {
+    "numpy": "2.5.5",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "pypdf": "7.3.1",
+    "openpyxl": "3.1.5",
+    "pillow": "13.0.0",
+    "python": "3.13.13",
+    "os": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.2",
+    "Word": "16.0",
+    "PowerShell": "7.6.9",
+    "node": "v24.22.1",
+    "artifact_tool": "2.8.106",
+    "requests": "2.33.1",
+    "system_python": "3.13.13",
+    "documents_python": "3.12.14",
+    "python_docx": "1.2.0",
+    "poppler": "pdftoppm version 26.11.0"
+  },
+  "commands": [
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06h/render.py",
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06h/qa.py",
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06h/trace.py",
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06h/seal.py --build",
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06h/seal.py --verify --inputs"
+  ],
+  "log": "将核查脚本的参考文献定位改为匹配完整标题行，防止命中 Methods 下的 References and assignment。区分 All 总行、表格总计、新版组装轨道与原模型。修复后 4 份文字、6 主图、10 表、12 页补图、两包及独立复算全部通过。",
+  "historical_dates": "沿用各来源原始记录"
+}
