@@ -1,0 +1,33 @@
+{
+  "stage": "phase06g_6",
+  "review_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline": "53dc64ddb6453b56cf5e9e700f4c0914b27efcef",
+  "versions": {
+    "numpy": "2.5.5",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "pypdf": "7.3.1",
+    "openpyxl": "3.1.5",
+    "pillow": "13.0.0",
+    "python": "3.13.13",
+    "os": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.2",
+    "Word": "16.0",
+    "PowerShell": "7.6.9",
+    "node": "v24.22.1",
+    "artifact_tool": "2.8.106",
+    "requests": "2.33.1",
+    "system_python": "3.13.13",
+    "documents_python": "3.12.14",
+    "python_docx": "1.2.0",
+    "poppler": "pdftoppm version 26.11.0"
+  },
+  "commands": [
+    "& \"$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe\" -B -X utf8 projects/SDR/phase06g_6/package.py",
+    "& ./projects/SDR/phase06g_6/export.ps1",
+    "Copy-Item projects/SDR/phase06g_4/Derived_Evidence.zip,projects/SDR/phase06g_4/Opportunity_Set.zip -Destination projects/SDR/phase06g_6 -Force"
+  ],
+  "log": "Word 16.0 只读打开 DOCX 导出 PDF，更新正文后再次导出。补件字段修订后按字节重新同步两份压缩包。未代签。",
+  "historical_dates": "沿用各来源原始记录"
+}

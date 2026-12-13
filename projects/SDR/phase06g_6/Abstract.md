@@ -1,0 +1,9 @@
+## Abstract
+
+**Background** A family can appear abundant when related genomes share an array of genes, or absent when coding models fail an inclusion criterion. We asked which features of short-chain dehydrogenase/reductase (SDR) organization persist when comparisons account for local genomic context, shared ancestry and uncertainty in gene boundaries. We examined four families in seven Triticeae reference genomes.
+
+**Results** Of 393 provisional loci, 316 met strict criteria. We sampled matched positions among 375,806 coding loci. Of 110 chromosome-placed SDR114C loci, 78 occurred on homoeologous group 2 (70.91% versus 18.08% expected). After conditioning on chromosome totals, 55 had a family member within ten coding ranks (50.00% versus 9.73%). Both excesses persisted after removing three large clusters. Giving equal weight to 14 broadly linked blocks yielded intervals spanning zero for both contrasts. Two gene-tree splits each spanned several lineages, and their relative order agreed in all eight segments carrying both sets of strict copies after orientation correction. In two references with no strict SDR368C assignments, six provisional loci contained complete candidate reading frames. A second assembly of *Aegilops tauschii* AL8/78 reproduced both candidate intervals exactly (2,471 and 885 bp). Including only these two loci would increase the number of represented references from five to six. Full transcript structures remain unresolved for all six candidates.
+
+**Conclusions** The concentration of SDR114C is clear at the locus level. Conserved order supports inheritance of neighboring copies, although the number of independent gains remains uncertain. For SDR368C, a strict count of zero can depend on model boundaries and alone provides insufficient evidence for gene loss.
+
+**Keywords** Triticeae, short-chain dehydrogenase/reductase, microsynteny, homoeology, gene duplication, structural annotation
