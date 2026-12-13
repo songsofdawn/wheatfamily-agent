@@ -1,0 +1,6 @@
+执行 .venv\phase02\blast\ncbi-blast-2.17.0+\bin\blastp.exe -query projects\SDR\phase06a\cache\focus.faa -subject projects\SDR\phase06a\cache\spel.faa -outfmt "6 qseqid sseqid pident length mismatch gaps qstart qend sstart send evalue bitscore qlen slen qseq sseq" -evalue 1e-5 -max_target_seqs 200000 -seg no
+近缘库 37567
+执行 .venv\phase02\blast\ncbi-blast-2.17.0+\bin\blastp.exe -query projects\SDR\phase06a\cache\best.faa -subject projects\SDR\phase06a\cache\Ta.all.faa -outfmt "6 qseqid sseqid pident length mismatch gaps qstart qend sstart send evalue bitscore qlen slen qseq sseq" -evalue 1e-5 -max_target_seqs 200000 -seg no
+Ta蛋白 131813
+执行 .venv\phase02\blast\ncbi-blast-2.17.0+\bin\blastp.exe -query projects\SDR\phase06a\cache\far.gb -subject projects\SDR\phase06a\cache\Ta.all.faa -outfmt "6 qseqid sseqid pident length mismatch gaps qstart qend sstart send evalue bitscore qlen slen qseq sseq" -evalue 1e-5 -max_target_seqs 200000 -seg no
+执行 .venv\phase02\blast\ncbi-blast-2.17.0+\bin\blastp.exe -query projects\SDR\phase06a\cache\panel.faa -subject projects\SDR\phase02b\runs\models\B12.fa -outfmt "6 qseqid sseqid pident length mismatch gaps qstart qend sstart send evalue bitscore qlen slen qseq sseq" -evalue 1e-5 -max_target_seqs 200000 -seg no

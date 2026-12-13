@@ -1,0 +1,201 @@
+path	count	unit	detail
+AGENTS.md	22	行	# WheatFamily-Agent 项目约定 | - 数据不足使用 PARTIAL 或 BLOCKED，并记录可判定的范围和待补条件。报告、日志和项目说明用中文，代码变量、文件名和目录名用英文。 | - 正式数据保留官方原始压缩文件。通过验证的 `raw/` 文件应保护。注释保留全部异构体与原始 ID。记录差异、缺失、处理过程和文件出处。 | - 日志、项目说明和报告用中文。代码变量、文件名和目录名用英文。只有九个物种均满足文件和跨文件验收条件，才能标记 Phase 01 为 COMPLETE。其余情况如实使用 PARTIAL。 | - SDR 方法验证仅使用通过 Phase 01 验收的拟南芥和水稻全蛋白组。复用正式输入并保留原始文件和 Phase 01 报告。麦族
+PROJECT_CONTEXT.md	46	行	# WheatFamily-Agent 项目上下文 | Phase 01 验收为 COMPLETE，锁定 Ensembl Plants Release 63。九种材料共 45 个核心原始压缩文件，另有 4 个补充 ncRNA。本次审计逐件重算 SHA-25 | - **Phase 02 PARTIAL。** v0.3 为冻结执行口径，科研仍为暂定。先搜索所有异构体，再以物种、组装和原始 gene ID 定义的基因座为单位。历史清单、训练参照、独立功能对照分开 | - **Phase 03 筛查整合 COMPLETE，科研 PARTIAL。** 5,291 个候选、2,547 个暂定接纳、316 个严格比较。严格集包含 SDR114C 111、SDR117E 1 | - *
+projects/SDR/phase02b/reports/Phase02B_Handoff.md	10	行	# Phase 02B 交接 | 状态 **PARTIAL**。工作区参考、模型和实验记录都在本目录。正式全蛋白组测试采用 Release 63 的 At 和 Os。外部测试仅使用经过同源组隔离的少量实验对照序列。
+projects/SDR/phase02b/reports/Phase02B_Reference_Expansion_Report.md	68	行	# Phase 02B SDR 参考扩充与方法验证 | **PARTIAL**。完成双物种 CPU 基准、同源隔离的实验面板和历史争议审计。历史原始类型及家族模型仍待取得，树与结构结果按辅助证据使用，规则继续处于试用状态。 | | AT1G47290 (SDR31E) | 宽域 PF01073/PF01370 通过 GA，原规则缺少同区域家族或外种证据。原始实验支持 SDR31E。 | high_confidence | | | AT3G47520 (NA) | 宽域 PF01073 及 MDH 的 PF00056 同时通过；相互竞争，实验和域架构支持苹果酸脱氢酶。 | ambiguous |
+projects/SDR/phase02c/reports/HMM_Calibration_Report.md	27	行	# Phase 02C 家族 HMM 校准 | 旧 49 家族按实际参考分区重算。已有模型的校准状态汇总为 {'calibration_missing_or_small': 22, 'insufficient_seeds': 18, 'holdou
+projects/SDR/phase02c/reports/Phase02C_Audit_Report.md	26	行	# Phase 02C 方法审计
+projects/SDR/phase02c/reports/Phase02C_Handoff.md	27	行	# Phase 02C 交接 | **PARTIAL，继续使用暂定规程 v0.3。**
+projects/SDR/phase02c/reports/Phase02C_Validation_Report.md	26	行	# Phase 02C 实验对照与泄漏检查
+projects/SDR/phase02c/reports/SDR_Identification_Protocol_v0.3.md	12	行	# SDR 鉴定规程 v0.3 | **暂定规程，Phase 02C 状态 PARTIAL。** | 1. 读取通过 Phase 01 验收的蛋白、注释版本、ID 映射。先保留并搜索所有异构体。用多 Pfam GA、跨物种扩库 BLASTP、已校准家族 HMM 和 FAR 成对架构发现候选。将候选并集
+projects/SDR/phase03a/Phase03A_Handoff.md	27	行	# Phase 03A 交接 | **PARTIAL。** 普通小麦试运行结果使用暂定规程 v0.3。以基因座为分类和统计单位，蛋白与基因座通过 Phase 01 映射表关联。各表保留官方 ID。 | - 争议成员和非接纳成员可通过 [争议表](Ta_SDR_ambiguous_members.tsv)、[拒绝表](Ta_SDR_rejected_members.tsv) 和 [复核队列](Ta_S
+projects/SDR/phase03a/Phase03A_Report.md	83	行	# Phase 03A 普通小麦 SDR 全蛋白组试运行 | **PARTIAL · 试运行交付完成，分类和同源关系均为暂定。** | 从 GFF3 坐标生成蛋白编码基因顺序。DIAMOND 对每座最长官方异构体进行全基因座蛋白比较，候选蛋白对要求 ≥50% 身份和 ≥60% 双向覆盖。跨亚基因组锚点要求 ≥65% 身份、≥70% 双
+projects/SDR/phase03a1/Phase03A1_Audit_Report.md	92	行	# Phase 03A.1 普通小麦 SDR 结果审计 | **PARTIAL。** 对账复核、局部比对和审计叠加表均已交付，统一筛查仍使用暂定 v0.3。全部统计重新读取原始 TSV 和本轮证据表。Phase 03A 和 Phase 02C 原始文件的 SH | 三类简单分组以外的 302 个成员分别位于多拷贝共线连通组、三边支持不全的复杂共线组以及未定位组。多拷贝组允许同一亚基因组多成员。证据不全组有 A/B/D 各一成员，配对边尚未全部通过。全体记录无重复 | 对 403 个暂定接纳位点及其所有官方异构体、与八家族有关的归档争议近邻作 MAFFT 局部比对。树只包括按参考近邻和争议程度选择的代表蛋白及正、近缘家族锚点，用邻接树和 40 次列自助抽样。成员级比
+projects/SDR/phase03a1/Phase03A1_Handoff.md	29	行	# Phase 03A.1 交接 | **PARTIAL，继续使用暂定规程 v0.3。** Phase 03A.1 的分类叠加表是本轮审计的主入口。Phase 03A 原始分类、原始搜索、基因组文件和 Phase 02C 的模型及规程按 
+projects/SDR/phase03b1/reports/Cross_Species_Transfer_Report.md	70	行	# v0.3 跨物种迁移复核 | | 物种 | 争议比例 | 接纳座有家族竞争 | 多家族 HMM 通过的座 | 多家族 HMM 报告的异构体 | 核心域且无合格正同源 | 困难阴性优势 | 同区段阴性域复核线索 | | SDR108E 高置信身份与较可能身份计数依次为 Aet 0 / 43、Tdic 1 / 87、Hv 0 / 49，家族内部归属多为暂定。SDR115E 暂定接纳数为 Aet 4、Tdic 5、Hv  | 本轮没有观察到边界冲突较普通小麦加重的信号。所有材料均没有两族合格同源分差落入 12 bits 的座，且三种新试验材料中的双 HMM 报告比例均低于普通小麦。SDR108E 仍有大量依赖宽域与同源的较
+projects/SDR/phase03b1/reports/Phase03B1_Handoff.md	19	行	# Phase 03B-1 交接 | **PARTIAL，统一试运行交付完成。** 用 reports/Phase03B1_Report.md 查看分母、分类和阶段判断，用 comparison/ 的 TSV 查看逐家族证据。result
+projects/SDR/phase03b1/reports/Phase03B1_Report.md	34	行	# Phase 03B-1 麦族代表物种 SDR 全蛋白组试运行 | **PARTIAL。** 三个代表物种的全蛋白组筛查和归档核验已完成。三者共搜索 591,927 条官方蛋白异构体，发现 1,959 个候选基因座。v0.3 保持暂定。 | 新物种逐条核对蛋白和 CDS FASTA 的唯一 ID、CDS 翻译、基因—转录本—CDS 关系、父子坐标及基因组序列区间。候选集合、去重分类、家族统计和 FASTA 索引均可回放。局部树用既有锚点规
+projects/SDR/phase03b1/reports/Protocol_Snapshot_Report.md	15	行	# v0.3 运行快照
+projects/SDR/phase03b1/reports/Species_Selection_Report.md	19	行	# Phase 03B-1 代表物种选择 | | Hv | Hordeum vulgare | 2x | HH | GCA_904849725.1 | HH 二倍体远缘麦族代表，主染色体验收通过，基因组 N 比例在远缘候选中较低 |
+projects/SDR/phase03b1/species_selection/Species_Selection_Report.md	19	行	# Phase 03B-1 代表物种选择 | | Hv | Hordeum vulgare | 2x | HH | GCA_904849725.1 | HH 二倍体远缘麦族代表，主染色体验收通过，基因组 N 比例在远缘候选中较低 |
+projects/SDR/phase03b2/reports/Cross_Species_Negative_Audit_Report.md	17	行	# 七物种困难阴性同口径复核 | 按 Phase 03A.1 的条件对七物种排队。所有直接检出异构体都必须具备达到原同源阈值的优势非 SDR HSP，且与通过 GA 和覆盖门槛的对应竞争域在同一蛋白区域重叠。任一异构体具有通过条件的正
+projects/SDR/phase03b2/reports/Dedup_Equivalence_Report.md	14	行	# 精确蛋白去重等价性 | 正式筛查使用原始全异构体。模块级统计列出哪些证据层在这两次试验中保持一致，未将部分通过的结果推广到其它物种。
+projects/SDR/phase03b2/reports/Phase03B2_Handoff.md	34	行	# Phase 03B-2 交接
+projects/SDR/phase03b2/reports/Phase03B2_Report.md	37	行	# Phase 03B-2 七物种统一筛查与数据库交付 | **筛查与整合 COMPLETE。生物学验证 PARTIAL，家族名录 PROVISIONAL。** 七种麦族材料的全异构体证据已归并为 **5,291 个候选基因座**，其中暂定接纳 **2,547 | 共 51 项测试通过，0 项失败，0 项错误。复验 1,986 个历史输入文件。生成 8 组 SVG、PNG 及绘图 TSV。
+projects/SDR/phase03b2/reports/Protocol_Snapshot_Report.md	9	行	# Phase 03B-2 暂定规程执行快照
+projects/SDR/phase03b2/reports/Species_Input_QC_Report.md	12	行	# 物种输入与转录本质控 | 沿用 Phase 01 的 Ensembl Plants 63 组装和注释。基因组、蛋白、CDS、cDNA、GFF3 和 ID 映射均与历史摘要对账。通过 Phase 03B-T 相同的 CDS、完整
+projects/SDR/phase03b2/reports/Triticeae_Integration_Report.md	51	行	# 七物种麦族 SDR 数据库
+projects/SDR/phase03b21/reports/Phase03B21_Handoff.md	28	行	# Phase 03B-2.1 交接 | 阶段状态 **PARTIAL**。既有候选的统一参考对照 **COMPLETE**。普通小麦原候选集以外的发现范围留待人工决定。Phase 03B-2 原始数据库由历史来源列指向。本阶段的新对照与逐异
+projects/SDR/phase03b21/reports/Phase03B21_Report.md	63	行	# Phase 03B-2.1 七物种参考库口径统一审计 | **阶段状态 PARTIAL。既有候选集合的统一比较 COMPLETE，统一发现范围仍为 PARTIAL。** 普通小麦重新评估 1,406 个既有候选座、1,846 条原始蛋白。其余六种的参考序列与 | 从普通小麦已有候选座取回全部异构体，建立只含这 1,846 条蛋白的物理数据库。用 BLAST 蛋白数据库别名声明原全蛋白组的记录数及残基数，通过逐查询输出核对统计空间。搜索维持 v0.3 的 BLA | 本阶段 7 项测试通过，复验 347 个历史输入文件和统一面板摘要。前序数据库与运行文件以只读方式复用。
+projects/SDR/phase03b22/manual_review/Phase03B22_Manual_Review_Report.md	48	行	# Phase 03B-2.2 人工复核证据包 | - **AET1Gv20441900 和 TuG1812G0100001929.01** 的长异构体有同区段核心域和通过 v0.3 门槛的 SDR73C 参考同源。部分短异构体保留基准局部树支持 SD
+projects/SDR/phase03b22/reports/Phase03B22_Evidence_Replay_Report.md	46	行	# Phase 03B-2.2 三面板证据重放 | 6 项自动化测试通过，245 个输入文件的 SHA-256 复验一致。
+projects/SDR/phase03b22/reports/Phase03B22_Handoff.md	16	行	# Phase 03B-2.2 搜索检查点交接
+projects/SDR/phase03b22/reports/Phase03B22_Replay_Handoff.md	21	行	# Phase 03B-2.2 证据重放交接
+projects/SDR/phase03b23/Phase03B23_Report.md	42	行	# Phase 03B-2.3 成员证据裁决
+projects/SDR/phase03bt/reports/Phase03BT_Handoff.md	22	行	# Phase 03B-T 交接
+projects/SDR/phase03bt/reports/Phase03BT_Report.md	24	行	# Phase 03B-T 转录本标准化与代表蛋白策略验证 | **PARTIAL。建议未来麦族正式筛查继续覆盖全部异构体。** 已完成三种材料的本地注释审计、代表蛋白独立筛查及原 v0.3 救援对照。代表蛋白适合初筛和展示。本轮救援已能利用历史数据恢复非代表异构 | - `AET4Gv20014300` 的代表 `.3` 只通过 FAR 配对中的 PF03015。`.5` 另有 PF07993，满足 FAR 双域条件。野生二粒小麦 `TRIDC1AG001520`
+projects/SDR/phase03bt/reports/Representative_Selection_Report.md	13	行	# 代表蛋白选择 | 先选通过完整性审核的官方 `Ensembl_canonical`。否则以 CDS 长度选完整模型，同长用稳定 ID 排序。若只有可对账的部分 CDS，按有效 CDS 长度选暂定代表，同长时考虑官方标记
+projects/SDR/phase03bt/reports/Strategy_Comparison_Report.md	15	行	# 三种转录本策略的实测对照 | 候选包括通过历史候选并集入队的 ambiguous 等状态。接纳指 v0.3 的 high confidence 与 probable。候选覆盖分母为 A 的基因座数。所有比较使用一座一行，并保留来源 | A 重用历史搜索和局部树评估回执，全部三种材料的逐异构体证据及座级分类重放均对账通过。B 对代表蛋白独立执行同版 v0.3，参考队列、域和家族模型及生物学阈值与 Phase 03B-1 相同。部分候选
+projects/SDR/phase03c/Handoff.md	22	行	# Phase 03C 交接与复现 | 从仓库根目录运行。MAFFT 使用 Phase 02 归档版本。IQ-TREE 2 路径可通过 `SDR_IQTREE2` 指定，或将官方 Windows 2.4.0 发行包解压到 `.venv/ph
+projects/SDR/phase03c/Phase03C_Report.md	33	行	# Phase 03C 重点家族系统发育分析 | 已完成有数据的五家族及 SDR73C／SDR7C 边界计算。交付状态为 PARTIAL，原因是 SDR460A 冻结严格集为空。Phase 03B-2.3 的 22 座、58 条异构体裁决独立存放。其 | 本阶段以本地官方蛋白、冻结证据、校验过的裁决叠加层为输入。运行 77 项适用测试通过，失败 0 项。[IQ-TREE 2 官方版本](https://github.com/iqtree/iqtree2
+projects/SDR/phase03c/SDR114C/Report.md	47	行	# SDR114C 家族分析
+projects/SDR/phase03c/SDR117E/Report.md	43	行	# SDR117E 家族分析
+projects/SDR/phase03c/SDR119C/Report.md	43	行	# SDR119C 家族分析
+projects/SDR/phase03c/SDR368C/Report.md	43	行	# SDR368C 家族分析
+projects/SDR/phase03c/SDR460A/Report.md	43	行	# SDR460A 家族分析
+projects/SDR/phase03c/SDR73C_SDR7C/Report.md	45	行	# SDR73C／SDR7C 家族边界
+projects/SDR/phase04/04A/Report.md	43	行	# Phase 04A｜七物种局部共线性与核心家族关系 | 普通小麦 A/B/D 三联体要求三个座之间的三个 Phase 03A CDS／共线性配对均通过本轮独立锚点和冲突复核。相邻同谱系的同源座作为串联候选，排序距离 2–10 的作为近端候选。同谱系具有双侧
+projects/SDR/phase04/04B/Report.md	22	行	# Phase 04B｜SDR460A 逐座证据审计 | | B32 通过冻结分值 | 105 | 16 |
+projects/SDR/phase04/04C/Disputed_Transcript_Report.md	30	行	# 争议转录本验证｜AET1Gv20441900 与 TuG1812G0100001929.01
+projects/SDR/phase04/04C/Report.md	14	行	# Phase 04C｜SDR73C／SDR7C 边界验证
+projects/SDR/phase04/Handoff.md	40	行	# Phase 04｜交接与复现
+projects/SDR/phase04/Phase04_Report.md	27	行	# Phase 04｜麦族 SDR 比较基因组学与进化关系验证 | **科研状态为 PARTIAL。** 三个子阶段的分析和交付已完成。SDR460A 的冻结严格集仍为空，两座争议基因均缺少异构体水平的翻译证据，缺位窗口与多拷贝关系中仍有待确认的事件。 | 七个物种的目标邻域均完成蛋白和基因组对账。四核心家族共检出 **2,459 个双侧共线配对**。严格集与暂定接纳集分别获得 **353／537 对跨物种正交候选**、**15／19 个普通小麦 A/B | 审计覆盖 122 个暂定座。105 个证据较强座的 B32 覆盖中位数为 97.13%，其余 17 座为 57.01%。105 座全部保留实验参考 P52575 Lys144 对应列的 Lys，17  | Phase
+projects/SDR/phase04d/01_methods/Report.md	18	行	# 任务 1｜搜索完整性与 PyHMMER 回归 | 原 GA 测试以未改动的断言在独立 Python 进程通过，完整基础回归 19 项也在独立进程通过。附加最小程序复现同一构造与报告、宽松 GA、严格 GA 调用。设置 20 秒栈转储和 45 秒硬超时
+projects/SDR/phase04d/02_annotation/Report.md	19	行	# 任务 2｜11 个疑似缺注释窗口
+projects/SDR/phase04d/03_duplication/Report.md	18	行	# 任务 3｜SDR117E 4A／7A 祖先拷贝关系
+projects/SDR/phase04d/04_calibration/Report.md	23	行	# 任务 4｜SDR460A 的分层校准 | **冻结严格集仍为 0。** 122 座中，105 座的 B32 覆盖中位数为 97.13%，其余 17 座为 57.01%。重新以原始 Pfam GA、核心覆盖要求和 FAR 双域规则检测，122  | 全局身份 ≥70%、双方共同对齐覆盖以较长序列计 ≥75% 的连接用于聚类泄漏筛查，追踪 B32 训练集和 Phase 02B 的同家族旧参考。每个可评估簇选一条代表。本轮独立面板有 **4 个家族功
+projects/SDR/phase04d/05_transcripts/Report.md	16	行	# 任务 5｜争议转录本的双端读段复核
+projects/SDR/phase04d/Handoff.md	25	行	# Phase 04D｜复现交接 | `rna_sources.py` 用于恢复公开样本来源和续传下载。部分服务器在计划字节数之前关闭连接，所以本次实际压缩前缀长度因样本而异。精确重放应使用 `rna_input_sources.tsv`
+projects/SDR/phase04d/Phase04D_Report.md	16	行	# Phase 04D｜麦族 SDR 关键生物学问题验证 | **科研状态为 PARTIAL。** 六项任务均交付了计算与证据表。缺注释候选待独立转录或蛋白证实，SDR117E 的区段机制和断点仍需验证，SDR460A 的严格集仍为空，争议转录本的全长和翻译问题 | | 方法完整性 | 19,847 个查询×数据库组合触及 DIAMOND 上限；仅补跑这些组合。补跑后四核心家族双侧共线配对为 **2,487**，严格正交候选 **350**，暂定 **533**。 | | SDR460A 校准 | 冻结 B32 在本轮簇隔离小面板中覆盖 **4／4** 生化家族阳性，并排除 **15／15** 竞争和困难阴性。122 座均有 PF05368 GA 支持，兼容核心或 
+projects/SDR/phase04e/G05_G07_G04_Validation_Report.md	41	行	# G05、G07、G04 基因组与转录验证 | **状态 PARTIAL。** 从官方归档流式重取三个窗口，核验压缩基因组及 GFF3 的 SHA-256 与 Phase 01 验收清单一致。三个 1-based 闭区间序列哈希与 Phase 04 | 完整标准 SRA 通过 `vdb-validate` 后转成双端 FASTQ，两端读名配对、计数与 ENA 记录逐库一致，输出 SHA-256 已登记。全量逐对扫描使用正反链 19 nt 种子，保留任
+projects/SDR/phase04e/Handoff.md	37	行	# Phase 04E 交接 | **本轮科研状态 PARTIAL。** G05 与 G04 的 v1 缺注释位点在独立 Svevo Rel.2.0 中均存在正式高可信注释，两个核心竞争模型的剪接结构已分开。G04 的小穗短读段支持共 | **总状态：PARTIAL**。复现修复为 PASS。SDR460A 的架构漏检和阴性覆盖缺口已通过重新搜索证实。探索性规则缺少独立植物 NmrA 对照、独立 IFR/麦族 PIP 阳性和候选功能实验
+projects/SDR/phase04e/SDR117E_Breakpoint_Report.md	7	行	# SDR117E 4A/7A 断点复核 | **状态 PARTIAL。** 在同源群锚点的顺序中发现了可复核的 4 系／7 系切换。独立 Svevo Rel.2.0 将主要候选区间两侧的锚点分别定位在 Chr4A，多个谱系的边界一侧收敛在约 6
+projects/SDR/phase04e/SDR117E_Evolutionary_Report.md	40	行	# SDR117E 4A/7A 局部演化验证 | **状态 PARTIAL。** 普通小麦、硬粒小麦和野生二粒小麦各有一对可以定位到 4A 和 7A 的焦点对应座，独立 Svevo Rel.2.0 同时确认了两座。最简谱系解释是双拷贝的共存早于野生二
+projects/SDR/phase04e/SDR460A_Rule_Consistency_Report.md	63	行	# Phase 04E SDR460A 分类规则一致性审计 | **科研状态：PARTIAL**。已证实冻结 v0.3 的架构必要条件会系统性排除本面板中的已验证 IFR/PIP 蛋白。SDR460A 麦族严格集的归档计数保持为 0。麦族候选的底物、产物、活性和家 | ## 1. IFR/PIP 未通过 core/FAR 的原因 | 六条功能阳性均为 308–382 aa 的 UniProt 标准序列。六条的 B32 域位分数为 368.25–467.50 bit，模型覆盖 96.8%–99.0%。六条全部通过 PF05368 G | core/FAR 是完整 v0.3 严格规则的一项必要条件。六个已有功能证据的参照都在该条件失败，包括四个独立阳性，因而确认此门槛对本面板
+projects/SDR/phase05a/Phase05_Roadmap.md	100	行	# Phase 05 论文研究路线 | | 家族结构和序列特征有何差异？ | 比较 CDS/exon 组织、核心域/FAR 架构、同源比对位点与基序覆盖。调控输入通过后补充匹配背景中的顺式元件比较。 | | | 组织表达与功能注释是否支持分化？ | 仅在版本兼容且样本可解释的数据集内比较组织偏好、同源组表达及 GO／KO 注释。数据不足的谱系和注释富集保持 BLOCKED，酶活和底物继续未知。 | | - 05A 完成规划，05B 未启动，05C 尚未启动且正式率比较依赖合格 CDS 和配对，05D 的表达/GO/KEGG 主分析当前 **BLOCKED** 于兼容输入，顺式元件尚未启动，05E 正 | | 风险 | 多拷贝错配、装配碎片、饱和或低 dS、重组或基因转换、
+projects/SDR/phase05a/Phase05A_Handoff.md	20	行	# Phase 05A 交接 | 状态整合与规划 **COMPLETE**。SDR 科研整体 **PARTIAL**。论文主分析采用 316 个冻结严格座与 04D 搜索重放结果，04A 独立用于敏感性比较。公共组织表达、GO 和 K | 按原 strand/phase 还原外显子、编码区和翻译，保存每个模型的原始 ID、坐标、对账状态、FAR 域和架构证据。由相同 GFF3 提取 Ta/Td 染色体和亚基因组蛋白编码座分母。四座已包含 | 05C 可并行先登记 04D/04A 配对样本及版本，主要率分析以 05B 的序列和结构 QC 为输入。05D 可先查元数据和少量 ID，缺兼容定量或背景的分支保持 BLOCKED。旧 `phase0
+projects/SDR/phase05a/Phase05A_Validation.md	45	行	# Phase 05A 校验回执 | | 检查 | 命令（均通过 `& $py` 执行） | 实测 | | | 基础测试 | `-B -X utf8 -m unittest discover -s tests` | 19/19 通过，含 PyHMMER GA 原回归。下载重试的 timeout 提示来自测试 | | 03B-2.3 / 03C 回归 | `-B -X utf8 -m unittest discover -s projects/SDR/phase03c -p verify_phase.py -v | | 03B-2.3 / 03C 输出及输入 | `-B -X utf8 projects/SDR/phase03c/verify_phase.py --hash
+projects/SDR/phase05b/expansion/Phase05B_2A_Report.md	23	行	# Phase 05B-2A｜七种材料输入适配 | 适配 **COMPLETE**。Tu 先导未定位座在本轮按冻结身份进入 SDR119C，原 contig 与组装保持可追溯。
+projects/SDR/phase05b/expansion/Phase05B_2B_Report.md	30	行	# Phase 05B-2B｜316 座结构、域、基序和树输入 | 全部 316 个证据模型有与官方蛋白哈希一致的 GA 支持。142 个 SDR117E 全部通过冻结 FAR 双域条件，其余三个家族共 174 座全部通过冻结核心域条件。这些阈值参与了严格纳入，结果用
+projects/SDR/phase05b/expansion/Phase05B_2C_Report.md	35	行	# Phase 05B-2C｜分母、结构比较与科研图表
+projects/SDR/phase05b/expansion/Phase05B_Expansion_Report.md	17	行	# Phase 05B-2｜全量结构与染色体分析 | **计算交付 COMPLETE**。基准 `1c1ad1eaec78a26c3dfc8d5174250e6997533b53`。七种材料完成适配，316 座进入主表，覆盖 784 条官方转录本。四家族 | - 所有官方 CDS 精确重建，773 条蛋白翻译精确一致。116 条替代模型保留特殊或异常记录。316 个科学主模型均通过本轮密码子输入质控。
+projects/SDR/phase05b/expansion/Phase05B_Handoff.md	22	行	# Phase 05B-2 交接 | 3. **05C** 可将 316 条通过模型级 QC 的证据 CDS 与 04D 候选对连接，使用 04A 评估版本敏感。所有对按双侧覆盖、可比密码子、移码、缺省和状态单独筛选。技术合格的基因座数与
+projects/SDR/phase05b/expansion/Validation_Report.md	19	行	# Phase 05B-2 校验 | 2026-12-10 在 `1c1ad1eaec78a26c3dfc8d5174250e6997533b53` 执行。18 项新增测试通过，9 项 05B-1 归档回归通过，0 项失败。真实数据回归涵 | | 3 官方版本和源指纹 | 28 个官方压缩输入通过原 SHA-256；材料全部通过实际预验证 | | | 12 历史保护 | Git 基准范围内 Phase 01–04E、05A、05B-1、旧 phase05 和冻结队列均无改动。05B-1 原清单通过核验 |
+projects/SDR/phase05b/Phase05B_Final_Handoff.md	20	行	# Phase 05B 最终交接 | 05B-1 建立四个 SDR117E 焦点座的结构及建树蛋白对账。05B-2 完成 316 个严格座的 784 条官方模型、七种官方分母和严格 MSA 的结构基线。05B-3 扩展至 393 个核心暂 | - [393 座原始证据模型 ID](sensitivity/locus_features.tsv)、[逐座资格](sensitivity/analysis_eligibility.tsv)和[逐模型 | - SDR117E 的蛋白和 CDS 中位数在 S/P 皆最高。外显子数仍最高，差距对队列敏感。SDR368C 两队列外显子中位数均为 1。SDR117E 全员通过 FAR 双域的陈述适用于冻结严格集
+projects/SDR/phase05b/Phase05B_Pilot_Report.md	77	行	# Phase 05B-1 四座先导验证报告 | 2026-12-10。本地与远端 `main` 均为 `90df8011ac8fafd2773d911dbd69bc52beaa6f10`，父提交为 `9c2d2dbc600382853e8c0a14 | **28/28 个 SDR117E 焦点转录本**以及 **1/1 个 Tu 技术对照**均通过 CDS 精确匹配、phase 连续性、重建蛋白与官方蛋白精确匹配，以及官方 CDS 独立翻译比对。29 | 重建使用完整 CDS 片段，通过 `(-此前累计 CDS 长度) % 3` 校验后一段 phase。跨 exon 密码子的碱基随片段保留。翻译比较的归一化限末端一个星号，未修改碱基、GFF3 或 ph | | .1 |
+projects/SDR/phase05b/sensitivity/Phase05B_3_Report.md	48	行	# Phase 05B-3 队列与异构体结构敏感性 | **05B-3A COMPLETE，05B-3B COMPLETE。** 第 19 次提交 d71602ded4032b9f49efef71d8a3db7117632a8d 为基准。393 座主键唯一 | 77/77 座定位与冻结坐标一致。233/233 条转录本的基因组重建与官方 CDS 完全相同，230/233 条翻译与官方蛋白精确一致。108 条模型通过综合模型 QC，125 条需复核。新增 E  | 冻结严格原因重演与 03B-2 审计逐座一致。多标签计数为完整性未确认 60/77、兼容核心域或 FAR 架构未通过 39/77、家族证据不足 16/77、残基完整性警告 3/77、身份低于高可信门槛 | Tdi
+projects/SDR/phase05b/sensitivity/Validation_Report.md	19	行	# 05B-3 验收与复现 | 两分支均为 COMPLETE。共用座 316，增量座 77，增量官方转录本 233。冻结排除标签、E/R/T 角色、同版分母和两版同源组均逐项复核。 | 本目录复核 473 个输入及 8 组正式图，PNG 超过 300 dpi。每图均有 SVG、图数据和双语说明。实际新旧测试通过 35 项。逐版本和参数见[运行清单](run_manifest.json
+projects/SDR/phase05b/tree_sensitivity/Phase05B_4_Report.md	70	行	# Phase 05B-4 冻结证据异构体的树敏感性 | **05B-4A COMPLETE，05B-4B COMPLETE。** 以第 19 次提交为历史基准。03C 归档原序列、MSA、树和参考末端经过逐 tip 对账。SDR114C、SDR117E、S
+projects/SDR/phase05b/tree_sensitivity/Validation_Report.md	16	行	# 05B-4 验收与复现 | 两分支均为 COMPLETE。4 个只读归档场景和 10 个新建树场景通过叶集合、序列 SHA-256、固定模型、支持度参数及拓扑对账。两套掩蔽比对已使用逐列映射重建并复核。 | 本目录复核 51 个输入及 3 组正式图，PNG 超过 300 dpi。每图均有 SVG、图数据和双语说明。实际新旧测试通过 5 项。逐版本和参数见[运行清单](run_manifest.json)，
+projects/SDR/phase05c/full_analysis/Phase05C_2A_Report.md	15	行	# Phase 05C-2A 全量配对质控及进化速率
+projects/SDR/phase05c/full_analysis/Phase05C_2B_Report.md	7	行	# Phase 05C-2B 复制与拷贝检出 | 3939 条来源归并为 2946 个核查单元。179 个槽通过唯一目标、双侧证据、同号及互惠检出验证，其中 143 个严格检出，36 个仅暂定检出。261 个已搜索未检出的单元缺确证的互惠物理槽。候选
+projects/SDR/phase05c/full_analysis/Phase05C_2C_Report.md	16	行	# Phase 05C-2C 组级统计和敏感性
+projects/SDR/phase05c/full_analysis/Phase05C_2D_Report.md	5	行	# Phase 05C-2D 投稿材料
+projects/SDR/phase05c/full_analysis/Phase05C_Final_Handoff.md	11	行	# Phase 05C 最终交接
+projects/SDR/phase05c/full_analysis/Phase05C_Final_Report.md	7	行	# Phase 05C 总报告 | 基准 130dde651412cef44bc11e0190878c003ba927b0。05C-2A **COMPLETE**，05C-2B、05C-2C、05C-2D **COMPLETE**。历史 | 正式配对处理覆盖 2053 个模型合格座对。优先 A 有 288 对/19 组通过正式速率条件，B 层有 56 对。敏感性层分别交付。复制候选为 125 条边及 44 个局部连接簇，拷贝证据得到 17
+projects/SDR/phase05c/full_analysis/Validation_Report.md	19	行	# Phase 05C-2 验收与复现
+projects/SDR/phase05c/pilot/Phase05C_1A_Report.md	39	行	# Phase 05C-1A 配对证据整合 | **COMPLETE。** 第 20 次提交 841b60782436e04251279076e69dc25051db9d4f。从 04A/04D 的配对、复制、A/B/D 配对表重建 9720 条证 | | 核心暂定主表 | 座对 | 两端模型通过 | | 04D 严格主表有 1568 对且两端模型 QC 全部通过。04A 严格主表 1545 对均存在于 04D。04D 独有 23 对，3 个共有座对分类变化。
+projects/SDR/phase05c/pilot/Phase05C_1B_Report.md	34	行	# Phase 05C-1B 密码子比对先导 | **COMPLETE。** 24 个唯一座对在估算前固定，四家族样本数分别为 4, 10, 6, 4。目的性抽样覆盖跨种、Ta 三种亚基因组组合、硬粒小麦 A/B、串联、近端、两条片段、四个焦点关系、 | MAFFT v7.526 使用蛋白全局迭代比对、单线程。36/36 场景回译通过，缺口为 3 nt，去缺口 CDS 恢复原处理序列，翻译恢复同一官方蛋白。E 场景中 22 个达到 150 密码子及双端
+projects/SDR/phase05c/pilot/Phase05C_1C_Report.md	65	行	# Phase 05C-1C Ka/Ks 方法先导 | **COMPLETE。** 33 个比对场景（23 个 E、10 个异构体或共同比对场景）各运行 3 个方法，保存 99 个方法级结果。CODEML 共 99 次运行（含 0 次边界重试），按同一比对
+projects/SDR/phase05c/pilot/Phase05C_Handoff.md	9	行	# Phase 05C-2 交接
+projects/SDR/phase05c/pilot/Phase05C_Pilot_Report.md	9	行	# Phase 05C-1 先导总报告 | **05C-1A COMPLETE，05C-1B COMPLETE，05C-1C COMPLETE。** 本地与远端均以第 20 次提交 841b60782436e04251279076e69dc25
+projects/SDR/phase05c/pilot/Validation_Report.md	28	行	# Phase 05C-1 验收与复现 | 05C-1A、05C-1B 和 05C-1C 均通过验收。实际运行 11 项测试，覆盖冻结队列、版本差异、27 对专项、名单冻结、核对回译、过滤门槛、同义与非同义测试、完全相同 CDS、移码/内部终止
+projects/SDR/phase05d/expression/Phase05D_Entry_Report.md	17	行	# Phase 05D 数据可行性与启动 | 已启动 Ta 组织表达和功能参照的低成本入组。对 95 个 Ta 冻结严格座，从 WheatOmics 2.0 查询 Chinese Spring 的 PRJEB5314 paired atlas，9
+projects/SDR/phase05d/final_analysis/Phase05D_1_Report.md	16	行	# Phase 05D-1 组织与同源拷贝表达 | **Ta 图谱 COMPLETE。独立数据分支 PARTIAL。** 95 个冻结 Ta 严格座均取得 WheatOmics 往返别名，并得到 GrainGenes IWGSC 2024 年公开版本对 | PRJNA780107 提供 Chinese Spring 0、2、4、6、8、10 DAP 的 18 条运行记录。论文和补充资料目录的有限核查未找到全基因样本级定量矩阵，独立籽粒复核为 BLOCKE
+projects/SDR/phase05d/final_analysis/Phase05D_2_Report.md	7	行	# Phase 05D-2 注释 5′ 上游区与潜在调控基序 | **COMPLETE。** 七套官方基因组和注释生成 316 座×2 个窗口的区间及 QC。2 kb 窗口 30 座受邻近蛋白编码座裁剪、1 座受参考序列边界限制。5 座在两个窗口均被邻基因完全覆盖，
+projects/SDR/phase05d/final_analysis/Phase05D_3_Report.md	9	行	# Phase 05D-3 官方功能注释、富集与 FAR 构建体对账 | **注释和可验证背景的检验 COMPLETE。其他 KEGG 分支 BLOCKED。** 官方 Ensembl Plants 63 BioMart GO 覆盖 283/316 座，按 Ta、Td、Td | 七物种的 BioMart 基因清单与同版 GFF3 编码集完全对齐。用各 GO 域已有效注释的背景作单侧超几何检验，共 38,977 项，61 项通过各自检验族 BH 0.05。Tdic 的 BP 和 | Ta taes 与 Hv hvg 的 RefSeq 和项目组装对齐，并建立唯一 NCBI GeneID 往返对应。Ta 有 62/95 座带 KO、51/95 座带通路，Hv 有 33/41 座
+projects/SDR/phase05d/final_analysis/Phase05D_Final_Handoff.md	23	行	# Phase 05D 完成与 Phase 05E 交接 | - PRJNA780107 的独立籽粒重复级复核及实际 Svevo 的同版表达为 BLOCKED。Kronos 是单独的品系及组织证据，其两个焦点位点记录到冻结转录本级。 | 2. 直接复用已通过验收的流程、输入和冻结结果，避免无实质必要的重复验证。优先成熟方法，保持科研质控与实际证据可追溯。 | 4. 在达到合理质量要求后及时结束阶段。缺少显著差异或突破性结果时维持既定范围。非核心数据缺口按实际情况记录 PARTIAL 或 BLOCKED。
+projects/SDR/phase05d/final_analysis/Phase05D_Final_Report.md	20	行	# Phase 05D 最终报告 | **主体科研分析 COMPLETE，预定的有限数据缺口已登记。** 普通小麦表达、七物种注释上游区和候选元件、功能证据与可用背景下的正式富集，以及前人 FAR 功能构建体对账均完成。 | | 05D-1 | Ta 95/95 个座的映射与 1,425 个值通过。85 座至少一期 ≥1 TPM，15 个严格三元组有完整谱 | PRJNA780107 缺可直接复核的样本级矩阵。Kronos
+projects/SDR/phase05d/final_analysis/Validation_Report.md	25	行	# Phase 05D 验收与复现 | 95 个基因的同版资格、独立别名回执、源表的 1,425 个均值与 SD、全部 transformed 矩阵及表达零值验证通过。检测了并列峰、全零和缺失的统计边界。15 个三元组的可用表达份额之和逐时 | 审计七个同版官方编码背景、域内有效研究分母、各检验族最小概率与 BH 排序及 hit ID 数量。BLASTP 的 TaFAR4 唯一精确命中及 E/R/T 角色通过验收。八张图检查了英文标签、图源、
+projects/SDR/phase05e/figure_legends.md	31	行	# Figure legends
+projects/SDR/phase05e/layout/figure_legends_final.md	31	行	# Figure legends
+projects/SDR/phase05e/layout/Figure_Style_Guide.md	30	行	# Phase 05E-2 科研图件规范 | - 零是观测值。表格保留 NA、空值、REVIEW 和 BLOCKED。图 3C 仅对可由类别合计验证的空类别显示 0。树的结构空白、S4 比对边界外空白、S6 未映射端点与 S7 零方差灰行、S8 
+projects/SDR/phase05e/layout/figures/main/Figure_1.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/main/Figure_2.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/main/Figure_3.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/main/Figure_4.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/main/Figure_5.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S1.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S10.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S2.pdf	4	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S2A.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S2B.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S2C.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S2D.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S3.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S4.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S5.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S6.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S7.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S8.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/figures/supplementary/Figure_S9.pdf	1	页	图页结构
+projects/SDR/phase05e/layout/manuscript/manuscript_review.docx	229	段	SDR114C,SDR117E,SDR368C,TRIDC4AG058480
+projects/SDR/phase05e/layout/manuscript/manuscript_review.md	261	行	# Comparative genomics and molecular evolution of four short-chain dehydrogenase/reductase families  | All 15 strict three-edge Ta triads had complete profiles. All three copies shared a peak organ in ei | BioMart supplied GO associations for 283/316 loci, and all 316 evidence proteins had archived Pfam g
+projects/SDR/phase05e/layout/manuscript/manuscript_review.pdf	16	页	SDR114C,SDR117E,SDR368C,TRIDC4AG058480
+projects/SDR/phase05e/layout/Phase05E_2_Handoff.md	35	行	# Phase 05E-3 交接 | 3. 模拟同行评审时检查物种与单组装代表性的界限、家族分类与功能标签的证据依赖、表 S7 的种质及 ID 兼容性，以及完整组与表达三元组的不同定义。S8 和 S9 的校正族不能合并。保持原有 BLOC | 全量重建会重写本目录组版交付物及清单。需要 Windows 桌面 Word、项目已有 .venv/phase02、Codex Python 和 Node 运行时，以及 spreadsheets 技能的
+projects/SDR/phase05e/layout/Phase05E_2_Report.md	41	行	# Phase 05E-2 正式图件、补充材料与组版报告 | **COMPLETE · 2026-12-12** | S1–S9 沿用上一阶段九组来源，并补入序列、Newick、比对、分支支持表和未按 q 筛除的位点。共 131 个正式归档文件，另有工作簿精选字段和 2,350 个逐表字段记录。完整 TSV 或 TS | 原稿、原数据和 v0.3 冻结规则未改。实际修复染色体顶端截断、轴标密度、补图标题重叠、色标位图化和补充目录过疏。图件、逐页渲染、补表和复现检查均通过，详见验收记录。 | 本次按通用生命科学期刊双栏通宽设计。尚无目标期刊，版幅、参考文献体例及投稿附件规格待定。作者、机构、通讯作者、贡献、资助和利益冲突均待确认。PRJNA780107 独立复核和原生 Sv
+projects/SDR/phase05e/layout/supplement/Figures_S1-S10.pdf	13	页	图页结构
+projects/SDR/phase05e/layout/supplement/README.md	110	行	# Supplementary materials | The seven reference codes and releases are defined in Table 1. Join on assembly-qualified locus keys | Atlas TPM is a descriptive gene-level mean. Kronos values refer to two catalogued transcript entries
+projects/SDR/phase05e/layout/supplement/S1/04_SDR_Identification_Protocol_v0.3.md	12	行	# SDR 鉴定规程 v0.3 | **暂定规程，Phase 02C 状态 PARTIAL。** | 1. 读取通过 Phase 01 验收的蛋白、注释版本、ID 映射。先保留并搜索所有异构体。用多 Pfam GA、跨物种扩库 BLASTP、已校准家族 HMM 和 FAR 成对架构发现候选。将候选并集
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	398	行含表头	S1
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	37	行含表头	S2
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	139	行含表头	S3
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	45	行含表头	S4
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	29	行含表头	S5
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	58	行含表头	S6
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	9	行含表头	S7
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	456	行含表头	S8
+projects/SDR/phase05e/layout/supplement/Tables_S1-S9.xlsx	40	行含表头	S9
+projects/SDR/phase05e/layout/Validation_Report.md	34	行	# Phase 05E-2 验收记录 | 2026-12-12，结果为 COMPLETE。结论仅覆盖本次图件制作、补充材料与论文组版。历史科学证据的适用范围不变。 | |1|堆叠次序和每列总数一致。四行分别 111、142、45、18 座。按 106190、66545、62569、41449、39614、35825、34441 个编码座重新核算全部 28 格，保留两 | |2|逐点显示 E 的外显子、内含子、CDS 和蛋白。计数轴改为整数刻度。检查四个中位秩示例的转录本、Pfam 跨度与基序图例。|通过| | |3|77 条主染色体有 306 个位置，另列 Ta 3、Td 4、Tu 3 个未定位座。初版纵轴低于最长染色体，现延伸至 1000 Mb，标签交错。Ta 严格完整
+projects/SDR/phase05e/manuscript.md	192	行	# Comparative genomics and molecular evolution of four short-chain dehydrogenase/reductase families  | All 15 strict three-edge Ta triads had complete profiles. All three copies shared a peak organ in ei | BioMart supplied GO associations for 283/316 loci, and all 316 evidence proteins had archived Pfam g
+projects/SDR/phase05e/Phase05E_1_Handoff.md	22	行	# Phase 05E-1 交接 | **阶段状态 COMPLETE，可进入 Phase 05E-2。** 英文初稿见 [manuscript.md](manuscript.md)。科学问题、纳入规则、统计结果、解释及限制均已落实到主文或 | 4. 按 [科研陈述矩阵](claim_traceability.tsv) 审校摘要和讨论。整体科研边界继续以已有证据为准。断点、供体、祖先拷贝保留率和麦族候选生化功能均有未解条件。独立表达与未通过的
+projects/SDR/phase05e/Phase05E_1_Report.md	21	行	# Phase 05E-1 阶段报告 | **合稿阶段 COMPLETE。** 完成英文原创研究初稿，主线为麦族四个 SDR 家族的比较基因组学和分子进化。主稿含题目、摘要与关键词、引言、方法、七节结果、讨论、结论、数据和代码可用性、参考文献 | 正文 5 图以组成、结构、染色体与复制、编码进化与 4A/7A、表达为序。完整家族树、候选基序和功能注释进入补图，减少正文图面负担。交付 10 张补图的映射和 S1–S9 补表初稿。初稿引用的图件已有
+projects/SDR/phase05e/review/Editorial_Decision.md	13	行	# 模拟编辑决定
+projects/SDR/phase05e/review/Phase05E_3A_Handoff.md	21	行	# Phase 05E-3A 交接 | 本阶段在第 25 次提交 047c2016188162e8a37fbb077717c652a224d85e 上完成独立审查。当前交付是本地 review/ 目录，未提交，远端基准不包含本轮文件。未修改
+projects/SDR/phase05e/review/Phase05E_3A_Report.md	33	行	# Phase 05E-3A · 独立科学审查报告 | **审查状态为 COMPLETE。模拟编辑决定为大修后可进入投稿准备。** 建议进入 Phase 05E-3B，当前不直接投稿。状态只表示审查已完成。执行日期为 2026-12-12，时区为 Asia | 8. **证据缺口** 包括缺直接 B 谱系参照、基因路径与连续接头未定、模型校准样本有限、旧 FAR 成员表未得、非穷尽文献覆盖、表达重复及内源功能不足。原生 Svevo 表达和 PRJNA7801
+projects/SDR/phase05e/review/Reviewer_1_Comparative_Genomics.md	28	行	# 审稿人一 · 植物比较基因组学与分子进化
+projects/SDR/phase05e/review/Reviewer_2_Statistics_Reproducibility.md	48	行	# 审稿人二 · 生物信息学、统计与可复现性 | **S05** 95 个 ID 均有官方双向关系和旧译本匹配。提供方六例冲突含三例方向差及三例未定位命名差，未发现足够证据直接判错。按[剔除对照](checks/atlas_sensitivity.t
+projects/SDR/phase05e/review/Reviewer_3_Novelty_Literature.md	34	行	# 审稿人三 · 创新性、查新与功能解释
+projects/SDR/phase05e/review/Reviewer_4_Manuscript_Figures.md	50	行	# 审稿人四 · 英文论文与图件 | |Abstract，L7|有背景、数据与主结论，但多个嵌套分母抢占问题句。保留一个参考敏感性例子、一个局部关系结果、一个焦点推断，把其余速率流水移至表2。将 19 组明确为通过组。W01–02、S04
+projects/SDR/phase05e/review/Revision_Plan.md	21	行	# Phase 05E-3B 修订建议 | - **仅在扩大科学主张时** 才考虑独立祖源区块、供体与接头的针对性研究。当前不安排该分支，也不重启表达 BLOCKED 项，不改 v0.3、冻结 ID 或历史判定。
+projects/SDR/phase05e/review/Validation_Report.md	18	行	# Phase 05E-3A 验证记录 | **交付验证通过。** 结论只适用于独立审查的完整性、指定计算与证据可追踪性。模拟编辑意见仍为大修。 | 使用 [运行记录](run_manifest.json) 定位版本及命令。可只读执行 python -B -X utf8 projects/SDR/phase05e/review/scripts/se
+projects/SDR/phase05e/revision/figure_legends_final.md	31	行	# Figure legends
+projects/SDR/phase05e/revision/figures/main/Figure_1.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/main/Figure_2.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/main/Figure_3.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/main/Figure_4.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/main/Figure_5.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S1.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S10.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S2.pdf	4	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S2A.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S2B.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S2C.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S2D.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S3.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S4.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S5.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S6.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S7.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S8.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/figures/supplementary/Figure_S9.pdf	1	页	图页结构
+projects/SDR/phase05e/revision/manuscript/manuscript_revised.docx	257	段	SDR114C,SDR117E,SDR368C,TRIDC4AG058480,650,758,562,overlap with the published
+projects/SDR/phase05e/revision/manuscript/manuscript_revised.md	304	行	# Gene organization and model-dependent variation in four short-chain dehydrogenase/reductase famili
+projects/SDR/phase05e/revision/manuscript/manuscript_revised.pdf	17	页	SDR114C,SDR117E,SDR368C,TRIDC4AG058480,650,758,562,overlap with the published
+projects/SDR/phase05e/revision/Phase05E_3B_Handoff.md	28	行	# Phase 05E-3B 交接
+projects/SDR/phase05e/revision/Phase05E_3B_Report.md	41	行	# Phase 05E-3B 英文论文大修报告 | **COMPLETE。** 以第 26 次提交 4b1274f5015ec7d5e0c25594757f9f21b65897e7 为起点，生成本地修订版 05E-3B-local-r1。启动时本地 H | - 394 个优先对中有 288 个合格，来自 19 个保留组。历史候选支路 58 条有高 dS 标记，不能据两类截断后的比值推断选择强弱。157 个双域命中中 156 个通过双覆盖门。 | Word 和 17 页 PDF 均有两张正文表、五张嵌入主图及图注。实质更新图 3、4、S2B、S4、S6、S8、S9、S10。原始九组 131 项数据与工作簿保留原字节，另设 32 张 TSV 修订 | |级别|已修订解决|通过
+projects/SDR/phase05e/revision/references/bibliography.md	32	行	正文
+projects/SDR/phase05e/revision/references/README.md	15	行	# 文献核对记录
+projects/SDR/phase05e/revision/Response_to_Reviewers.md	353	行	# Phase 05E-3B 逐条审稿回复 | 感谢四个审查视角指出比较范围与解释问题。本回复针对内部模拟评审。L 指新版 Markdown 的 1 基行号。所有修订均保留历史统计来源。通过限定处理的条目只消除了对应文字或解释风险。原科学问题是否可 | **验收**　已明确限制并降级。通过。 | **验收**　已修订解决。通过。 | **验收**　已明确限制并降级。通过。 | **验收**　已修订解决。通过。 | **验收**　已修订解决。通过。 | **验收**　已修订解决。通过。 | **验收**　已修订解决。通过。 | **回复**　区分 157 个双域 GA 命中与 156 个双域通过覆盖门。列出 TRITD3Av1G001870.1 的 PF07993 覆盖 4
+projects/SDR/phase05e/revision/Scientific_Change_Log.md	153	行	# 科学修订记录 | 区分 157 个双域 GA 命中与 156 个双域通过覆盖门。列出 TRITD3Av1G001870.1 的 PF07993 覆盖 49.225%。 | 标注三个提交层级与本地修订版。两份独立检出各验证 842 项，二进制 191 项按原字节。文本和 PDF 各两次改动均拒绝，恢复后通过。
+projects/SDR/phase05e/revision/supplement/Figures_S1-S10.pdf	13	页	图页结构
+projects/SDR/phase05e/revision/supplement/README.md	112	行	# Supplementary materials | The seven reference codes and releases are defined in Table 1. Join on assembly-qualified locus keys | Atlas TPM is a descriptive gene-level mean. Kronos values refer to two catalogued transcript entries
+projects/SDR/phase05e/revision/supplement/revision/README.md	41	行	# Interpretation and crosswalks
+projects/SDR/phase05e/revision/supplement/S1/04_SDR_Identification_Protocol_v0.3.md	12	行	# SDR 鉴定规程 v0.3 | **暂定规程，Phase 02C 状态 PARTIAL。** | 1. 读取通过 Phase 01 验收的蛋白、注释版本、ID 映射。先保留并搜索所有异构体。用多 Pfam GA、跨物种扩库 BLASTP、已校准家族 HMM 和 FAR 成对架构发现候选。将候选并集
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	398	行含表头	S1
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	37	行含表头	S2
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	139	行含表头	S3
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	45	行含表头	S4
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	29	行含表头	S5
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	58	行含表头	S6
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	9	行含表头	S7
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	456	行含表头	S8
+projects/SDR/phase05e/revision/supplement/Tables_S1-S9.xlsx	40	行含表头	S9
+projects/SDR/phase05e/revision/Validation_Report.md	24	行	# Phase 05E-3B 验证报告 | **通过。** 仅指本地修订包及限定的科学核查。记录日期 2026-12-12，Asia/Shanghai。 | |core.autocrlf=false|842|191|113|检出错误|检出错误|通过，干净| | |core.autocrlf=true|842|191|252|检出错误|检出错误|通过，干净| | 以本地已通过原始 SHA-256 的 441 项布局输入、336 项布局交付及 65 项审查交付为参照。仅对白名单 UTF-8 文本把 CRLF 正规化为 LF。没有忽略空格、BOM、末尾空行或二进制
+projects/SDR/phase05e/supplement/README.md	164	行	# Supplementary materials draft | Atlas TPM is a descriptive gene-level mean. Kronos values refer to two catalogued transcript entries
+projects/SDR/phase05e/Validation_Report.md	20	行	# Phase 05E-1 验收报告
+projects/SDR/reports/Phase02_Handoff.md	17	行	# Phase 02 交接 | 状态 **PARTIAL**。范围为植物 SDR 参考资料和拟南芥、水稻方法基准。阶段结果见 [Phase02_SDR_Reference_Report.md](Phase02_SDR_Referen
+projects/SDR/reports/Phase02_SDR_Reference_Report.md	56	行	# Phase 02 SDR 参考数据库与方法基准 | 阶段状态 **PARTIAL**。原始历史家族及类型 HMM 未取得，独立验证范围和家族覆盖度不足，规则保持试验状态。
+README.md	302	行	# WheatFamily-Agent | Phase 01 为 **COMPLETE**，覆盖环境检查、官方数据发现、下载与续传、单文件校验、跨文件质控和目录构建。新任务先读 [项目上下文](PROJECT_CONTEXT.md) 与 [项目 | 当前为 **PARTIAL**。Phase 02 已建立历史清单、实验与阴性对照、Pfam 模型及按物种留出重建的探索性家族模型。v0.3 已冻结为后续计算口径，科研验证仍为暂定。正式开发基准使用本地 | 全异构体筛查与基因座整合已交付，科研验证为 **PARTIAL**。5,291 个候选座中 2,547 个暂定接纳，包含 316 个冻结严格座。严格集由 SDR114C、SDR117E、SDR119C | | 04A | P
+reports/Phase01_Genome_Data_Report.md	110	行	# Phase 01 基因组数据报告 | 状态 **COMPLETE**，生成于 2026-12-09 01:23 中国标准时间。 | - At 蛋白组，9698724 字节，官方 BSD 校验通过。[Arabidopsis_thaliana.TAIR10.pep.all.fa.gz](https://ftp.ebi.ac.uk/en | - At 基因组，36462703 字节，官方 BSD 校验通过。[Arabidopsis_thaliana.TAIR10.dna.toplevel.fa.gz](https://ftp.ebi.ac | - At CDS，14458892 字节，官方 BSD 校验通过。[Arabidopsis_thaliana.TAIR10.cds.
+reports/Phase01_Handoff.md	11	行	# Phase 01 交接 | 当前状态 **COMPLETE**，已校验 45 个核心文件。 | 下阶段应仅将目录中处于 `READY` 状态的物种作为已通过本阶段验收的输入。

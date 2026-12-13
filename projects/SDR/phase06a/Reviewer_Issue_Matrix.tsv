@@ -1,0 +1,15 @@
+编号	类型	段落与图表_3B行	问题	原有证据	当前缺陷	严重度	影响	所需新增证据	阶段	状态	验收条件	证据路径
+R01	假说	133–141、183 图4 S6	B谱系比较不足	麦族邻域和无根树	近缘首位共享且反向7D领先	高	限制供体	第二近缘及两侧树	06B	EXPLORATORY	定根与邻域同向或报告冲突	pilot/spel_reverse.tsv
+R02	必改	53、137、181、300 图4D	混用断点与区块	两锚及焦点起点	overlap指代错误，已有表直接标记该座	最高	改变重排论证和创新范围	补表S1、转录本与基因分列	06E	待改稿	正文图注及图分开标注，无重叠暗示	Chromosome_Ancestry_Audit.md
+R03	必改	25–29、195 图1–2 S1	选择偏差	七参考五族入围	域架构决定入选	高	限制代表性	全部标签流向及排除组合	06E	审计完成待写入	公开0严格和条件性结论	audits/selection.tsv
+R04	假说	29 图2 S1	B12校准	开发目标簇2	同簇泄漏与负例不足	高	限制灵敏度解释	簇隔离的保留面板	06C	PARTIAL	阈值预锁且报告独立簇区间	pilot/legacy_summary.tsv
+R05	必改	15、159–161、189 S9	Shi映射	41对41总数	图名有，登录号表未得	高	不可声称新增	原表和版本化序列	06B	BLOCKED	双向逐条含歧义和无匹配	prior_FAR_gene_crosswalk.tsv
+R06	必改	135、179 图4 S6	非独立抽样	同品系组装核对	共有祖源且独立材料不足	高	不支持定年和频率	独立四倍体与谱系分层	06B/D	PARTIAL	分开同材料与跨材料证据	Reference_Resource_Manifest.tsv
+R07	假说	7、图1 S1	表观缺失	放宽后出现六座	候选ORF缺跨版结构闭合	高	不能判丢失	独立CDS和转录连接	06C	EXPLORATORY	逐座闭合或列出冲突	pilot/ORF_check.tsv
+R08	假说	104、173 图3 S4	聚集成因	79边17簇	事后选族且共享簇	高	描述可保留	密度匹配及树协调	06D	EXPLORATORY	盲留出、去大簇与相邻拷贝验证	pilot/null.tsv
+R09	必改	49、129、141 S5	速率筛选	125至56	高dS偏排	高	只限可估子集	按家族和簇列流失	06E	已有边界须保留	不可外推全家族或用比值定祖源	../phase05e/revision/supplement/revision/rate_flow.tsv
+R10	假说	57、149、187 图5 S7	读段可分性	均值TPM	错配、多拷贝和版本	高	峰值不证分化	误分矩阵与样本表	06E	PARTIAL	模拟及重复通过才讨论差异	pilot/mappability.tsv
+R11	必改	151–159 S8–9	功能独立性	GO、KEGG、基序	同源传播及背景偏差	中	仅预测	独立对象匹配证据	06E	限定	分开构建体和内源功能	../phase05d/final_analysis/functional_annotation_evidence.tsv
+R12	增强	25–53 方法 S1	内部术语	阶段标签可回溯	主文阅读成本高	低	不变	术语映射	06F	DEFERRED	阶段号移补充，直称模型与队列	../phase05e/revision/manuscript/manuscript_revised.md
+R13	增强	296–304 图3–5	主图组织	结构、树、侧翼已绘	区块、误差和零模型不突出	中	图4D需同步更正	原坐标及比较视图	06F	DEFERRED	标来源、尺度、机会分母及不确定性	audits/manuscript_sentences.tsv
+R14	必改	15、181、195 图4	原创性	有易位和FAR引文	S1已列同一转录本，2026有跨材料证据	最高	撤回首报暗示	逐座增量对照	06B/F	PARTIAL	区分已知、复核、可检验增量	Novelty_Audit.md

@@ -1,0 +1,3 @@
+执行 .venv\phase02\blast\ncbi-blast-2.17.0+\bin\tblastn.exe -query projects\SDR\phase06a\cache\refs.faa -subject projects\SDR\phase06a\cache\windows.fa -outfmt "6 qseqid sseqid pident length mismatch gaps qstart qend sstart send evalue bitscore qlen slen qseq sseq" -evalue 1e-5 -max_target_seqs 200000 -seg no
+执行 .venv\phase02\blast\ncbi-blast-2.17.0+\bin\blastp.exe -query projects\SDR\phase06a\cache\old.faa -subject projects\SDR\phase06a\cache\nt.faa -outfmt "6 qseqid sseqid pident length mismatch gaps qstart qend sstart send evalue bitscore qlen slen qseq sseq" -evalue 1e-5 -max_target_seqs 200000 -seg no
+旧座 投影 模型 参照 38 36 87 33
