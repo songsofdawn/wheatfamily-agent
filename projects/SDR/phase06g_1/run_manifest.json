@@ -1,0 +1,33 @@
+{
+  "stage": "phase06g_1",
+  "review_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "baseline": "53dc64ddb6453b56cf5e9e700f4c0914b27efcef",
+  "versions": {
+    "numpy": "2.5.5",
+    "biopython": "1.88",
+    "matplotlib": "3.11.2",
+    "pypdf": "7.3.1",
+    "openpyxl": "3.1.5",
+    "pillow": "13.0.0",
+    "python": "3.13.13",
+    "os": "Windows-11-10.0.26200-SP0",
+    "git": "git version 2.55.0.windows.2",
+    "Word": "16.0",
+    "PowerShell": "7.6.9",
+    "node": "v24.22.1",
+    "artifact_tool": "2.8.106",
+    "requests": "2.33.1",
+    "system_python": "3.13.13",
+    "documents_python": "3.12.14",
+    "python_docx": "1.2.0",
+    "poppler": "pdftoppm version 26.11.0"
+  },
+  "commands": [
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06g_1/review.py",
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06g_1/space.py",
+    ".venv/phase02/Scripts/python.exe -B -X utf8 projects/SDR/phase06g_1/biology.py"
+  ],
+  "log": "逐项反驳并回读 F 文件。先前叶集合误含非焦点叶，以 focal 选取；工作表改为逐行读取。重核 375806 个位置、32 个主检验、82 个敏感性结果、36 个区块区间、8 处分裂和 6 座通过。",
+  "historical_dates": "沿用各来源原始记录"
+}
