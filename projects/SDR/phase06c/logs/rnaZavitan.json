@@ -1,0 +1,8 @@
+{
+ "name": "rnaZavitan",
+ "url": "https://www.ebi.ac.uk/ena/portal/api/search?result=read_run&query=sample_title%3D%22%2AZavitan%2A%22+AND+library_source%3D%22TRANSCRIPTOMIC%22&fields=study_accession%2Csample_accession%2Crun_accession%2Csample_title%2Cexperiment_title%2Clibrary_strategy%2Clibrary_layout%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_bytes&format=tsv&limit=0",
+ "limit": 6000000,
+ "time": "2026-12-13 12:25:33 +0800",
+ "result": "请求异常",
+ "error": "HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Max retries exceeded with url: /ena/portal/api/search?result=read_run&query=sample_title%3D%22%2AZavitan%2A%22+AND+library_source%3D%22TRANSCRIPTOMIC%22&fields=study_accession%2Csample_accession%2Crun_accession%2Csample_title%2Cexperiment_title%2Clibrary_strategy%2Clibrary_layout%2Cbase_count%2Cread_count%2Cfastq_ftp%2Cfastq_bytes&format=tsv&limit=0 (Caused by SSLError(SSLError(1, '[SSL] record layer failure (_ssl.c:2658)')))"
+}

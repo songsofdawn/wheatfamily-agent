@@ -1,0 +1,92 @@
+{
+  "expanded_positive": [
+    [
+      "makeblastdb.exe",
+      "-in",
+      "proteome.fasta",
+      "-dbtype",
+      "prot",
+      "-out",
+      "protein_db"
+    ],
+    [
+      "blastp.exe",
+      "-task",
+      "blastp",
+      "-query",
+      "blast_queries.fasta",
+      "-db",
+      "protein_db",
+      "-evalue",
+      "0.001",
+      "-num_threads",
+      "4",
+      "-max_target_seqs",
+      "27",
+      "-outfmt",
+      "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+      "-out",
+      "blast.raw.tsv"
+    ]
+  ],
+  "v03_negative": [
+    [
+      "makeblastdb.exe",
+      "-in",
+      "proteome.fasta",
+      "-dbtype",
+      "prot",
+      "-out",
+      "protein_db"
+    ],
+    [
+      "blastp.exe",
+      "-task",
+      "blastp",
+      "-query",
+      "blast_queries.fasta",
+      "-db",
+      "protein_db",
+      "-evalue",
+      "0.001",
+      "-num_threads",
+      "4",
+      "-max_target_seqs",
+      "27",
+      "-outfmt",
+      "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+      "-out",
+      "blast.raw.tsv"
+    ]
+  ],
+  "supplemental_negative": [
+    [
+      "makeblastdb.exe",
+      "-in",
+      "proteome.fasta",
+      "-dbtype",
+      "prot",
+      "-out",
+      "protein_db"
+    ],
+    [
+      "blastp.exe",
+      "-task",
+      "blastp",
+      "-query",
+      "blast_queries.fasta",
+      "-db",
+      "protein_db",
+      "-evalue",
+      "0.001",
+      "-num_threads",
+      "4",
+      "-max_target_seqs",
+      "27",
+      "-outfmt",
+      "6 qseqid sseqid pident length qlen slen qstart qend sstart send evalue bitscore",
+      "-out",
+      "blast.raw.tsv"
+    ]
+  ]
+}
