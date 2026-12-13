@@ -1,0 +1,2 @@
+from external import *
+run([(x,'https://www.ebi.ac.uk/europepmc/webservices/rest/'+x+'/fullTextXML',2000000) for x in ['PMC13746720','PMC3541173','PMC9073319']]+[('ncbiGene','https://www.ncbi.nlm.nih.gov/gene/123185719',1800000),('jaggerInfo','https://ftp.ensemblgenomes.ebi.ac.uk/pub/plants/release-63/gff3/triticum_aestivum_jagger/',120000)]+[ep(i+9,t) for i,t in enumerate(['"salutaridine reductase" AND (barley OR wheat OR Triticeae)','"LOC123185719"','"TraesCS2A03G0903600"','"TraesCS2A03G0903700"','"TraesCS2A03G0903900"','"TraesCS2A03G0904000"'])])

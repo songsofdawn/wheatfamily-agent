@@ -1,0 +1,104 @@
+.venv\phase02\iqtree2\iqtree-2.4.0-Windows\bin\iqtree2.exe -s projects\SDR\phase06d\trees\win1.faa -pre projects\SDR\phase06d\trees\win1 -m MFP -mset LG,WAG,JTT -mrate E,G -nt 2 -seed 60611429 -redo -fast --keep-ident
+IQ-TREE multicore version 2.4.0 for Windows 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    wyz (AVX512, FMA3, 31 GB RAM)
+Command: .venv\phase02\iqtree2\iqtree-2.4.0-Windows\bin\iqtree2.exe -s projects\SDR\phase06d\trees\win1.faa -pre projects\SDR\phase06d\trees\win1 -m MFP -mset LG,WAG,JTT -mrate E,G -nt 2 -seed 60611429 -redo -fast --keep-ident
+Seed:    60611429 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 19:30:54 2026
+Kernel:  AVX+FMA - 2 threads (16 CPU cores detected)
+
+Reading alignment file projects\SDR\phase06d\trees\win1.faa ... Fasta format detected
+Reading fasta file: done in 0.0001717 secs
+Alignment most likely contains protein sequences
+Alignment has 78 sequences with 102 columns, 99 distinct patterns
+88 parsimony-informative, 6 singleton sites, 8 constant sites
+Analyzing sequences: done in 8.80007e-006 secs
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.00 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.00)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.00)
+1. Initial log-likelihood: -2777.60
+Optimal log-likelihood: -2777.59
+Proportion of invariable sites: 0.04
+Gamma shape alpha: 1.78
+Parameters optimization took 1 rounds (0.01 sec)
+Time for fast ML tree search: 0.20 seconds
+
+NOTE: ModelFinder requires 5 MB RAM!
+ModelFinder will test up to 12 protein models (sample size: 102 epsilon: 0.10) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            2833.483     153 5972.966     53096.966    6374.587
+  2  LG+G4         2778.441     154 5864.882     53604.882    6269.128
+  3  LG+F          2836.252     172 6016.503     65528.503    6467.999
+  4  LG+F+G4       2784.843     173 5915.687     66119.687    6369.807
+  5  WAG           2818.697     153 5943.393     53067.393    6345.014
+  6  WAG+G4        2774.052     154 5856.104     53596.104    6260.350
+  7  WAG+F         2826.051     172 5996.102     65508.102    6447.597
+  8  WAG+F+G4      2782.545     173 5911.091     66115.091    6365.211
+  9  JTT           2809.785     153 5925.571     53049.571    6327.192
+ 10  JTT+G4        2756.230     154 5820.459     53560.459    6224.705
+ 11  JTT+F         2812.330     172 5968.660     65480.660    6420.155
+ 12  JTT+F+G4      2760.834     173 5867.668     66071.668    6321.788
+Akaike Information Criterion:           JTT+G4
+Corrected Akaike Information Criterion: JTT
+Bayesian Information Criterion:         JTT+G4
+Best-fit model: JTT+G4 chosen according to BIC
+
+All model information printed to projects\SDR\phase06d\trees\win1.model.gz
+CPU time for ModelFinder: 0.844 seconds (0h:0m:0s)
+Wall-clock time for ModelFinder: 0.482 seconds (0h:0m:0s)
+
+NOTE: 5 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.500)
+1. Initial log-likelihood: -2756.812
+Optimal log-likelihood: -2756.243
+Gamma shape alpha: 1.535
+Parameters optimization took 1 rounds (0.014 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.108587 secs using 172.7% CPU
+Computing ML distances took 0.108701 sec (of wall-clock time) 0.187500 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0001433 secs
+Computing RapidNJ tree took 0.000425 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -2814.472
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+
+Do NNI search on 2 best initial trees
+BETTER TREE FOUND at iteration 1: -2756.229
+Finish initializing candidate tree set (4)
+Current best tree score: -2756.229 / CPU time: 0.188
+Number of iterations: 2
+TREE SEARCH COMPLETED AFTER 2 ITERATIONS / Time: 0h:0m:0s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.050)
+1. Initial log-likelihood: -2756.229
+Optimal log-likelihood: -2756.228
+Gamma shape alpha: 1.529
+Parameters optimization took 1 rounds (0.014 sec)
+BEST SCORE FOUND : -2756.228
+Total tree length: 6.590
+
+Total number of iterations: 2
+CPU time used for tree search: 0.375 sec (0h:0m:0s)
+Wall-clock time used for tree search: 0.188 sec (0h:0m:0s)
+Total CPU time used: 1.594 sec (0h:0m:1s)
+Total wall-clock time used: 0.874 sec (0h:0m:0s)
+
+Analysis results written to: 
+  IQ-TREE report:                projects\SDR\phase06d\trees\win1.iqtree
+  Maximum-likelihood tree:       projects\SDR\phase06d\trees\win1.treefile
+  Likelihood distances:          projects\SDR\phase06d\trees\win1.mldist
+  Screen log file:               projects\SDR\phase06d\trees\win1.log
+
+Date and Time: Sun Dec 13 19:30:55 2026

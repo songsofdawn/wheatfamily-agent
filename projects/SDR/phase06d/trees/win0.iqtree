@@ -1,0 +1,310 @@
+IQ-TREE 2.4.0 built Feb  7 2025
+
+Input file name: projects\SDR\phase06d\trees\win0.faa
+Type of analysis: ModelFinder + tree reconstruction
+Random seed number: 60611429
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+To cite ModelFinder please use: 
+
+Subha Kalyaanamoorthy, Bui Quang Minh, Thomas KF Wong, Arndt von Haeseler,
+and Lars S Jermiin (2017) ModelFinder: Fast model selection for
+accurate phylogenetic estimates. Nature Methods, 14:587–589.
+https://doi.org/10.1038/nmeth.4285
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 78 sequences with 102 amino-acid sites
+Number of constant sites: 16 (= 15.6863% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 16 (= 15.6863% of all sites)
+Number of parsimony informative sites: 80
+Number of distinct site patterns: 96
+
+ModelFinder
+-----------
+
+Best-fit model according to BIC: JTT+G4
+
+List of models sorted by BIC scores: 
+
+Model                  LogL         AIC      w-AIC        AICc     w-AICc         BIC      w-BIC
+JTT+G4            -2440.582    5189.165 +        1   52929.165 - 1.36e-100    5593.410 +        1
+WAG+G4            -2462.071    5232.142 - 4.65e-010   52972.142 - 6.34e-110    5636.388 - 4.65e-010
+LG+G4             -2474.129    5256.258 - 2.7e-015   52996.258 - 3.68e-115    5660.504 - 2.7e-015
+JTT+F+G4          -2436.072    5218.143 - 5.1e-007   65422.143 -        0    5672.264 - 7.54e-018
+WAG+F+G4          -2451.200    5248.399 - 1.37e-013   65452.399 -        0    5702.520 - 2.03e-024
+LG+F+G4           -2462.063    5270.127 - 2.63e-018   65474.127 -        0    5724.247 - 3.88e-029
+JTT               -2519.633    5345.267 - 1.27e-034   52469.267 +        1    5746.888 - 4.71e-034
+WAG               -2537.990    5381.980 - 1.35e-042   52505.980 - 1.07e-008    5783.601 - 5.02e-042
+LG                -2558.865    5423.729 - 1.16e-051   52547.729 - 9.17e-018    5825.350 - 4.31e-051
+JTT+F             -2515.684    5375.368 - 3.68e-041   64887.368 -        0    5826.863 - 2.02e-051
+WAG+F             -2526.346    5396.693 - 8.63e-046   64908.693 -        0    5848.188 - 4.74e-056
+LG+F              -2546.231    5436.461 -   2e-054   64948.461 -        0    5887.957 - 1.1e-064
+
+AIC, w-AIC   : Akaike information criterion scores and weights.
+AICc, w-AICc : Corrected AIC scores and weights.
+BIC, w-BIC   : Bayesian information criterion scores and weights.
+
+Plus signs denote the 95% confidence sets.
+Minus signs denote significant exclusion.
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+G4
+
+State frequencies: (model)
+
+Model of rate heterogeneity: Gamma with 4 categories
+Gamma shape alpha: 0.9951
+
+ Category  Relative_rate  Proportion
+  1         0.1360         0.2500
+  2         0.4753         0.2500
+  3         0.9992         0.2500
+  4         2.3896         0.2500
+Relative rates are computed as MEAN of the portion of the Gamma distribution falling in the category.
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -2437.4393 (s.e. 170.8360)
+Unconstrained log-likelihood (without tree): -461.5199
+Number of free parameters (#branches + #model parameters): 154
+Akaike information criterion (AIC) score: 5182.8786
+Corrected Akaike information criterion (AICc) score: 52922.8786
+Bayesian information criterion (BIC) score: 5587.1244
+
+**************************** WARNING ****************************
+Number of parameters (K, model parameters and branch lengths): 154
+Sample size (n, alignment length): 102
+
+Given that K>=n, the parameter estimates might be inaccurate.
+Thus, phylogenetic estimates should be interpreted with caution.
+
+Ideally, it is desirable that n >> K. When selecting optimal models,
+1. use AIC or BIC if n > 40K;
+2. use AICc or BIC if 40K >= n > K;
+3. be extremely cautious if n <= K
+
+To improve the situation (3), consider the following options:
+  1. Increase the sample size (n)
+  2. Decrease the number of parameters (K) to be estimated. If
+     possible:
+     a. Remove the least important sequences from the alignment
+     b. Specify some of the parameter values for the substitution
+        model (e.g., the nucleotide or amino acid frequencies)
+     c. Specify some of the parameter values for the rates-across-
+        sites model (e.g., the shape parameter for the discrete
+        Gamma distribution, the proportion of invariable sites, or
+        the rates of change for different rate categories under
+        the FreeRate model)
+
+Reference:
+Burnham KR, Anderson DR (2002). Model Selection and Multimodel
+Inference: A Practical Information-Theoretic Approach. Springer,
+New York.
+************************ END OF WARNING ***********************
+
+Total tree length (sum of branch lengths): 5.0557
+Sum of internal branch lengths: 3.6308 (71.8172% of tree length)
+
+WARNING: 27 near-zero internal branches (<0.0098) should be treated with caution
+         Such branches are denoted by '**' in the figure below
+
+NOTE: Tree is UNROOTED although outgroup taxon 'T001' is drawn at root
+
++**T001
+|
+|                                                                       +--T002
+|                                            +--------------------------|
+|                                            |                          |                 +--T008
+|                                            |                          |              +**|
+|                                            |                          |              |  +--T056
+|                                            |                          |           +--|
+|                                            |                          |           |  +**T039
+|                                            |                          |        +--|
+|                                            |                          |        |  |  +**T030
+|                                            |                          |        |  +**|
+|                                            |                          |        |     +**T047
+|                                            |                          |     +**|
+|                                            |                          |     |  +--T072
+|                                            |                          |  +--|
+|                                            |                          |  |  +--T016
+|                                            |                          +**|
+|                                            |                             +**T065
+|                                      +-----|
+|                                      |     |     +**T005
+|                                      |     |  +--|
+|                                      |     |  |  +**T069
+|                                      |     +--|
+|                                      |        |           +--T013
+|                                      |        |        +--|
+|                                      |        |        |  |  +--T036
+|                                      |        |        |  +--|
+|                                      |        |        |     +**T053
+|                                      |        |     +**|
+|                                      |        |     |  +--T022
+|                                      |        |  +--|
+|                                      |        |  |  |  +**T044
+|                                      |        |  |  +--|
+|                                      |        |  |     +**T062
+|                                      |        +--|
+|                                      |           +--T014
+|                                   +--|
+|                                   |  |               +**T004
+|                                   |  |            +--|
+|                                   |  |            |  +**T068
+|                                   |  |         +--|
+|                                   |  |         |  |  +**T051
+|                                   |  |         |  +--|
+|                                   |  |         |     +**T077
+|                                   |  |      +--|
+|                                   |  |      |  |  +----T010
+|                                   |  |      |  +--|
+|                                   |  |      |     |     +--T020
+|                                   |  |      |     |  +**|
+|                                   |  |      |     |  |  +--T060
+|                                   |  |      |     +--|
+|                                   |  |      |        |     +**T033
+|                                   |  |      |        |  +--|
+|                                   |  |      |        |  |  |  +**T050
+|                                   |  |      |        |  |  +**|
+|                                   |  |      |        |  |     +--T075
+|                                   |  |      |        +--|
+|                                   |  |      |           +--T067
+|                                   |  |   +--|
+|                                   |  |   |  |        +--T011
+|                                   |  |   |  |     +--|
+|                                   |  |   |  |     |  |  +**T025
+|                                   |  |   |  |     |  +--|
+|                                   |  |   |  |     |     |     +**T032
+|                                   |  |   |  |     |     |  +**|
+|                                   |  |   |  |     |     |  |  +**T074
+|                                   |  |   |  |     |     +**|
+|                                   |  |   |  |     |        +**T049
+|                                   |  |   |  |  +--|
+|                                   |  |   |  |  |  +--T019
+|                                   |  |   |  +--|
+|                                   |  |   |     |  +**T041
+|                                   |  |   |     +--|
+|                                   |  |   |        +**T058
+|                                   |  +---|
+|                                   |      |     +--T018
+|                                   |      +-----|
+|                                   |            |  +**T042
+|                                   |            +--|
+|                                   |               +**T059
+|                    +--------------|
+|                    |              |            +**T003
+|                    |              |         +--|
+|                    |              |         |  +**T066
+|                    |              |  +------|
+|                    |              |  |      |     +--T012
+|                    |              |  |      |  +**|
+|                    |              |  |      |  |  |  +--T017
+|                    |              |  |      |  |  +--|
+|                    |              |  |      |  |     |     +**T024
+|                    |              |  |      |  |     |  +**|
+|                    |              |  |      |  |     |  |  |  +**T031
+|                    |              |  |      |  |     |  |  +**|
+|                    |              |  |      |  |     |  |     +**T048
+|                    |              |  |      |  |     +--|
+|                    |              |  |      |  |        +**T073
+|                    |              |  |      +**|
+|                    |              |  |         |  +**T027
+|                    |              |  |         +--|
+|                    |              |  |            |  +**T040
+|                    |              |  |            +**|
+|                    |              |  |               +**T057
+|                    |              +--|
+|                    |                 |              +--T009
+|                    |                 |           +**|
+|                    |                 |           |  |     +**T035
+|                    |                 |           |  |  +**|
+|                    |                 |           |  |  |  +**T052
+|                    |                 |           |  +--|
+|                    |                 |           |     +--T078
+|                    |                 |        +--|
+|                    |                 |        |  |     +--T034
+|                    |                 |        |  |  +--|
+|                    |                 |        |  |  |  +**T076
+|                    |                 |        |  +**|
+|                    |                 |        |     |  +**T043
+|                    |                 |        |     +--|
+|                    |                 |        |        +**T061
+|                    |                 +--------|
+|                    |                          +**T021
+|                 +--|
+|                 |  |          +--T007
+|                 |  +----------|
+|                 |             |        +**T029
+|                 |             |     +--|
+|                 |             |     |  |  +**T046
+|                 |             |     |  +**|
+|                 |             |     |     +**T071
+|                 |             |  +**|
+|                 |             |  |  |  +**T038
+|                 |             |  |  +--|
+|                 |             |  |     +**T055
+|                 |             +--|
+|                 |                +**T064
+|              +**|
+|              |  +--T054
+|           +**|
+|           |  +--T026
+|        +**|
+|        |  |  +**T015
+|        |  +**|
+|        |     +--T037
+|     +**|
+|     |  +--T006
+|  +**|
+|  |  +**T070
++--|
+|  |     +**T023
+|  |  +**|
+|  |  |  +**T045
+|  +**|
+|     +**T028
+|
++**T063
+
+Tree in newick format:
+
+(T001:0.0000010000,(((((((((((T002:0.0099186285,((((((T008:0.0204115195,T056:0.0101358890):0.0000021261,T039:0.0000022092):0.0102704235,(T030:0.0000022092,T047:0.0000022092):0.0000022096):0.0557971717,T072:0.0201671907):0.0000020184,T016:0.0310203808):0.0099798689,T065:0.0000022092):0.0000023791):0.7675769527,((T005:0.0000010000,T069:0.0000010000):0.0258499975,((((T013:0.0242147871,(T036:0.0123134418,T053:0.0000020916):0.0645916371):0.0323604490,T022:0.0471276446):0.0000028420,(T044:0.0000010000,T062:0.0000010000):0.0348184577):0.0384099957,T014:0.0420141942):0.0124754525):0.0537576127):0.1810393317,(((((T004:0.0000010000,T068:0.0000010000):0.0166321752,(T051:0.0000010000,T077:0.0000010000):0.0171086786):0.0189427353,(T010:0.1484174578,((T020:0.0113328790,T060:0.0631791656):0.0088768963,((T033:0.0000022092,(T050:0.0000025517,T075:0.0101951674):0.0000022092):0.0538073950,T067:0.0103266973):0.0526652613):0.0098814835):0.0122840020):0.1078833344,(((T011:0.0486136947,(T025:0.0000022092,((T032:0.0000029113,T074:0.0000022092):0.0000020086,T049:0.0000022092):0.0000020677):0.0891722309):0.0227413626,T019:0.0453622622):0.0321043207,(T041:0.0000025755,T058:0.0000022092):0.0356851178):0.0924489127):0.0771670717,(T018:0.0135698669,(T042:0.0000010000,T059:0.0000010000):0.0320428614):0.1918749374):0.1395572799):0.0524977657,(((T003:0.0095285950,T066:0.0000022092):0.0271948978,((T012:0.0919015047,(T017:0.0274126402,((T024:0.0000022092,(T031:0.0000010000,T048:0.0000010000):0.0094426160):0.0000022511,T073:0.0094561161):0.0139549300):0.0120193706):0.0070607584,(T027:0.0000022092,(T040:0.0000010000,T057:0.0000010000):0.0097743216):0.0427161161):0.0022017646):0.2060191482,(((T009:0.0513187905,((T035:0.0000010000,T052:0.0000010000):0.0000025040,T078:0.0099845863):0.0516121204):0.0000021484,((T034:0.0100947102,T076:0.0000028110):0.0305415483,(T043:0.0000010000,T061:0.0000010000):0.0100856807):0.0000024601):0.0099578872,T021:0.0000022011):0.2540820930):0.0149408451):0.4317159229,(T007:0.0845409080,(((T029:0.0000022220,(T046:0.0000028526,T071:0.0000028160):0.0000025946):0.0295695284,(T038:0.0000010000,T055:0.0000010000):0.0194632130):0.0097419385,T064:0.0000021823):0.0196328566):0.3175277349):0.1028094844,T054:0.0509482396):0.0097436185,T026:0.0248021102):0.0000026150,(T015:0.0094719212,T037:0.0192405874):0.0000023611):0.0000021542,T006:0.0487239599):0.0094794646,T070:0.0000029989):0.0000021622,((T023:0.0000010000,T045:0.0000010000):0.0000022092,T028:0.0000010000):0.0094276654):0.0287743287,T063:0.0000010000);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t projects\SDR\phase06d\trees\win0.treefile -m "JTT+G4{0.995091}" --length 102
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s projects\SDR\phase06d\trees\win0.faa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s projects\SDR\phase06d\trees\win0.faa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Sun Dec 13 19:30:54 2026
+Total CPU time used: 1.48438 seconds (0h:0m:1s)
+Total wall-clock time used: 0.813103 seconds (0h:0m:0s)
+

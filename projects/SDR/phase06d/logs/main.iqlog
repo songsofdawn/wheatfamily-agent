@@ -1,0 +1,228 @@
+.venv\phase02\iqtree2\iqtree-2.4.0-Windows\bin\iqtree2.exe -s projects\SDR\phase06d\trees\main.faa -pre projects\SDR\phase06d\trees\main -m MFP -mset LG,WAG,JTT -mrate E,G -nt 2 -seed 60611429 -redo -B 1000 --keep-ident
+IQ-TREE multicore version 2.4.0 for Windows 64-bit built Feb  7 2025
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    wyz (AVX512, FMA3, 31 GB RAM)
+Command: .venv\phase02\iqtree2\iqtree-2.4.0-Windows\bin\iqtree2.exe -s projects\SDR\phase06d\trees\main.faa -pre projects\SDR\phase06d\trees\main -m MFP -mset LG,WAG,JTT -mrate E,G -nt 2 -seed 60611429 -redo -B 1000 --keep-ident
+Seed:    60611429 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Sun Dec 13 19:30:38 2026
+Kernel:  AVX+FMA - 2 threads (16 CPU cores detected)
+
+Reading alignment file projects\SDR\phase06d\trees\main.faa ... Fasta format detected
+Reading fasta file: done in 0.0003698 secs
+Alignment most likely contains protein sequences
+Alignment has 78 sequences with 306 columns, 292 distinct patterns
+253 parsimony-informative, 13 singleton sites, 40 constant sites
+      Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 4.17e-005 secs
+   1  T001    0.00%    passed     99.09%
+   2  T002    8.82%    passed     46.13%
+   3  T003    0.00%    passed     99.16%
+   4  T004    0.00%    passed     94.50%
+   5  T005    0.00%    passed     93.92%
+   6  T006    0.00%    passed     93.44%
+   7  T007    0.00%    passed     36.77%
+   8  T008    8.82%    passed     50.98%
+   9  T009    0.00%    passed     98.89%
+  10  T010    0.00%    passed     99.37%
+  11  T011    0.33%    passed     99.65%
+  12  T012    0.00%    passed     82.84%
+  13  T013    0.00%    passed     99.34%
+  14  T014   31.70%    passed     85.32%
+  15  T015    0.00%    passed     99.15%
+  16  T016    8.82%    passed     58.04%
+  17  T017    0.00%    passed     96.17%
+  18  T018    0.98%    passed     90.38%
+  19  T019    0.33%    passed     99.76%
+  20  T020    0.33%    passed     99.83%
+  21  T021    0.33%    passed     95.91%
+  22  T022    0.00%    passed     91.62%
+  23  T023    0.00%    passed     97.96%
+  24  T024    0.33%    passed     98.29%
+  25  T025    0.33%    passed     99.92%
+  26  T026    3.59%    passed     95.92%
+  27  T027    0.00%    passed     97.89%
+  28  T028    0.00%    passed     97.96%
+  29  T029    1.63%    passed     63.28%
+  30  T030    9.15%    passed     42.64%
+  31  T031   36.93%    passed     95.52%
+  32  T032    7.19%    passed     99.99%
+  33  T033    0.33%    passed     77.95%
+  34  T034    0.65%    passed     95.46%
+  35  T035    0.65%    passed     96.78%
+  36  T036    2.29%    passed     99.29%
+  37  T037    0.00%    passed     99.72%
+  38  T038    0.00%    passed     72.01%
+  39  T039    9.15%    passed     54.14%
+  40  T040   34.64%    passed     89.07%
+  41  T041   20.92%    passed     99.59%
+  42  T042    6.86%    passed     90.81%
+  43  T043    0.65%    passed     97.39%
+  44  T044    0.00%    passed     79.45%
+  45  T045    0.00%    passed     97.96%
+  46  T046    2.29%    passed     77.65%
+  47  T047    9.15%    passed     42.64%
+  48  T048    0.00%    passed     98.51%
+  49  T049    0.33%    passed     99.97%
+  50  T050    0.33%    passed     77.95%
+  51  T051    0.00%    passed     96.01%
+  52  T052    0.65%    passed     96.78%
+  53  T053    8.17%    passed     93.63%
+  54  T054    0.00%    passed     98.67%
+  55  T055    0.00%    passed     72.01%
+  56  T056    9.15%    passed     56.78%
+  57  T057    0.00%    passed     96.67%
+  58  T058   14.05%    passed     99.84%
+  59  T059    6.86%    passed     90.81%
+  60  T060    0.00%    passed     97.11%
+  61  T061    0.65%    passed     97.39%
+  62  T062    0.00%    passed     79.45%
+  63  T063    0.00%    passed     99.09%
+  64  T064    0.00%    passed     65.03%
+  65  T065    8.82%    passed     45.35%
+  66  T066    0.00%    passed     99.40%
+  67  T067    0.00%    passed     90.16%
+  68  T068    2.61%    passed     98.90%
+  69  T069    0.00%    passed     92.91%
+  70  T070    0.00%    passed     97.88%
+  71  T071   38.89%    passed     15.98%
+  72  T072    8.82%    passed     57.55%
+  73  T073    0.00%    passed     98.82%
+  74  T074    0.33%    passed     99.97%
+  75  T075    0.33%    passed     78.90%
+  76  T076    0.65%    passed     96.82%
+  77  T077    0.00%    passed     98.71%
+  78  T078    0.65%    passed     98.69%
+****  TOTAL    3.96%  0 sequences failed composition chi2 test (p-value<5%; df=19)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.005 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -7966.009
+Optimal log-likelihood: -7966.001
+Proportion of invariable sites: 0.049
+Gamma shape alpha: 1.548
+Parameters optimization took 1 rounds (0.035 sec)
+Time for fast ML tree search: 0.344 seconds
+
+NOTE: ModelFinder requires 16 MB RAM!
+ModelFinder will test up to 12 protein models (sample size: 306 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            8147.130     153 16600.260    16910.286    17169.969
+  2  LG+G4         7967.327     154 16242.654    16558.813    16816.086
+  3  LG+F          8133.161     172 16610.323    17057.781    17250.779
+  4  LG+F+G4       7953.084     173 16252.169    16708.260    16896.349
+  5  WAG           8087.367     153 16480.734    16790.760    17050.442
+  6  WAG+G4        7932.650     154 16173.299    16489.458    16746.731
+  7  WAG+F         8081.910     172 16507.821    16955.279    17148.277
+  8  WAG+F+G4      7928.073     173 16202.146    16658.237    16846.327
+  9  JTT           8059.949     153 16425.897    16735.923    16995.606
+ 10  JTT+G4        7883.910     154 16075.821    16391.980    16649.253
+ 11  JTT+F         8067.949     172 16479.898    16927.356    17120.354
+ 12  JTT+F+G4      7889.709     173 16125.418    16581.509    16769.598
+Akaike Information Criterion:           JTT+G4
+Corrected Akaike Information Criterion: JTT+G4
+Bayesian Information Criterion:         JTT+G4
+Best-fit model: JTT+G4 chosen according to BIC
+
+All model information printed to projects\SDR\phase06d\trees\main.model.gz
+CPU time for ModelFinder: 1.969 seconds (0h:0m:1s)
+Wall-clock time for ModelFinder: 1.059 seconds (0h:0m:1s)
+Generating 1000 samples for ultrafast bootstrap (seed: 60611429)...
+
+NOTE: 16 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -7884.191
+2. Current log-likelihood: -7883.914
+Optimal log-likelihood: -7883.909
+Gamma shape alpha: 1.283
+Parameters optimization took 2 rounds (0.091 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.102547 secs using 213.3% CPU
+Computing ML distances took 0.102726 sec (of wall-clock time) 0.218750 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.0001381 secs
+Computing RapidNJ tree took 0.000374 sec (of wall-clock time) 0.000000 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -8054.937
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.608 second
+Computing log-likelihood of 98 initial trees ... 1.260 seconds
+Current best score: -7883.909
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -7883.908
+Iteration 10 / LogL: -7883.929 / Time: 0h:0m:5s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 20: -7882.638
+Iteration 20 / LogL: -7882.638 / Time: 0h:0m:8s
+Finish initializing candidate tree set (8)
+Current best tree score: -7882.638 / CPU time: 7.586
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 25: -7882.626
+Iteration 30 / LogL: -7882.733 / Time: 0h:0m:13s (0h:0m:39s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 36: -7882.544
+Iteration 40 / LogL: -7882.727 / Time: 0h:0m:17s (0h:0m:40s left)
+Iteration 50 / LogL: -7882.568 / Time: 0h:0m:21s (0h:0m:36s left)
+Log-likelihood cutoff on original alignment: -7932.001
+Iteration 60 / LogL: -7882.631 / Time: 0h:0m:26s (0h:0m:32s left)
+Iteration 70 / LogL: -7882.550 / Time: 0h:0m:30s (0h:0m:28s left)
+Iteration 80 / LogL: -7882.571 / Time: 0h:0m:35s (0h:0m:24s left)
+Iteration 90 / LogL: -7882.549 / Time: 0h:0m:40s (0h:0m:20s left)
+Iteration 100 / LogL: -7882.547 / Time: 0h:0m:45s (0h:0m:15s left)
+Log-likelihood cutoff on original alignment: -7932.001
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -7882.546 / Time: 0h:0m:49s (0h:0m:40s left)
+Iteration 120 / LogL: -7882.734 / Time: 0h:0m:54s (0h:0m:35s left)
+Iteration 130 / LogL: -7882.725 / Time: 0h:0m:58s (0h:0m:31s left)
+TREE SEARCH COMPLETED AFTER 137 ITERATIONS / Time: 0h:1m:2s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -7882.544
+Optimal log-likelihood: -7882.544
+Gamma shape alpha: 1.283
+Parameters optimization took 1 rounds (0.038 sec)
+BEST SCORE FOUND : -7882.544
+Creating bootstrap support values...
+Split supports printed to NEXUS file projects\SDR\phase06d\trees\main.splits.nex
+Total tree length: 5.703
+
+Total number of iterations: 137
+CPU time used for tree search: 119.047 sec (0h:1m:59s)
+Wall-clock time used for tree search: 60.649 sec (0h:1m:0s)
+Total CPU time used: 121.875 sec (0h:2m:1s)
+Total wall-clock time used: 62.167 sec (0h:1m:2s)
+
+Computing bootstrap consensus tree...
+Reading input file projects\SDR\phase06d\trees\main.splits.nex...
+78 taxa and 343 splits.
+Consensus tree written to projects\SDR\phase06d\trees\main.contree
+Reading input trees file projects\SDR\phase06d\trees\main.contree
+Log-likelihood of consensus tree: -7882.563
+
+Analysis results written to: 
+  IQ-TREE report:                projects\SDR\phase06d\trees\main.iqtree
+  Maximum-likelihood tree:       projects\SDR\phase06d\trees\main.treefile
+  Likelihood distances:          projects\SDR\phase06d\trees\main.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          projects\SDR\phase06d\trees\main.splits.nex
+  Consensus tree:                projects\SDR\phase06d\trees\main.contree
+  Screen log file:               projects\SDR\phase06d\trees\main.log
+
+Date and Time: Sun Dec 13 19:31:40 2026
